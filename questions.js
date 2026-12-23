@@ -3955,7 +3955,7 @@ window.OFFICIAL_QUESTIONS = [
    "At full throttle",
    "At medium throttle",
    "At normal throttle",
-   "None of the above Question Answer"
+   "None of the above"
   ],
   "answer": 0,
   "page": 37
@@ -4063,7 +4063,7 @@ window.OFFICIAL_QUESTIONS = [
    "Do not honk",
    "Do not drive at high speed",
    "Do not overtake",
-   "All of the above Question Answer"
+   "All of the above"
   ],
   "answer": 3,
   "page": 38
@@ -4181,7 +4181,7 @@ window.OFFICIAL_QUESTIONS = [
   "q": "On roads without footpaths, from which side should pedestrians walk?",
   "options": [
    "Left side of the road",
-   "Right side Question Answer",
+   "Right side",
    "Both sides",
    "Middle of the road"
   ],
@@ -4291,7 +4291,7 @@ window.OFFICIAL_QUESTIONS = [
    "U-turn prohibited",
    "Turning prohibited",
    "Overtaking prohibited",
-   "All of the above Question Answer"
+   "All of the above"
   ],
   "answer": 3,
   "page": 40
@@ -4411,7 +4411,7 @@ window.OFFICIAL_QUESTIONS = [
    "While starting the vehicle",
    "When the vehicle is stopped and parked",
    "When about to stop",
-   "When stopping quickly Question Answer"
+   "When stopping quickly"
   ],
   "answer": 1,
   "page": 41
@@ -4615,7 +4615,7 @@ window.OFFICIAL_QUESTIONS = [
    "Let vehicles from the left and right pass",
    "Stop the vehicle",
    "Slow down and proceed only when the road is clear",
-   "All of the above Question Answer"
+   "All of the above"
   ],
   "answer": 3,
   "page": 43
