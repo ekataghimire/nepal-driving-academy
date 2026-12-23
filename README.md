@@ -8,9 +8,19 @@ The site covers the shared 2082/83 written examination for **A (motorcycle, scoo
 
 [Department of Transport Management publication](https://dotm.gov.np/content/112/written-test-questions-2082-83-for--ak--class/) · [English PDF](https://giwmscdnone.gov.np/media/files/Category%20AK%202082-83%20English%20%281%29_jfsw4vq.pdf) · [Nepali PDF](https://giwmscdnone.gov.np/media/pdf_upload/Category%20AK%202083%20Ques%20Printable_ynjrqzy.pdf)
 
-The English booklet supplies the wording, option order, printed keys and 85 sign images. Page numbers count from the PDF cover. Questions spanning two pages cite the first. The original English PDF has SHA-256 digest `e703880ec2022d3ae5e45b784334f08bb623196cf469cd374d06b2e296de6426`.
+The Nepali prompts and choices are transcribed from the official Nepali booklet. The English wording, scoring key and 85 sign images come from the English booklet. Cards show both PDF page numbers, counting from each cover. The first page is cited for questions spanning a page break.
 
-**Nepali is a study translation.** It was machine-assisted and edited for terminology and meaning. It has not been independently certified. For each question ID in `nepali.js`, the first string is the prompt followed by the four options in English source order. The English answer index in `questions.js` starts at zero.
+Each ID in `nepali.js` maps to the printed question followed by four choices. The site pairs the two booklets by question number and position (क/A, ख/B, ग/C, घ/D). Seventeen choices use Latin script in the Nepali original. Source spellings are retained. Line breaks, spacing and option labels are normalized. Q191, Q333 and Q338 have malformed or repeated labels, so their four choices follow the printed sequence. Q322, Q453 and Q454 carry notices because some choices differ in meaning. In particular, Q322 prints “क र ख दुबै” and “दुबैमा होईन” where the English edition gives “Transport Service Office” and “All of the above”.
+
+### Reproduce the Nepali text
+
+Download the linked Nepali PDF as `AK-Nepali.pdf`. The extractor checks the PDF digest, decodes embedded Kokila and Kalimati glyphs, restores vowel and reph order, and joins rows across page breaks. Overprinted headings and Preeti text are transcribed from the rendered pages in the script.
+
+```sh
+python -m pip install PyMuPDF==1.26.6
+python extract_nepali.py AK-Nepali.pdf > rebuilt.js
+cmp rebuilt.js nepali.js
+```
 
 The mock exam draws 6 operation, 5 law, 3 technical, 2 pollution, 3 accident and 6 sign questions. Each is worth four marks. The timer submits at 30 minutes. A score of 60/100 passes. Skipped questions count as missed. All missed questions are available for retry.
 
@@ -51,4 +61,4 @@ python test_browser.py
 python test_browser.py https://ekataghimire.github.io/nepal-driving-academy/
 ```
 
-The validator checks all IDs, translations, numerical values, scripts and topic maps. A fixed checksum guards the complete English export including order, keys and pages. Recheck against DoTM before changing the checksum. The browser suite exercises every lesson at 375 and 1320 pixels, reload and resume, practice, revision, hidden exam answers, scoring, retries, time expiry and console errors.
+The validator checks IDs, coverage, page references, scripts and topic maps. Separate checksums protect both complete exports, including option order and English keys. Recheck against DoTM before changing either checksum. The browser suite verifies every bilingual pairing at 375 and 1320 pixels, reload and resume, practice, revision, hidden exam answers, scoring, retries, time expiry and console errors.

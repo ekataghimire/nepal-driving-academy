@@ -19,6 +19,9 @@ with sync_playwright() as api:
             page.locator(selector).first.click()
             assert ev('document.documentElement.scrollWidth<=innerWidth')
         assert not errors,errors
+        click('[onclick="resume()"]')
+        assert page.locator('article').count()>0
+        click('nav button:first-child')
         ev("localStorage.setItem('nda-official-v1','{}')")
         assert ev("""()=>{
           const seen=new Set()
@@ -28,6 +31,12 @@ with sync_playwright() as api:
               openTopic(j)
               if(app.textContent.includes('undefined')||document.documentElement.scrollWidth>innerWidth)throw Error(topic)
               for(const el of app.querySelectorAll('article')){
+                const id=Number(el.id.slice(1)), en=all[id-1], np=window.OFFICIAL_NEPALI[id]
+                const fields=[el.querySelector('h3'),...el.querySelectorAll('.option > span:last-child')]
+                fields.forEach((field,j)=>{
+                  if(field.children[0].textContent!==np[j] || field.children[1].textContent!==[en.q,...en.options][j])throw Error(el.id+' pairing '+j)
+                })
+                if(Boolean(el.querySelector('.edition-note'))!==[322,453,454].includes(id))throw Error(el.id+' edition notice')
                 seen.add(el.id)
                 if(el.querySelectorAll('.option').length!==4||el.querySelectorAll('.option > span:last-child > [lang=ne] + [lang=en]').length!==4||!el.querySelector('h3 [lang=ne] + [lang=en]')||el.querySelector('.good,.bad,.feedback'))throw Error(el.id)
               }

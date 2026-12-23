@@ -281,10 +281,19 @@ function lesson() {
 function card(q, type) {
   const { id, options, answer, page } = q,
     a = picks[id],
-    study = window.NEPALI_STUDY[id],
+    nepali = window.OFFICIAL_NEPALI[id],
     j = id - 416;
   const reveal = type === "review" || (type !== "exam" && a !== undefined);
-  let html = `<article id="q${id}"><small>${bi("प्रश्न " + ne(id) + " · पीडीएफ पृष्ठ " + ne(page), "Q" + id + " · PDF page " + page)}</small><h3>${bi(study[0], q.q)}</h3>`;
+  let html = `<article id="q${id}"><small>${bi("प्रश्न " + ne(id) + " · नेपाली पुस्तिका पृष्ठ " + ne(window.NEPALI_PAGES[id]), "Q" + id + " · English PDF page " + page)}</small><h3>${bi(nepali[0], q.q)}</h3>`;
+  if ([322, 453, 454].includes(id)) {
+    html +=
+      '<p class="edition-note">' +
+      bi(
+        "यी दुई पुस्तिकामा विकल्पको अर्थ फरक छ। अङ्कका लागि अङ्ग्रेजी विकल्प हेर्नुहोस्।",
+        "Some choices differ in meaning between booklets. Use the English choices for scoring.",
+      ) +
+      "</p>";
+  }
   if (j >= 0)
     html += `<div class="sign" role="img" aria-label="सङ्केत / Sign ${id}" style="background-position:-${(j % 10) * 100}px -${Math.floor(j / 10) * 100}px"></div>`;
   html += options
@@ -298,7 +307,7 @@ function card(q, type) {
         : i === a
           ? "selected"
           : "";
-      return `<button class="option ${cls}" aria-pressed="${a === i}" ${reveal ? "disabled" : `onclick="choose(${id},${i},'${type}')"`}><span class="letter">${bi("कखगघ"[i], "ABCD"[i])}</span><span>${bi(study[i + 1], o)}</span></button>`;
+      return `<button class="option ${cls}" aria-pressed="${a === i}" ${reveal ? "disabled" : `onclick="choose(${id},${i},'${type}')"`}><span class="letter">${bi("कखगघ"[i], "ABCD"[i])}</span><span>${bi(nepali[i + 1], o)}</span></button>`;
     })
     .join("");
   if (reveal) {
@@ -310,7 +319,7 @@ function card(q, type) {
           " · सही उत्तर " +
           "कखगघ"[answer] +
           " — " +
-          study[answer + 1],
+          nepali[answer + 1],
         (correct ? "Correct" : a === undefined ? "Unanswered" : "Incorrect") +
           " · Answer " +
           "ABCD"[answer] +
