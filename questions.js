@@ -1,1363 +1,895 @@
 window.OFFICIAL_QUESTIONS = [
  {
   "id": 1,
-  "q": "Who should be given priority at a zebra crossing?",
+  "q": "While riding a motorcycle/scooter on the road, which of the following actions should not be done?",
   "options": [
-   "bus",
-   "auto-rickshaw",
-   "truck",
-   "pedestrian"
+   "Talking on a mobile phone",
+   "Smoking while driving",
+   "Ignoring traffic signals",
+   "All of the above"
   ],
   "answer": 3,
   "page": 4
  },
  {
   "id": 2,
-  "q": "How can you tell that the speed of the vehicle in front is decreasing?",
+  "q": "What is a zebra crossing used for?",
   "options": [
-   "from the brake light",
-   "from the driver's hand signal",
-   "less smoke from the silencer",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 4
- },
- {
-  "id": 3,
-  "q": "Among the following, who should be given priority while crossing the road?",
-  "options": [
-   "School children",
-   "Physically disabled persons",
-   "Elderly citizens",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 4
- },
- {
-  "id": 4,
-  "q": "What type of vehicle should be given the highest priority on the road?",
-  "options": [
-   "VVIP vehicles",
-   "Fire truck",
-   "Ambulance",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 4
- },
- {
-  "id": 5,
-  "q": "What should be done to overtake the vehicle in front?",
-  "options": [
-   "Signal by flashing headlight",
-   "Signal by honking",
-   "Signal using indicator",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 4
- },
- {
-  "id": 6,
-  "q": "On which side is driving done in Nepal?",
-  "options": [
-   "Right side",
-   "Left side",
-   "Any side",
-   "None of the above"
+   "For standing",
+   "For pedestrians to cross the road",
+   "For stopping vehicles",
+   "To increase vehicle speed"
   ],
   "answer": 1,
   "page": 4
  },
  {
-  "id": 7,
-  "q": "Which is considered an emergency vehicle?",
+  "id": 3,
+  "q": "What should a motorcycle/scooter do in heavy traffic conditions?",
   "options": [
-   "Ambulance",
-   "Fire truck",
-   "Both (а) and (b)",
+   "Drive on the footpath",
+   "Change lanes to get ahead",
+   "Drive slowly and patiently in your own lane",
    "None of the above"
   ],
   "answer": 2,
   "page": 4
  },
  {
-  "id": 8,
-  "q": "What should you do if an ambulance is behind your vehicle?",
+  "id": 4,
+  "q": "Which gear should be used while riding a motorcycle on a steep uphill?",
   "options": [
-   "Stop the vehicle",
-   "Give way",
-   "Increase speed",
-   "Overtake"
+   "First gear",
+   "Second gear",
+   "Third gear",
+   "Fourth gear"
+  ],
+  "answer": 0,
+  "page": 4
+ },
+ {
+  "id": 5,
+  "q": "From which side should overtaking be done?",
+  "options": [
+   "From the left side",
+   "From the right side",
+   "From both sides",
+   "All of the above"
   ],
   "answer": 1,
   "page": 4
  },
  {
-  "id": 9,
-  "q": "On what type of road is it most dangerous if the brakes fail?",
+  "id": 6,
+  "q": "Which of the following is a duty of a driver?",
   "options": [
-   "Uphill road",
-   "Downhill road",
-   "Flat road",
-   "Dirt road"
-  ],
-  "answer": 1,
-  "page": 4
- },
- {
-  "id": 10,
-  "q": "What are the responsibilities of a vehicle driver among the following?",
-  "options": [
-   "Drive safely",
-   "Follow lane discipline",
-   "Drive according to traffic signals",
-   ". All of the above"
+   "Drive carefully",
+   "Follow traffic rules",
+   "Avoid prohibited actions",
+   "All of the above"
   ],
   "answer": 3,
   "page": 4
  },
  {
-  "id": 11,
-  "q": "What should a driver do in case of traffic congestion?",
+  "id": 7,
+  "q": "What should be done if a moving motorcycle needs to stop suddenly?",
   "options": [
-   "Drive on the footpath",
-   "Cross lanes to move ahead",
-   "Be patient and drive slowly in your lane",
+   "Pull the clutch and press both brakes simultaneously",
+   "Press the rear brake strongly",
+   "Turn off the engine",
+   "Shift down gear, pull clutch, and press both brakes simultaneously"
+  ],
+  "answer": 3,
+  "page": 5
+ },
+ {
+  "id": 8,
+  "q": "Which is the authority responsible for the registration of a motorcycle/scooter?",
+  "options": [
+   "Department of Transport Management",
+   "District Administration Office",
+   "Transport Management Office",
+   "Ministry of Physical Infrastructure and Transport"
+  ],
+  "answer": 2,
+  "page": 5
+ },
+ {
+  "id": 9,
+  "q": "When is the use of headlights mandatory?",
+  "options": [
+   "Daytime only",
+   "Night and low visibility",
+   "Only on empty roads",
+   "In a traffic jam"
+  ],
+  "answer": 2,
+  "page": 5
+ },
+ {
+  "id": 10,
+  "q": "What is an embossed number plate?",
+  "options": [
+   "A plate with letters and numbers written in enamel",
+   "Hand-written on the body of the vehicle",
+   "A security-integrated aluminum plate with raised letters and numbers",
    "None of the above"
+  ],
+  "answer": 2,
+  "page": 5
+ },
+ {
+  "id": 11,
+  "q": "Which light should be used when parking a vehicle at night?",
+  "options": [
+   "Headlight",
+   "Side light",
+   "Parking light",
+   "Emergency light"
   ],
   "answer": 2,
   "page": 5
  },
  {
   "id": 12,
-  "q": "Which of the following should not be done while driving?",
+  "q": "What kind of form must be filled out to take the written examination for a driver’s license?",
   "options": [
-   "Talking on the phone",
-   "Driving over the speed limit",
-   "Ignoring traffic lights",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 5
- },
- {
-  "id": 13,
-  "q": "Where should public vehicle drivers pick up and drop off passengers?",
-  "options": [
-   "At bus stops",
-   "In the middle of the road",
-   "Wherever there are passengers",
-   "Wherever the passenger says"
-  ],
-  "answer": 0,
-  "page": 5
- },
- {
-  "id": 14,
-  "q": "On which side should slow-moving vehicles drive in Nepal?",
-  "options": [
-   "Middle of the road",
-   "Right side/ from the frost track",
-   "Left side/ from the service track",
-   "Any side the driver prefers"
-  ],
-  "answer": 2,
-  "page": 5
- },
- {
-  "id": 15,
-  "q": "What does the foot control in a manual four-wheeled vehicle do?",
-  "options": [
-   "Clutch",
-   "Brake",
-   "Accelerator",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 5
- },
- {
-  "id": 16,
-  "q": "Which vehicle should be given priority?",
-  "options": [
-   "Vehicle going uphill",
-   "Vehicle on flat road",
-   "Vehicle going downhill",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 5
- },
- {
-  "id": 17,
-  "q": "When can you use high beams while driving at night?",
-  "options": [
-   "In the city",
-   "When there is a vehicle in front",
-   "On an empty road",
-   "Everywhere"
-  ],
-  "answer": 2,
-  "page": 5
- },
- {
-  "id": 18,
-  "q": "Under which conditions should you not drive a vehicle?",
-  "options": [
-   "Under the influence of alcohol",
-   "Night blindness",
-   "Physically impaired (unable to use hands/feet)",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 5
- },
- {
-  "id": 19,
-  "q": "What does the oil pressure gauge indicate in a vehicle?",
-  "options": [
-   "Diesel level",
-   "Engine oil status",
-   "Water level",
-   "Petrol level"
+   "Handwritten form",
+   "Online form via the department's website (dotm.gov.np)",
+   "Both A and B",
+   "No specific rule"
   ],
   "answer": 1,
   "page": 5
  },
  {
-  "id": 20,
-  "q": "When should you wear a seatbelt?",
+  "id": 13,
+  "q": "Which of the following is the role of a driving training center?",
   "options": [
-   "While riding in the vehicle",
-   "Only when a police officer is seen",
-   "When driving downhill",
-   "When driving uphill"
+   "Assist in filling out the license application form",
+   "Register the license application form",
+   "Provide training for the trial exam",
+   "Provide both theoretical and practical training for driving"
+  ],
+  "answer": 3,
+  "page": 5
+ },
+ {
+  "id": 14,
+  "q": "In which situation should a vehicle not be driven?",
+  "options": [
+   "Under the influence of alcohol",
+   "When feeling sleepy",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 6
+ },
+ {
+  "id": 15,
+  "q": "For how long does a driver’s license remain in a probationary period?",
+  "options": [
+   "6 months",
+   "1 year",
+   "2 years",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 6
+ },
+ {
+  "id": 16,
+  "q": "What happens if a pressure horn is used while driving?",
+  "options": [
+   "Imprisonment",
+   "Fine",
+   "Vehicle seizure",
+   "Nothing happens"
+  ],
+  "answer": 1,
+  "page": 6
+ },
+ {
+  "id": 17,
+  "q": "While crossing the road at a zebra crossing, whom should priority be given to?",
+  "options": [
+   "School children",
+   "Persons with physical disabilities",
+   "Elderly people",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 6
+ },
+ {
+  "id": 18,
+  "q": "How should a driver signal to the vehicle ahead before overtaking?",
+  "options": [
+   "By honking the horn",
+   "By using the side indicator light",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 6
+ },
+ {
+  "id": 19,
+  "q": "From which places should pedestrians cross the road?",
+  "options": [
+   "Zebra crossing",
+   "Subway",
+   "Overhead bridge",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 6
+ },
+ {
+  "id": 20,
+  "q": "What should be done while driving in urban areas?",
+  "options": [
+   "Speed should be limited",
+   "Speed should be increased",
+   "Stop the vehicle",
+   "None of the above"
   ],
   "answer": 0,
-  "page": 5
+  "page": 6
  },
  {
   "id": 21,
-  "q": "While driving on the road, which vehicle should be given first priority?",
+  "q": "How should a vehicle be driven on a road section with a designated speed limit?",
   "options": [
-   "Car",
-   "Motorcycle",
-   "Ambulance",
-   "All of the above"
+   "Ignore the speed limit",
+   "Drive only within the designated speed limit",
+   "Drive slowly when the traffic police are seen",
+   "None of the above"
   ],
-  "answer": 2,
-  "page": 5
+  "answer": 1,
+  "page": 6
  },
  {
   "id": 22,
-  "q": "What should be done to allow the vehicle behind to go ahead?",
+  "q": "Which of the following is considered an emergency vehicle?",
   "options": [
-   "Give a hand signal",
-   "Turn on side indicators",
-   "Both a and b",
-   "None"
+   "All vehicles with white number plates",
+   "Diplomatic vehicles",
+   "Warships, fire trucks, and ambulances",
+   "Vehicles with green number plates"
   ],
   "answer": 2,
   "page": 6
  },
  {
   "id": 23,
-  "q": "How should one drive in an area with a designated speed limit?",
+  "q": "What should you do when a vehicle behind is attempting to overtake?",
   "options": [
-   "Ignore the speed",
-   "Drive only within the speed limit",
-   "Slow down only when traffic police are seen",
-   "None of the above"
+   "Increase your speed",
+   "Honk the horn",
+   "Do not give way",
+   "Turn on the left indicator and slow down to give way"
   ],
-  "answer": 1,
-  "page": 6
+  "answer": 3,
+  "page": 7
  },
  {
   "id": 24,
-  "q": "What is the main function of the left hand in a four-wheeled vehicle?",
+  "q": "What colors are used to paint a zebra crossing?",
   "options": [
-   "To apply the brake",
-   "To hold the steering wheel",
-   "To operate the handbrake",
-   "All of the above"
+   "White and black",
+   "Yellow and white",
+   "Black and yellow",
+   "Yellow and blue"
   ],
-  "answer": 2,
-  "page": 6
+  "answer": 0,
+  "page": 7
  },
  {
   "id": 25,
-  "q": "What should you do if your car skids while braking?",
+  "q": "How should you drive when approaching a turning?",
   "options": [
-   "Brake harder",
-   "Release the steering",
-   "Release the brakes slowly and control",
-   "Turn off the engine Your"
+   "Use low gear as much as possible",
+   "Reduce speed",
+   "Honk 2–3 times before reaching the turn",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 6
+  "answer": 3,
+  "page": 7
  },
  {
   "id": 26,
-  "q": "What should you do while turning the vehicle?",
+  "q": "What should be done when turning a vehicle to the right?",
   "options": [
-   "Turn on the indicator",
-   "Reduce speed",
-   "Check the rearview mirror",
-   "All of the above"
+   "Turn using the left indicator",
+   "switch on the headlights and turn",
+   "Turn using the right indicator",
+   "None of the above"
   ],
-  "answer": 3,
-  "page": 6
+  "answer": 2,
+  "page": 7
  },
  {
   "id": 27,
-  "q": "Why is the risk of accidents higher at night than during the day?",
+  "q": "What kind of case can it be in a hit and run?",
   "options": [
-   "Due to high speed and low visibility",
-   "Due to potholes",
-   "Due to brake failure",
-   "None of the above"
+   "Ordinary",
+   "Serious crime",
+   "No case will be filed",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 6
+  "answer": 1,
+  "page": 7
  },
  {
   "id": 28,
-  "q": "In a manual vehicle, what must be done to increase or decrease speed?",
+  "q": "What should a driver do when entering the main road from a side road?",
   "options": [
-   "Change gear",
-   "Adjust accelerator",
-   "Both a and b",
-   "None"
+   "Enter the road at speed",
+   "Stop the vehicle in the middle of the main road",
+   "Enter at a safe speed while giving a signal",
+   "Enter without giving a signal"
   ],
   "answer": 2,
-  "page": 6
+  "page": 7
  },
  {
   "id": 29,
-  "q": "What are the effects of holding the brake for a long time?",
+  "q": "When should the rearview (looking) mirror be used?",
   "options": [
-   "Saves fuel",
-   "The brakes may overheat and not work",
-   "The vehicle stops faster",
-   "No effect"
+   "while overtaking",
+   "while reversing",
+   "while turning right or left",
+   "In all of the above situations"
   ],
-  "answer": 1,
-  "page": 6
+  "answer": 3,
+  "page": 7
  },
  {
   "id": 30,
-  "q": "What is the appropriate action to take if a tire suddenly bursts while driving?",
+  "q": "What is the main way to avoid serious accidents while riding a motorcycle/scooter?",
   "options": [
-   "Immediately apply hard brakes",
-   "Hold the steering wheel firmly and slowly slow down",
-   "Abandon the vehicle",
-   "Accelerate rapidly"
+   "Drive slowly",
+   "Inspect the condition of the vehicle before riding",
+   "Wear a helmet",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 6
+  "answer": 3,
+  "page": 7
  },
  {
   "id": 31,
-  "q": "What does \"Patke Bato Ijajat\" (temporary road permit) mean?",
+  "q": "Why is the chance of an accident higher at night than during the day?",
   "options": [
-   "Driving only on authorized roads",
-   "Temporary permit to drive on unauthorized roads",
-   "Permission to drive on local roads",
-   "Permission to drive repeatedly"
+   "Higher speed and lower visibility",
+   "Due to potholes in the road",
+   "Due to consumption of alcohol",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 6
+  "answer": 3,
+  "page": 8
  },
  {
   "id": 32,
-  "q": "Which document is necessary to drive a vehicle?",
+  "q": "What should be given special attention to while driving in the rain?",
   "options": [
-   "Citizenship certificate",
-   "Driving license",
-   "Educational qualification",
-   "None"
+   "Slippery tires",
+   "Brakes may not work",
+   "Splashing mud on pedestrians",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 7
+  "answer": 3,
+  "page": 8
  },
  {
   "id": 33,
-  "q": "What is the main function of the Battery Management System (BMS) in an electric vehicle?",
+  "q": "How can one know that the speed of the vehicle in front is decreasing?",
   "options": [
-   "Driving the motor",
-   "Controlling the temperature, voltage and safety of the battery",
-   "Controlling the brakes",
-   "Steering"
+   "From the brake light",
+   "From the driver's hand signal",
+   "From reduced smoke from the silencer",
+   "None of the above"
   ],
-  "answer": 1,
-  "page": 7
+  "answer": 0,
+  "page": 8
  },
  {
   "id": 34,
-  "q": "How should one behave when stopped by traffic police for a violation?",
+  "q": "In which situations should overtaking not be done?",
   "options": [
-   "Argue saying it’s not your fault",
-   "Run away from the police",
-   "Present yourself in a disciplined manner",
-   "Call other drivers as witnesses"
+   "At a zebra crossing",
+   "When the vehicle ahead is already overtaking",
+   "In foggy conditions",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 7
+  "answer": 3,
+  "page": 8
  },
  {
   "id": 35,
-  "q": "Which vehicle is used to take a patient to the hospital?",
+  "q": "What safety checks are necessary before riding a petrol-powered motorcycle?",
   "options": [
-   "Fire truck",
-   "Ambulance",
-   "Hearse",
-   "None"
+   "Check the condition of the vehicle",
+   "Check the fuel level",
+   "Check the condition of the clutch and accelerator",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 7
+  "answer": 3,
+  "page": 8
  },
  {
   "id": 36,
-  "q": "How should lights be used while driving at night?",
+  "q": "What should not be done while driving in front of schools and hospitals?",
   "options": [
-   "Use only high beam",
-   "Use a low beam",
-   "Use the horn continuously",
-   "Drive without lights"
+   "Honk the horn",
+   "Drive at high speed",
+   "Overtake",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 7
+  "answer": 3,
+  "page": 8
  },
  {
   "id": 37,
-  "q": "Who is referred to as a \"Conductor\"?",
+  "q": "What is meant by lane discipline?",
   "options": [
-   "The driver",
-   "Licensed person",
-   "Assistant working in the vehicle",
-   "None of the above"
+   "Stopping at a zebra crossing",
+   "Driving only within your lane",
+   "Stopping at a red light",
+   "Not consuming alcohol"
   ],
-  "answer": 2,
-  "page": 7
+  "answer": 1,
+  "page": 8
  },
  {
   "id": 38,
-  "q": "What does the 'L' marked on a vehicle indicate?",
+  "q": "Which vehicles are not limited by speed restrictions?",
   "options": [
-   "Government vehicle",
-   "Learner's vehicle",
-   "Diplomatic vehicle",
-   "Public vehicle"
+   "Fire trucks and ambulances",
+   "Tourist service vehicles",
+   "Government vehicles",
+   "Diplomatic vehicles"
   ],
-  "answer": 1,
-  "page": 7
+  "answer": 0,
+  "page": 8
  },
  {
   "id": 39,
-  "q": "Which places are prohibited for stopping or parking a vehicle?",
+  "q": "Why is the footpath constructed?",
   "options": [
-   "Zebra crossing",
-   "Clear way",
-   "Where \"No Parking\" signs or continuous yellow lines exist",
-   "All of the above"
+   "To ride motorcycles during traffic jams",
+   "To protect nearby homes and shops",
+   "For pedestrians to walk",
+   "To store construction materials"
   ],
-  "answer": 3,
-  "page": 7
+  "answer": 2,
+  "page": 9
  },
  {
   "id": 40,
-  "q": "What is the purpose of using a rearview (looking) mirror?",
+  "q": "Which colors are used for road markings?",
   "options": [
-   "While overtaking",
-   "While reversing",
-   "While making a U-turn",
-   "All of the above"
+   "White, yellow, and black",
+   "Green, black, and yellow",
+   "Blue and red",
+   "Black and yellow"
   ],
-  "answer": 3,
-  "page": 7
+  "answer": 0,
+  "page": 9
  },
  {
   "id": 41,
-  "q": "Which of the following should be considered while driving a vehicle?",
+  "q": "What does the continuous line in the middle of the road indicate?",
   "options": [
-   "Vehicle condition",
-   "Road condition",
-   "Weather condition",
-   "All of the above"
+   "No stopping",
+   "No parking",
+   "Prohibited to overtake",
+   "None of the above"
   ],
-  "answer": 3,
-  "page": 7
+  "answer": 2,
+  "page": 9
  },
  {
   "id": 42,
-  "q": "What should be done for safe travel?",
+  "q": "What is a fire extinguisher?",
   "options": [
-   "Follow traffic rules",
-   "Drive recklessly",
-   "Drive at high speed",
-   "All of the above"
+   "A device used to cool the engine",
+   "A device used to heat parts during winter",
+   "A device used to ignite fire",
+   "A device used to extinguish fire (fire extinguisher)"
   ],
-  "answer": 0,
-  "page": 7
+  "answer": 3,
+  "page": 9
  },
  {
   "id": 43,
-  "q": "What should be done if you can't see anything ahead while driving in the rain?",
+  "q": "What will you do if your mobile phone keeps ringing while riding a motorcycle?",
   "options": [
-   "Frequently turn on the wiper",
-   "Increase speed",
-   "Stop the vehicle",
-   "Use the horn"
+   "Pull over to a safe place, answer the phone, and talk after stopping",
+   "Pull over and hold the phone with the helmet and talk while riding",
+   "Stop in the middle of the road, talk, and then ride again",
+   "Do any of the above as necessary"
   ],
   "answer": 0,
-  "page": 8
+  "page": 9
  },
  {
   "id": 44,
-  "q": "Which gear is best for parking on a downhill road?",
+  "q": "What will you do if an ambulance comes behind your vehicle?",
   "options": [
-   "First gear",
-   "Neutral",
-   "Reverse gear",
-   "Fifth gear"
+   "Stop the vehicle",
+   "Slowly pull to the side and give way with the indicator",
+   "Increase speed",
+   "Overtake"
   ],
-  "answer": 0,
-  "page": 8
+  "answer": 1,
+  "page": 9
  },
  {
   "id": 45,
-  "q": "In what condition is overtaking not allowed?",
+  "q": "What should not be done while driving?",
   "options": [
-   "Open road",
-   "On bridges, bends and dark places",
-   "Straight road",
-   "Near a parked vehicle"
-  ],
-  "answer": 1,
-  "page": 8
- },
- {
-  "id": 46,
-  "q": "In which situations should a vehicle be stopped?",
-  "options": [
-   "When the traffic light signals to stop",
-   "Where there are pedestrians at a zebra crossing",
-   "When the traffic police signal to stop",
+   "Talking on the mobile phone",
+   "Driving under the influence of alcohol",
+   "Overtaking recklessly",
    "All of the above"
   ],
   "answer": 3,
-  "page": 8
+  "page": 9
+ },
+ {
+  "id": 46,
+  "q": "Which is the most registered type of vehicle in Nepal?",
+  "options": [
+   "Car",
+   "Bus",
+   "Motorcycle",
+   "E-rickshaw"
+  ],
+  "answer": 2,
+  "page": 10
  },
  {
   "id": 47,
-  "q": "Where vehicle taxes must be paid?",
+  "q": "What must be pressed every time you change gears on a motorcycle?",
   "options": [
-   "Inland Revenue Office",
-   "Customs Office",
-   "Transportation Management Office",
-   "Excise Office"
+   "Clutch",
+   "Headlight",
+   "Foot brake",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 8
+  "answer": 0,
+  "page": 10
  },
  {
   "id": 48,
-  "q": "What does it mean to have an 'L' sign on a vehicle?",
+  "q": "Between an uphill and a downhill vehicle, which one should be given first priority?",
   "options": [
-   "Government vehicle",
-   "Learner's vehicle",
-   "Long distance vehicle",
-   "Local route vehicle"
+   "The vehicle coming downhill",
+   "The vehicle climbing uphill",
+   "Either can be given priority",
+   "All of the above"
   ],
   "answer": 1,
-  "page": 8
+  "page": 10
  },
  {
   "id": 49,
-  "q": "Apart from the driving license, which other document is mandatory to carry while driving a vehicle?",
+  "q": "What should be done when turning a vehicle to the left?",
   "options": [
-   "Citizenship",
-   "Vehicle registration certificate (blue book)",
-   "Driving center certificate",
-   "Passport"
+   "Turn using the left indicator",
+   "Turn on the headlight and turn",
+   "Turn using the right indicator",
+   "None of the above"
   ],
-  "answer": 1,
-  "page": 8
+  "answer": 0,
+  "page": 10
  },
  {
   "id": 50,
-  "q": "What is it called when a vehicle is registered in the name of two or more people?",
+  "q": "Which light should be turned on while turning a vehicle?",
   "options": [
-   "Vehicle registration",
-   "Joint vehicle registration",
-   "Buying and selling a vehicle",
-   "Vehicle ownership"
+   "Fog light",
+   "Headlight",
+   "Brake light",
+   "Side indicator light"
   ],
-  "answer": 1,
-  "page": 8
+  "answer": 3,
+  "page": 10
  },
  {
   "id": 51,
-  "q": "What is the color of the Blue Book?",
+  "q": "What is an automatic traffic light?",
   "options": [
-   "Black",
-   "Red",
-   "Blue",
-   "Yellow"
+   "Traffic signal used at a trial center",
+   "Automatic traffic light installed on roads",
+   "Light that turns on when the brake is applied",
+   "None of the above"
   ],
-  "answer": 2,
-  "page": 8
+  "answer": 1,
+  "page": 10
  },
  {
   "id": 52,
-  "q": "How can the battery of an electric vehicle be charged?",
+  "q": "How should pedestrians cross the road?",
   "options": [
-   "By taking it to the Electricity Authority",
-   "By taking it to a charging station",
-   "Using household electricity",
-   "Both (B) and (C)"
+   "By running across",
+   "While talking on the phone",
+   "By walking at a steady pace",
+   "Slowly using the zebra crossing"
   ],
   "answer": 3,
-  "page": 8
+  "page": 10
  },
  {
   "id": 53,
-  "q": "Which vehicle is used to extinguish fires?",
+  "q": "What must an electric scooter do among the following?",
+  "options": [
+   "Follow traffic rules",
+   "Obtain a driver’s license",
+   "Be ridden only with a helmet",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 10
+ },
+ {
+  "id": 54,
+  "q": "In which gear should the vehicle be during overtaking",
+  "options": [
+   "First gear",
+   "Top gear",
+   "Suitable gear according to need",
+   "Any gear"
+  ],
+  "answer": 2,
+  "page": 10
+ },
+ {
+  "id": 55,
+  "q": "From which office is the driver’s license renewed?",
+  "options": [
+   "Traffic Police Office",
+   "Department of Transport Management",
+   "Transport Management Office",
+   "Vehicle Testing Office"
+  ],
+  "answer": 2,
+  "page": 11
+ },
+ {
+  "id": 56,
+  "q": "Which vehicle is used to take a patient to the hospital?",
   "options": [
    "Fire truck",
    "Ambulance",
    "Hearse",
    "Taxi"
   ],
-  "answer": 0,
-  "page": 8
- },
- {
-  "id": 54,
-  "q": "A person with what kind of color vision deficiency cannot obtain a driver’s license?",
-  "options": [
-   "Red",
-   "Green",
-   "Yellow",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 8
- },
- {
-  "id": 55,
-  "q": "What is an embossed number plate?",
-  "options": [
-   "Plate with numbers painted using enamel",
-   "Plate with indented numbers",
-   "Aluminum plate embedded with a security system and embossed numbers and letters",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 8
- },
- {
-  "id": 56,
-  "q": "What is meant by first aid?",
-  "options": [
-   "Rushing the patient to the hospital immediately",
-   "Applying ointment/bandage to minor injuries",
-   "Calling a doctor if one is not available",
-   "All of the above"
-  ],
   "answer": 1,
-  "page": 9
+  "page": 11
  },
  {
   "id": 57,
-  "q": "Which vehicle has the highest registration number in Nepal?",
+  "q": "What does vehicle security refer to among the following?",
   "options": [
-   "Car",
-   "Bus",
-   "Motorcycle",
-   "E-Rickshaw"
+   "Parking on the road",
+   "Keeping the vehicle in neutral",
+   "Locking the vehicle",
+   "Parking on a slope"
   ],
   "answer": 2,
-  "page": 9
+  "page": 11
  },
  {
   "id": 58,
-  "q": "Which of the following vehicles does not need to be registered?",
+  "q": "What causes most motorcycle accidents?",
   "options": [
-   "Electric bicycle",
-   "Pedal-assisted electric bicycle",
-   "Electric scooter",
-   "Electric motorcycle"
+   "Driving at uncontrolled speed",
+   "Not following traffic rules",
+   "Carelessness",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 9
+  "answer": 3,
+  "page": 11
  },
  {
   "id": 59,
-  "q": "What happens if you change the color of your vehicle without getting permission from the Transport Management Office?",
+  "q": "What color is used to mark the edge of the road?",
   "options": [
-   "It's good",
-   "The vehicle looks clean",
-   "It increases unnecessary expenses",
-   "A fine is imposed according to the law"
+   "Black",
+   "Red",
+   "Yellow",
+   "White"
   ],
-  "answer": 3,
-  "page": 9
+  "answer": 2,
+  "page": 11
  },
  {
   "id": 60,
-  "q": "The hand brake in a small four-wheeled vehicle acts on which wheels?",
+  "q": "From which lane should a vehicle be driven at low speed?",
   "options": [
-   "Rear wheels",
-   "Both front and rear wheels",
-   "Front wheels",
+   "From the middle",
+   "From the left",
+   "From the right",
    "None of the above"
   ],
-  "answer": 0,
-  "page": 9
+  "answer": 1,
+  "page": 11
  },
  {
   "id": 61,
-  "q": "What is the function of the accelerator?",
+  "q": "What will you do if a fire truck comes behind your vehicle?",
   "options": [
-   "To drive in top gear",
-   "To increase the vehicle’s speed",
-   "To maintain air pressure",
-   "None of the above"
+   "Stop the vehicle",
+   "Turn on the side indicator and give way",
+   "Increase speed",
+   "Overtake"
   ],
   "answer": 1,
-  "page": 9
+  "page": 11
  },
  {
   "id": 62,
-  "q": "Why is a driver’s license necessary?",
+  "q": "Among the following, which is the most expensive part of a motorcycle?",
   "options": [
-   "To drive a vehicle",
-   "To purchase a vehicle",
-   "To buy/sell a vehicle",
-   "None of the above"
+   "Engine",
+   "Disc pad",
+   "Chain sprocket",
+   "Clutch plate"
   ],
   "answer": 0,
-  "page": 9
+  "page": 11
  },
  {
   "id": 63,
-  "q": "What is a vehicle registration certificate?",
+  "q": "What should you pay attention to while driving a vehicle?",
   "options": [
-   "A certificate containing full details of the vehicle",
-   "A permit to drive a vehicle",
-   "A certificate authorizing the operation of a vehicle",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 9
- },
- {
-  "id": 64,
-  "q": "Where should horns not be used?",
-  "options": [
-   "In school zones",
-   "In hospital zones",
-   "At zebra crossings",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 9
- },
- {
-  "id": 65,
-  "q": "What documents must be submitted when applying for a duplicate driver’s license after losing it?",
-  "options": [
-   "Application with recommendation from traffic police and fee",
-   "Recommendation from ward office",
-   "Recommendation from the District Administration Office",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 9
- },
- {
-  "id": 66,
-  "q": "In which of the following conditions is one not eligible to obtain a driver’s license?",
-  "options": [
-   "Vision problems",
-   "Night blindness",
-   "A limb that is permanently or due to illness unable to move",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 10
- },
- {
-  "id": 67,
-  "q": "Which office is responsible for renewing a driver’s license?",
-  "options": [
-   "Traffic Police Office",
-   "Driving Test Office",
-   "Transport Management Office",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 68,
-  "q": "Which authority issues the roadworthiness certificate for public vehicles before they are allowed to operate?",
-  "options": [
-   "District Administration Office",
-   "Traffic Police Office",
-   "Transport Management Office",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 69,
-  "q": "Which vehicle cannot be operated without a route permit?",
-  "options": [
-   "Private vehicle",
-   "Government vehicle",
-   "Public transport vehicle",
-   "Diplomatic vehicle"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 70,
-  "q": "Which office has the authority to change vehicle speed limits?",
-  "options": [
-   "Traffic Police Office",
-   "Transport Management Office",
-   "Department of Transport Management",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 71,
-  "q": "What should a driver do if the road ahead is not visible at a curve?",
-  "options": [
-   "Increase speed",
-   "Blow the horn and continue",
-   "Reduce speed and take necessary precautions",
-   "Guess what might be ahead"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 72,
-  "q": "How should you signal to the vehicle ahead to overtake at night?",
-  "options": [
-   "Ignore the vehicle ahead",
-   "Signal with a flashlight and horn",
-   "Signal to the vehicle ahead with your hand",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 10
- },
- {
-  "id": 73,
-  "q": "What are the responsibilities of a driver in case of an accident?",
-  "options": [
-   "Not removing the vehicle or parts from the road",
-   "Informing police on 100 or 103 on time",
-   "Sending injured persons to hospital immediately",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 10
- },
- {
-  "id": 74,
-  "q": "How should you start your four-wheeled vehicle?",
-  "options": [
-   "By checking the gear",
-   "By applying the brake",
-   "By checking fuel",
-   "By checking engine oil"
-  ],
-  "answer": 0,
-  "page": 10
- },
- {
-  "id": 75,
-  "q": "Who should give way first between small and large vehicles?",
-  "options": [
-   "Oncoming vehicle",
-   "Small vehicle",
-   "Large vehicle",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 10
- },
- {
-  "id": 76,
-  "q": "Why should gears be changed?",
-  "options": [
-   "To increase speed",
-   "To reduce speed",
-   "To blow horn",
-   "Both (a) and (b)"
-  ],
-  "answer": 3,
-  "page": 11
- },
- {
-  "id": 77,
-  "q": "What should you do when a vehicle behind is trying to overtake you?",
-  "options": [
-   "Slow down and give way",
-   "Increase speed",
-   "Ignore it",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 11
- },
- {
-  "id": 78,
-  "q": "What signal should be given when starting and moving your vehicle?",
-  "options": [
-   "Turn on the headlight",
-   "Turn on right indicator",
-   "Turn on left indicator",
-   "Turn on emergency lights"
-  ],
-  "answer": 1,
-  "page": 11
- },
- {
-  "id": 79,
-  "q": "Where should vehicle speed be reduced?",
-  "options": [
-   "School zones",
-   "Intersections",
-   "Densely populated areas",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 11
- },
- {
-  "id": 80,
-  "q": "On what type of road is public transport not allowed?",
-  "options": [
-   "Unpaved roads",
-   "Gravel roads",
-   "Roads without a designated route",
-   "Hilly roads"
-  ],
-  "answer": 2,
-  "page": 11
- },
- {
-  "id": 81,
-  "q": "Which of the following is not considered heavy equipment?",
-  "options": [
-   "Dozer",
-   "Minibus",
-   "Loader",
-   "Mobile crane"
-  ],
-  "answer": 1,
-  "page": 11
- },
- {
-  "id": 82,
-  "q": "When was the first vehicle introduced in Nepal?",
-  "options": [
-   "1958 B.S.",
-   "2021 B.S.",
-   "2000 B.S.",
-   "2049 B.S."
-  ],
-  "answer": 0,
-  "page": 11
- },
- {
-  "id": 83,
-  "q": "What is the color of fog lights?",
-  "options": [
-   "Red",
-   "Yellow",
-   "Green",
-   "Blue"
-  ],
-  "answer": 1,
-  "page": 11
- },
- {
-  "id": 84,
-  "q": "Why is \"Ambulance\" written in reverse on the front of an ambulance?",
-  "options": [
-   "So that vehicles in front can read it correctly in their rear-view mirror",
-   "Just a trend",
-   "To look different from others",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 11
- },
- {
-  "id": 85,
-  "q": "How should a vehicle be stopped on an uphill road?",
-  "options": [
-   "By applying handbrake",
-   "Putting it in neutral",
-   "Turning on the headlights",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 12
- },
- {
-  "id": 86,
-  "q": "What is the first required certificate to obtain a driver’s license in Nepal for a citizen?",
-  "options": [
-   "Certificate from a driving school",
-   "Health check-up certificate",
-   "Nepali citizenship certificate",
-   "Academic qualification certificate"
-  ],
-  "answer": 2,
-  "page": 12
- },
- {
-  "id": 87,
-  "q": "What is the process of transferring a vehicle registered in one transport office to another called?",
-  "options": [
-   "Transfer registration",
-   "Renewal",
-   "Re-registration",
-   "Other zone registration"
-  ],
-  "answer": 0,
-  "page": 12
- },
- {
-  "id": 88,
-  "q": "Who is responsible for ensuring fairness in the driving license exam?",
-  "options": [
-   "Transport Management Office",
-   "Examinees",
-   "Traffic Police",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 12
- },
- {
-  "id": 89,
-  "q": "What is referred to as \"peak hours\" during driving?",
-  "options": [
-   "Morning",
-   "Evening",
-   "One hour before and after office open/close",
-   "Tea time"
-  ],
-  "answer": 2,
-  "page": 12
- },
- {
-  "id": 90,
-  "q": "For which vehicle is third-party insurance mandatory?",
-  "options": [
-   "Rental buses and trucks",
-   "Motorcycles",
-   "Private cars",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 12
- },
- {
-  "id": 91,
-  "q": "Who is the chairman of the driver’s license examination committee?",
-  "options": [
-   "Head of Transport Management Office",
-   "Head of Department of Transport Management",
-   "Chief of Traffic Police Office",
-   "Head of Driving Training Center"
-  ],
-  "answer": 0,
-  "page": 12
- },
- {
-  "id": 92,
-  "q": "Who is covered by third-party insurance?",
-  "options": [
-   "Passengers",
-   "Pedestrians",
-   "Vehicle",
-   "Driver"
-  ],
-  "answer": 1,
-  "page": 13
- },
- {
-  "id": 93,
-  "q": "In which cases can the traffic police take action?",
-  "options": [
-   "Driving in the wrong lane",
-   "Driving over the speed limit",
-   "Disobeying traffic signals",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 13
- },
- {
-  "id": 94,
-  "q": "From which side should passengers get off after the vehicle stops?",
-  "options": [
-   "Left",
-   "Right",
-   "Back",
-   "Front"
-  ],
-  "answer": 0,
-  "page": 13
- },
- {
-  "id": 95,
-  "q": "When can a duplicate driving license be obtained?",
-  "options": [
-   "If lost",
-   "If damaged",
-   "If stolen",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 13
- },
- {
-  "id": 96,
-  "q": "What should you do if you find someone else's driving license?",
-  "options": [
-   "Use it yourself",
-   "Take it home",
-   "Submit it to the police",
-   "Ignore it"
-  ],
-  "answer": 2,
-  "page": 13
- },
- {
-  "id": 97,
-  "q": "Which vehicle does not require a route permit?",
-  "options": [
-   "Motorcycle",
-   "Public truck",
-   "Public jeep",
-   "Public bus"
-  ],
-  "answer": 0,
-  "page": 13
- },
- {
-  "id": 98,
-  "q": "Which is the first responsible body to regulate vehicle movement?",
-  "options": [
-   "District Administration Office",
-   "Department of Transport Management",
-   "District Police Office",
-   "Traffic Police Office"
-  ],
-  "answer": 3,
-  "page": 13
- },
- {
-  "id": 99,
-  "q": "What is the maximum speed limit prescribed for a van and pickup vehicle?",
-  "options": [
-   "50 km/h",
-   "60 km/h",
-   "70 km/h",
-   "80 km/h"
-  ],
-  "answer": 3,
-  "page": 13
- },
- {
-  "id": 100,
-  "q": "When was the Department of Transport Management established?",
-  "options": [
-   "2051 B.S.",
-   "2041 B.S.",
-   "2052 B.S.",
-   "2042 B.S."
-  ],
-  "answer": 1,
-  "page": 13
- },
- {
-  "id": 101,
-  "q": "What should be considered while driving in the rain?",
-  "options": [
-   "Brakes may not work",
-   "Vehicle may skid",
+   "Observe where the vehicle in front is heading",
+   "Drive within your own lane as much as possible",
    "Maintain distance from the vehicle ahead",
    "All of the above"
   ],
   "answer": 3,
-  "page": 13
+  "page": 11
  },
  {
-  "id": 102,
-  "q": "Which type of public vehicles cannot be transferred to another owner (name transfer)?",
+  "id": 64,
+  "q": "What should not be done when a vehicle behind is trying to overtake?",
   "options": [
-   "Vehicles that have completed and exceeded 20 years from the year of manufacture.",
-   "Vehicles that have completed and exceeded 15 years from the year of manufacture.",
-   "Vehicles that have completed and exceeded 5 years from the year of manufacture.",
-   "Vehicles that have completed and exceeded 10 years from the year of manufacture."
-  ],
-  "answer": 0,
-  "page": 13
- },
- {
-  "id": 103,
-  "q": "What must be done if a vehicle already registered once through auction is auctioned again?",
-  "options": [
-   "Just auction it",
-   "Drive without registering",
-   "Scrap the vehicle as per rules",
-   "Register the auction as per rules"
-  ],
-  "answer": 2,
-  "page": 14
- },
- {
-  "id": 104,
-  "q": "After how many hours must long-distance public passenger vehicles must take a break?",
-  "options": [
-   "Every 3 hours",
-   "Every 4 hours",
-   "Every 2 hours",
-   "Every 1 hour"
-  ],
-  "answer": 1,
-  "page": 14
- },
- {
-  "id": 105,
-  "q": "From which office is a driver’s license renewed?",
-  "options": [
-   "Transport Management Office",
-   "Department of Transport Management",
-   "Vehicle Testing Office",
-   "Traffic Police Office"
-  ],
-  "answer": 0,
-  "page": 14
- },
- {
-  "id": 106,
-  "q": "What are unsafe places to overtake?",
-  "options": [
-   "Where a continuous (solid) road line extends for a long distance and does not end.",
-   "A narrow road.",
-   "Where there is a No Overtaking sign.",
-   "All of the above."
-  ],
-  "answer": 2,
-  "page": 14
- },
- {
-  "id": 107,
-  "q": "Which vehicles are exempt from vehicle tax?",
-  "options": [
-   "Government vehicles",
-   "Institutional vehicles",
-   "Diplomatic vehicles",
+   "Increase the speed of your own vehicle",
+   "Honk the horn",
+   "Ignore the situation",
    "All of the above"
   ],
-  "answer": 2,
-  "page": 14
+  "answer": 3,
+  "page": 12
  },
  {
-  "id": 108,
-  "q": "What should you do if the engine block of a vehicle breaks?",
+  "id": 65,
+  "q": "Which government body regulates vehicle traffic?",
   "options": [
-   "Go to a workshop and replace it",
-   "Replace it with approval from the Transport Management Office",
-   "Use a block from an old vehicle",
-   "Replace it immediately from the market"
-  ],
-  "answer": 1,
-  "page": 14
- },
- {
-  "id": 109,
-  "q": "In a vehicle equipped with a Hydraulic Brake system, if the brake pedal feels (very spongy) compresses like rubber but the brakes do not work effectively when pressed, what is the main cause?",
-  "options": [
-   "Because the brake pads are new.",
-   "Because air has entered the brake pipeline (brake lines).",
-   "Because the wheel alignment of the vehicle is incorrect.",
-   "Because the tires have excessive air pressure."
-  ],
-  "answer": 1,
-  "page": 14
- },
- {
-  "id": 110,
-  "q": "What test must be passed to convert a foreign driver’s license as per the Motor Vehicle and Transport Management Act, 2049?",
-  "options": [
-   "Written",
-   "Oral",
-   "Practical",
-   "None"
+   "Department of Transport Management",
+   "Traffic Police",
+   "Transport Management Offices",
+   "All of the above"
   ],
   "answer": 3,
-  "page": 15
+  "page": 12
  },
  {
-  "id": 111,
-  "q": "What is the provision in Nepal regarding international driving permits?",
+  "id": 66,
+  "q": "Which gear should be used if the wheel is submerged in water?",
   "options": [
-   "Automatically invalid",
-   "Valid throughout Nepal",
-   "Valid only in Kathmandu Valley",
+   "First gear",
+   "Second gear",
+   "Reverse gear",
+   "Third gear"
+  ],
+  "answer": 0,
+  "page": 12
+ },
+ {
+  "id": 67,
+  "q": "How should a horn be used?",
+  "options": [
+   "Use only when absolutely necessary",
+   "Honk while driving constantly",
+   "Honk less because frequent use drains the battery",
+   "Don’t use the horn at all"
+  ],
+  "answer": 0,
+  "page": 12
+ },
+ {
+  "id": 68,
+  "q": "When should the side indicator be turned on?",
+  "options": [
+   "After the vehicle has turned",
+   "Before turning the vehicle",
+   "While turning the vehicle",
    "None of the above"
   ],
   "answer": 1,
-  "page": 15
+  "page": 12
  },
  {
-  "id": 112,
-  "q": "According to the new amended provision, what will be the renewal period of a driver's license?",
+  "id": 69,
+  "q": "What should be done if the traffic police stop a vehicle for a traffic rule violation?",
   "options": [
-   "5 years",
-   "10 years",
-   "15 years",
+   "Insist there was no mistake",
+   "Stop the vehicle and ask what the mistake was",
+   "Escape from the traffic police",
+   "Abandon the vehicle and run away"
+  ],
+  "answer": 1,
+  "page": 12
+ },
+ {
+  "id": 70,
+  "q": "In what situations should you keep a greater distance from each other when driving?",
+  "options": [
+   "When there is no traffic jam",
+   "When the sun is shining",
+   "When it is not raining",
+   "When there is fog or mist"
+  ],
+  "answer": 3,
+  "page": 12
+ },
+ {
+  "id": 71,
+  "q": "What should you do when the vehicle of a Very Important Person (VIP/VVIP) is passing?",
+  "options": [
+   "Pull your vehicle to the side",
+   "Honk the horn",
+   "Slow down your vehicle",
    "All of the above"
   ],
-  "answer": 1,
-  "page": 15
+  "answer": 0,
+  "page": 12
  },
  {
-  "id": 113,
-  "q": "Which light should turns on while turning a vehicle?",
+  "id": 72,
+  "q": "What should you do if a siren-equipped emergency vehicle comes behind your vehicle?",
   "options": [
-   "Brake light",
-   "Side light",
-   "Fog light",
-   "Headlight"
+   "Stop your vehicle",
+   "Slowly move to the side",
+   "Increase your speed",
+   "Overtake"
   ],
   "answer": 1,
-  "page": 15
+  "page": 13
  },
  {
-  "id": 114,
-  "q": "Where should a vehicle stop at a red light or traffic signal?",
+  "id": 73,
+  "q": "In the L.P.S.E. (Drug Test), what does THC stand for?",
+  "options": [
+   "Tetra Hydro Cannabinols",
+   "Technical Hydro Camera",
+   "Tetra Hyper Canals",
+   "Tetra Hyper Cannabinols"
+  ],
+  "answer": 0,
+  "page": 13
+ },
+ {
+  "id": 74,
+  "q": "What is the function of the accelerator?",
+  "options": [
+   "Used in top gear",
+   "Increases the speed of the vehicle",
+   "Maintains air pressure",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 13
+ },
+ {
+  "id": 75,
+  "q": "Where should you stop your vehicle at a red light or traffic signal?",
   "options": [
    "On the zebra crossing",
    "In the left lane",
@@ -1365,362 +897,650 @@ window.OFFICIAL_QUESTIONS = [
    "On the white or yellow line"
   ],
   "answer": 2,
-  "page": 15
+  "page": 13
  },
  {
-  "id": 115,
-  "q": "What can happen if a vehicle's fuel system leaks?",
+  "id": 76,
+  "q": "What is the purpose of honking the horn at a bend/turn?",
+  "options": [
+   "To make noise",
+   "To alert other drivers",
+   "To have fun",
+   "To increase traffic"
+  ],
+  "answer": 1,
+  "page": 13
+ },
+ {
+  "id": 77,
+  "q": "In what places should vehicle speed be reduced?",
+  "options": [
+   "At a T-junction",
+   "At a crossroad",
+   "In densely populated areas",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 13
+ },
+ {
+  "id": 78,
+  "q": "What should be done for safer motorcycle riding downhill?",
+  "options": [
+   "Turn on the headlight",
+   "Press the clutch",
+   "Use first gear and brake slowly",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 13
+ },
+ {
+  "id": 79,
+  "q": "Which vehicle drivers are not required to carry vehicle documents while traveling?",
+  "options": [
+   "Moped",
+   "Scooter",
+   "Motorcycle",
+   "Geared bicycle"
+  ],
+  "answer": 3,
+  "page": 13
+ },
+ {
+  "id": 80,
+  "q": "What type of road is suitable for riding a motorcycle in first gear?",
+  "options": [
+   "Uphill road",
+   "Flat road",
+   "Curvy road",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 13
+ },
+ {
+  "id": 81,
+  "q": "What is the responsibility of a driver in case of an accident?",
+  "options": [
+   "Not removing the vehicle or other objects from the road",
+   "Informing the police immediately (100 or 103)",
+   "Sending the injured to the hospital immediately",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 14
+ },
+ {
+  "id": 82,
+  "q": "While riding which vehicle is the use of a helmet not mandatory?",
+  "options": [
+   "Motorcycle",
+   "Scooter",
+   "Bicycle",
+   "Moped"
+  ],
+  "answer": 2,
+  "page": 14
+ },
+ {
+  "id": 83,
+  "q": "What is meant by safe parking?",
+  "options": [
+   "Parking in a no-parking zone",
+   "Parking in a designated parking area",
+   "Parking in any space",
+   "Parking on the road"
+  ],
+  "answer": 1,
+  "page": 14
+ },
+ {
+  "id": 84,
+  "q": "During thick fog or mist, which light should be turned on to see the vehicle?",
+  "options": [
+   "Headlight",
+   "Brake light",
+   "Fog light",
+   "Side light"
+  ],
+  "answer": 2,
+  "page": 14
+ },
+ {
+  "id": 85,
+  "q": "When does the red rear light of a vehicle turn on?",
+  "options": [
+   "When accelerating",
+   "When pressing the clutch",
+   "When honking",
+   "When braking"
+  ],
+  "answer": 3,
+  "page": 14
+ },
+ {
+  "id": 86,
+  "q": "Which of the following is not considered an electric vehicle?",
+  "options": [
+   "E-rickshaw",
+   "Trolley bus",
+   "Gas-powered tempo",
+   "Electric vehicle (EV)"
+  ],
+  "answer": 2,
+  "page": 14
+ },
+ {
+  "id": 87,
+  "q": "How should you drive near a hospital or school?",
+  "options": [
+   "Carefully",
+   "Slowly",
+   "Without honking",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 14
+ },
+ {
+  "id": 88,
+  "q": "What happens when tire pressure is low?",
   "options": [
    "Mileage increases",
-   "Pollution decreases",
-   "Risk of fire and pollution",
-   "All of the above"
+   "Control gets better",
+   "Fuel consumption increases",
+   "Speed increases"
   ],
   "answer": 2,
-  "page": 15
+  "page": 14
  },
  {
-  "id": 116,
-  "q": "Which vehicles can be renewed for up to 5 years at once by an authorized officer?",
+  "id": 89,
+  "q": "What is the main function of the engine?",
   "options": [
-   "Government vehicles",
-   "Public enterprise and diplomatic vehicles",
-   "Private vehicles",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 15
- },
- {
-  "id": 117,
-  "q": "What type of vehicle is a fire truck?",
-  "options": [
-   "Passenger vehicle",
-   "Goods vehicle",
-   "Hearse",
-   "Fire control vehicle"
-  ],
-  "answer": 3,
-  "page": 15
- },
- {
-  "id": 118,
-  "q": "What happens if the accelerator is pressed continuously while driving?",
-  "options": [
-   "Vehicle will be damaged",
-   "Traffic police may fine",
-   "Vehicle speed increases",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 15
- },
- {
-  "id": 119,
-  "q": "Under which authority do Transport Management Offices operate?",
-  "options": [
-   "Department of Transport Management",
-   "Provincial Ministry related to Transport",
-   "Under the federal government",
-   "None of the above"
+   "To keep the vehicle in balance",
+   "To convert fuel into power",
+   "To apply brakes",
+   "To turn the steering"
   ],
   "answer": 1,
-  "page": 16
+  "page": 14
  },
  {
-  "id": 120,
-  "q": "When should greater distance be maintained between vehicles?",
+  "id": 90,
+  "q": "What should be done when approaching a T- junction?",
   "options": [
-   "On wide roads",
-   "when it is sunny",
-   "On flat roads",
-   "When it's foggy, misty, or rainy"
-  ],
-  "answer": 3,
-  "page": 16
- },
- {
-  "id": 121,
-  "q": "What should not be done while driving?",
-  "options": [
-   "Talking on the phone",
-   "Drinking alcohol",
-   "Overtaking recklessly",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 16
- },
- {
-  "id": 122,
-  "q": "From where should pedestrians cross the road?",
-  "options": [
-   "Any preferred place",
-   "Prohibited crossing areas",
-   "Where there are no traffic signals",
-   "Zebra crossing"
-  ],
-  "answer": 3,
-  "page": 16
- },
- {
-  "id": 123,
-  "q": "What is the duty of a driver?",
-  "options": [
-   "Collecting fare",
-   "Driving after checking the vehicle's condition",
-   "Stopping vehicle recklessly on roads",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 16
- },
- {
-  "id": 124,
-  "q": "What should be done while driving in urban areas?",
-  "options": [
-   "Limit speed",
-   "Increase speed",
+   "Let vehicles from left and right pass",
    "Stop the vehicle",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 16
- },
- {
-  "id": 125,
-  "q": "What is mandatory while driving?",
-  "options": [
-   "Wearing a seatbelt",
-   "Wearing glasses",
-   "Wearing a jacket",
+   "Slow down and proceed only when the way is clear",
    "All of the above"
   ],
-  "answer": 0,
-  "page": 16
+  "answer": 2,
+  "page": 15
  },
  {
-  "id": 126,
-  "q": "What does “vehicle security” mean?",
+  "id": 91,
+  "q": "In what order do traffic lights operate on the road?",
   "options": [
-   "Parking on the road",
-   "Putting the vehicle in neutral",
-   "Locking the vehicle",
-   "Parking on a slope"
+   "Green, Red, Yellow",
+   "Red, Green, Yellow",
+   "Green, Yellow, Red",
+   "Yellow, Green, Red"
   ],
   "answer": 2,
-  "page": 16
+  "page": 15
  },
  {
-  "id": 127,
-  "q": "Why do vehicle brakes fail?",
+  "id": 92,
+  "q": "What color is the fog light in front of a vehicle?",
   "options": [
-   "Overheating brakes",
-   "Brake pipe bursting",
-   "Lack of brake oil",
+   "Red",
+   "Yellow",
+   "Green",
+   "Blue"
+  ],
+  "answer": 1,
+  "page": 15
+ },
+ {
+  "id": 93,
+  "q": "In which situations should a vehicle be stopped?",
+  "options": [
+   "When traffic lights at intersections signal to stop",
+   "At zebra crossings where people are crossing",
+   "When a traffic officer signals to stop",
    "All of the above"
   ],
   "answer": 3,
-  "page": 16
+  "page": 15
  },
  {
-  "id": 128,
-  "q": "What does a line drawn in the center of the road indicate?",
-  "options": [
-   "No racing",
-   "Lane separation",
-   "No road crossing",
-   "No overtaking"
-  ],
-  "answer": 1,
-  "page": 16
- },
- {
-  "id": 129,
-  "q": "Where should the vehicle registration certificate (bluebook) be kept?",
+  "id": 94,
+  "q": "Where should the Bluebook (vehicle registration document) be kept?",
   "options": [
    "At home",
+   "At the Transport Office",
    "With the driver",
-   "In the office",
-   "With the vehicle owner"
+   "Anywhere"
+  ],
+  "answer": 2,
+  "page": 15
+ },
+ {
+  "id": 95,
+  "q": "In a petrol-powered motorcycle, what does the right foot control?",
+  "options": [
+   "Clutch",
+   "Brake",
+   "Accelerator",
+   "All of the above"
   ],
   "answer": 1,
+  "page": 15
+ },
+ {
+  "id": 96,
+  "q": "What kind of clothing is best for a scooter or motorcycle rider to wear at night?",
+  "options": [
+   "Fluorescent jacket (Reflective Suspension Belt) or bright clothing",
+   "Life jacket",
+   "Raincoat",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 15
+ },
+ {
+  "id": 97,
+  "q": "What does the left foot control on a petrol-powered motorcycle?",
+  "options": [
+   "Clutch",
+   "Brake",
+   "Accelerator",
+   "Gear"
+  ],
+  "answer": 3,
+  "page": 15
+ },
+ {
+  "id": 98,
+  "q": "How do police check if a driver has consumed alcohol during inspection?",
+  "options": [
+   "By using a breathalyzer",
+   "By asking them to drive fast",
+   "By asking the driver",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 15
+ },
+ {
+  "id": 99,
+  "q": "What happens if you drive recklessly and aggressively?",
+  "options": [
+   "You arrive quickly",
+   "You defeat others",
+   "An accident can happen",
+   "All of the above"
+  ],
+  "answer": 2,
+  "page": 15
+ },
+ {
+  "id": 100,
+  "q": "What does the left hand control on a petrol-powered motorcycle?",
+  "options": [
+   "Clutch",
+   "Brake",
+   "Accelerator",
+   "Both A and B"
+  ],
+  "answer": 0,
   "page": 16
  },
  {
-  "id": 130,
-  "q": "When is the side indicator turned on?",
+  "id": 101,
+  "q": "What does the right hand control on a two- wheeler?",
   "options": [
-   "While changing lanes",
-   "While overtaking",
-   "While parking the vehicle",
-   "Both (a) and (b)"
+   "Clutch",
+   "Front brake",
+   "Accelerator",
+   "Both B and C"
+  ],
+  "answer": 3,
+  "page": 16
+ },
+ {
+  "id": 102,
+  "q": "On which wheel does the foot brake work in a petrol- powered motorcycle?",
+  "options": [
+   "Both wheels",
+   "Front wheel",
+   "Rear wheel",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 16
+ },
+ {
+  "id": 103,
+  "q": "Which gear is not found on a petrol-powered motorcycle?",
+  "options": [
+   "Neutral",
+   "First gear",
+   "Reverse gear",
+   "Second gear"
+  ],
+  "answer": 2,
+  "page": 16
+ },
+ {
+  "id": 104,
+  "q": "On what kind of road is brake failure most dangerous?",
+  "options": [
+   "Downhill road",
+   "Paved road",
+   "Flat road",
+   "Dirt road"
+  ],
+  "answer": 0,
+  "page": 16
+ },
+ {
+  "id": 105,
+  "q": "What should be paid attention to while riding a motorcycle/scooter?",
+  "options": [
+   "Condition of the vehicle",
+   "Road condition",
+   "Weather condition",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 16
+ },
+ {
+  "id": 106,
+  "q": "What should be done to maintain the tires of a motorcycle/scooter?",
+  "options": [
+   "Ride in top gear",
+   "Ride with low air pressure",
+   "Maintain correct air pressure",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 16
+ },
+ {
+  "id": 107,
+  "q": "How do you start your motorcycle?",
+  "options": [
+   "Check the gear",
+   "Apply the brake",
+   "Check the fuel",
+   "All of above"
+  ],
+  "answer": 3,
+  "page": 16
+ },
+ {
+  "id": 108,
+  "q": "What is the maximum speed limit in urban areas?",
+  "options": [
+   "10 km/h",
+   "20 km/h",
+   "40 km/h",
+   "No specific limit"
+  ],
+  "answer": 2,
+  "page": 16
+ },
+ {
+  "id": 109,
+  "q": "Where vehicles should be driven at a slower speed?",
+  "options": [
+   "Under an overpass",
+   "On a one-way street",
+   "On a two-way street",
+   "At pedestrian crossings"
+  ],
+  "answer": 3,
+  "page": 16
+ },
+ {
+  "id": 110,
+  "q": "What condition of a motorcycle/scooter makes it unfit for driving?",
+  "options": [
+   "Faded paint",
+   "Runs on gas",
+   "No rear seat belt",
+   "Broken brakes"
   ],
   "answer": 3,
   "page": 17
  },
  {
-  "id": 131,
-  "q": "Within how many days must the loss of a driver’s license be reported?",
+  "id": 111,
+  "q": "What quality should a driver possess?",
   "options": [
-   "7 days",
-   "15 days",
-   "1 month",
-   "2 months"
+   "Patience",
+   "Kindness toward others",
+   "Ability to anticipate situations",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 18
+  "answer": 3,
+  "page": 17
  },
  {
-  "id": 132,
-  "q": "How long after expiry can a driver’s license be renewed without incurring a fine?",
+  "id": 112,
+  "q": "Where is parking a vehicle not allowed?",
   "options": [
-   "30 days",
-   "90 days",
-   "60 days",
-   "150 days"
+   "In front of house or office gates",
+   "At the zebra crossing",
+   "In the middle of the road",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 18
+  "answer": 3,
+  "page": 17
  },
  {
-  "id": 133,
-  "q": "What is the minimum age requirement to obtain a car/jeep driver’s license?",
+  "id": 113,
+  "q": "What should a driver do at a zebra crossing?",
   "options": [
-   "16 years",
-   "17 years",
-   "18 years",
-   "20 years"
-  ],
-  "answer": 2,
-  "page": 18
- },
- {
-  "id": 134,
-  "q": "After how many violations of driver conditions can the license be suspended?",
-  "options": [
-   "3 times",
-   "4 times",
-   "5 times",
-   "6 times"
+   "Honk the horn",
+   "Increase speed",
+   "Proceed, considering the condition of pedestrians",
+   "Stop and wait"
   ],
   "answer": 2,
-  "page": 18
+  "page": 17
  },
  {
-  "id": 135,
-  "q": "After how many years of holding a car or jeep license, can a person apply for a heavy vehicle license?",
+  "id": 114,
+  "q": "What should you do if your motorcycle breaks down in the middle of the road?",
   "options": [
-   "1 year",
-   "2 years",
-   "3 years",
-   "4 years"
+   "Use the double stand",
+   "Turn on the wiper",
+   "Increase speed",
+   "Move to the side safely, considering traffic"
   ],
-  "answer": 1,
-  "page": 18
+  "answer": 3,
+  "page": 17
  },
  {
-  "id": 136,
-  "q": "Which office handles vehicle ownership transfers?",
+  "id": 115,
+  "q": "In what situation should you switch from high beam to low beam headlights?",
   "options": [
-   "Traffic Police Office",
-   "District Police Office",
-   "Transport Management Office",
-   "None of the above"
-  ],
-  "answer": 2,
-  "page": 18
- },
- {
-  "id": 137,
-  "q": "What is the maximum speed limit in densely populated areas?",
-  "options": [
-   "40 km/h",
-   "50 km/h",
-   "60 km/h",
-   "70 km/h"
-  ],
-  "answer": 0,
-  "page": 18
- },
- {
-  "id": 138,
-  "q": "What happens if a driver violates traffic rules more than five times during the probationary period?",
-  "options": [
-   "The permanent driving license is issued immediately.",
-   "The driver's license is not converted into a permanent license.",
-   "No action is taken.",
-   "The vehicle is confiscated."
-  ],
-  "answer": 1,
-  "page": 18
- },
- {
-  "id": 139,
-  "q": "After how long does a probationary driver’s license become permanent?",
-  "options": [
-   "6 months",
-   "1 year",
-   "2 years",
+   "When no vehicles are visible on the road",
+   "When vehicles are approaching from the opposite direction",
+   "When the road ahead is not clearly visible",
    "None of the above"
   ],
   "answer": 1,
-  "page": 18
+  "page": 17
  },
  {
-  "id": 140,
-  "q": "If a driver's address changes, within how many days must the concerned office be notified?",
+  "id": 116,
+  "q": "When is it dangerous to ride a motorcycle while pressing the clutch?",
   "options": [
-   "Within 7 days",
-   "Within 15 days",
-   "Within 1 month",
-   "Within 45 days"
+   "On a downhill",
+   "At high speed",
+   "On curves",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 17
+ },
+ {
+  "id": 117,
+  "q": "What causes a motorcycle’s speed to increase?",
+  "options": [
+   "When the choke is turned on",
+   "When downshifting gears",
+   "When the accelerator is pressed",
+   "All of the above"
   ],
   "answer": 2,
+  "page": 17
+ },
+ {
+  "id": 118,
+  "q": "In which situation should you not signal to overtake another vehicle?",
+  "options": [
+   "On a turn",
+   "When a vehicle is coming from the opposite direction",
+   "When the road ahead is narrow",
+   "All of the above"
+  ],
+  "answer": 3,
   "page": 18
  },
  {
-  "id": 141,
-  "q": "How many seats are reserved for women in public vehicles?",
+  "id": 119,
+  "q": "Who is considered a driver?",
   "options": [
-   "2 seats",
-   "3 seats",
-   "6 seats",
-   "5 seats"
+   "A skilled vehicle operator",
+   "A person with a valid driver’s license",
+   "Someone knowledgeable about automobiles",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 18
+ },
+ {
+  "id": 120,
+  "q": "What does a scooter rider control with the right foot?",
+  "options": [
+   "Clutch",
+   "Rear brake",
+   "Front brake",
+   "None of the above"
+  ],
+  "answer": 3,
+  "page": 18
+ },
+ {
+  "id": 121,
+  "q": "What are the responsibilities of a vehicle driver?",
+  "options": [
+   "Drive safely",
+   "Follow lane discipline",
+   "Drive according to traffic signals",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 18
+ },
+ {
+  "id": 122,
+  "q": "What must a motorcycle rider always carry?",
+  "options": [
+   "Bluebook",
+   "Driver’s license",
+   "Helmet",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 18
+ },
+ {
+  "id": 123,
+  "q": "Where is overtaking not allowed?",
+  "options": [
+   "At T-junctions",
+   "At crossroads",
+   "On turns or curves",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 18
+ },
+ {
+  "id": 124,
+  "q": "Which vehicles must be given way while driving?",
+  "options": [
+   "Vehicles coming uphill",
+   "VIP vehicles",
+   "Emergency vehicles",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 18
+ },
+ {
+  "id": 125,
+  "q": "What happens when driving in a tired state?",
+  "options": [
+   "It is safe",
+   "It is risky",
+   "It is good",
+   "Fast"
+  ],
+  "answer": 1,
+  "page": 18
+ },
+ {
+  "id": 126,
+  "q": "What are the essential qualities of a driver?",
+  "options": [
+   "Alertness",
+   "Patience",
+   "Politeness",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 19
+ },
+ {
+  "id": 127,
+  "q": "What does a breathalyzer do?",
+  "options": [
+   "Checks for alcohol consumption",
+   "Checks for drug use",
+   "Checks speed of the vehicle",
+   "Checks tire pressure"
   ],
   "answer": 0,
-  "page": 18
- },
- {
-  "id": 142,
-  "q": "How long after expiry can a vehicle registration certificate be renewed without a fine?",
-  "options": [
-   "Within 1 month",
-   "Within 2 months",
-   "Within 3 months",
-   "Within 4 months"
-  ],
-  "answer": 2,
   "page": 19
  },
  {
-  "id": 143,
-  "q": "What is the penalty for causing death by intentionally driving with malicious intent?",
+  "id": 128,
+  "q": "Who should be given first priority at a zebra crossing?",
   "options": [
-   "No punishment",
-   "10 years imprisonment",
-   "Life imprisonment",
-   "20 years imprisonment"
+   "Pedestrians",
+   "Large vehicles",
+   "Vehicles trying to overtake from behind",
+   "All of the above"
   ],
-  "answer": 2,
+  "answer": 0,
   "page": 19
  },
  {
-  "id": 144,
-  "q": "What type of charger is generally used for charging electric vehicles?",
+  "id": 129,
+  "q": "What does a white double line on the road signify?",
   "options": [
-   "AC Charger",
-   "DC Charger",
+   "No overtaking",
+   "No lane change",
    "Both A and B",
    "None of the above"
   ],
@@ -1728,320 +1548,164 @@ window.OFFICIAL_QUESTIONS = [
   "page": 19
  },
  {
-  "id": 145,
-  "q": "What is the fee for adding heavy vehicle categories to a driver's license?",
+  "id": 130,
+  "q": "What does \"L.P.S.E.\" stand for?",
   "options": [
-   "NPR 500",
-   "NPR 1,000",
-   "NPR 1,500",
-   "NPR 2,000"
-  ],
-  "answer": 0,
-  "page": 19
- },
- {
-  "id": 146,
-  "q": "What is the application fee for a driver’s license?",
-  "options": [
-   "NPR 100",
-   "NPR 500",
-   "NPR 300",
-   "NPR 400"
+   "Alcohol consumption",
+   "Drug consumption",
+   "Reckless driving",
+   "None of the above"
   ],
   "answer": 1,
   "page": 19
  },
  {
-  "id": 147,
-  "q": "How many passengers can be accommodated in a minibus, including the driver?",
+  "id": 131,
+  "q": "Within how long can a driving license be renewed after expiry without a fine?",
   "options": [
-   "14 people",
-   "20 people",
-   "25 people",
-   "30 people"
-  ],
-  "answer": 2,
-  "page": 19
- },
- {
-  "id": 148,
-  "q": "What is the renewal fee for a Category \"B\" driver’s license?",
-  "options": [
-   "NPR 1,500",
-   "NPR 2,000",
-   "NPR 2,500",
-   "NPR 3,000"
-  ],
-  "answer": 1,
-  "page": 19
- },
- {
-  "id": 149,
-  "q": "What is the required coverage amount for third-party vehicle insurance?",
-  "options": [
-   "NPR 200,000",
-   "NPR 300,000",
-   "NPR 400,000",
-   "NPR 500,000"
-  ],
-  "answer": 3,
-  "page": 19
- },
- {
-  "id": 150,
-  "q": "What is the punishment for driving an unregistered vehicle according to the Vehicle and Transport Management Act, 2049?",
-  "options": [
-   "Fine of NPR 500 to 1,000",
-   "Fine of NPR 1,000 to 5,000",
-   "1 month imprisonment",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 19
- },
- {
-  "id": 151,
-  "q": "Whose approval is required to change a vehicle's color, seating capacity, engine, or chassis?",
-  "options": [
-   "Police Office",
-   "Transport Entrepreneurs' Committee",
-   "Authorized Officer",
-   "Local Government"
-  ],
-  "answer": 2,
-  "page": 19
- },
- {
-  "id": 152,
-  "q": "How many seats are reserved for disabled persons in large local public transport?",
-  "options": [
-   "2 seats",
-   "3 seats",
-   "4 seats",
-   "5 seats"
-  ],
-  "answer": 0,
-  "page": 19
- },
- {
-  "id": 153,
-  "q": "For how long can a driver's license be suspended?",
-  "options": [
+   "1 month",
+   "2 months",
    "3 months",
-   "5 months",
-   "6 months",
-   "8 months"
+   "4 months"
   ],
   "answer": 2,
-  "page": 19
+  "page": 20
  },
  {
-  "id": 154,
-  "q": "Which section of the Act applies if a driver, despite knowing that their manner of driving could result in someone's death, drives negligently and causes a fatality?",
+  "id": 132,
+  "q": "What is the punishment if someone drives with the intent to kill and causes death?",
   "options": [
-   "Section 161(2)",
-   "Section 161",
-   "Both (a) and (b)",
-   "No section applies."
+   "Nothing happens",
+   "Life imprisonment with property confiscation",
+   "Life imprisonment",
+   "20 years of imprisonment"
+  ],
+  "answer": 2,
+  "page": 20
+ },
+ {
+  "id": 133,
+  "q": "What color letters are used on the embossed number plate of a government motorcycle?",
+  "options": [
+   "Black letter on a white plate",
+   "Black yellow letter on a yellow plate",
+   "Red letter on a white plate",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 20
+ },
+ {
+  "id": 134,
+  "q": "What is the maximum speed limit for motorcycles per hour?",
+  "options": [
+   "50 km/h",
+   "60 km/h",
+   "70 km/h",
+   "No such rule"
   ],
   "answer": 0,
   "page": 20
  },
  {
-  "id": 155,
-  "q": "If a vehicle registration certificate is not renewed within how many years, will it be automatically canceled?",
+  "id": 135,
+  "q": "Up to how many years old public vehicles are not allowed to operate?",
   "options": [
-   "1 year",
-   "3 years",
-   "5 years",
-   "7 years"
-  ],
-  "answer": 2,
-  "page": 20
- },
- {
-  "id": 156,
-  "q": "In case of the death of the vehicle owner, within how many days must the heir submit an application for transfer of title?",
-  "options": [
-   "15 days",
-   "30 days",
-   "35 days",
-   "45 days"
-  ],
-  "answer": 2,
-  "page": 20
- },
- {
-  "id": 157,
-  "q": "If a vehicle registration certificate is lost or damaged, within how many days must a duplicate application be submitted?",
-  "options": [
-   "Within 3 days",
-   "Within 7 days",
-   "Within 15 days",
-   "Within 30 days"
-  ],
-  "answer": 2,
-  "page": 20
- },
- {
-  "id": 158,
-  "q": "What is the penalty for driving a vehicle without a pollution clearance sticker on restricted roads?",
-  "options": [
-   "Imprisonment",
-   "Vehicle seizure",
-   "Ban on future driving",
-   "Driver fined"
-  ],
-  "answer": 3,
-  "page": 20
- },
- {
-  "id": 159,
-  "q": "If a license renewal is delayed by one year, what is the additional fine?",
-  "options": [
-   "150%",
-   "50%",
-   "1000%",
-   "200%"
-  ],
-  "answer": 3,
-  "page": 20
- },
- {
-  "id": 160,
-  "q": "What is the minimum age required to obtain a heavy vehicle driver’s license under the Vehicle Act?",
-  "options": [
-   "16 years",
-   "18 years",
-   "21 years",
+   "10 years",
+   "15 years",
+   "20 years",
    "25 years"
   ],
   "answer": 2,
   "page": 20
  },
  {
-  "id": 161,
-  "q": "How often should emission testing be conducted for private vehicles?",
+  "id": 136,
+  "q": "In which of the following conditions can traffic police take action?",
   "options": [
-   "Every 3 months",
-   "Every 6 months",
-   "Every 1 year",
-   "Every 2 years"
-  ],
-  "answer": 2,
-  "page": 20
- },
- {
-  "id": 162,
-  "q": "Within how many days of customs clearance must a vehicle be registered?",
-  "options": [
-   "Within 10 days",
-   "Within 15 days",
-   "Within 20 days",
-   "Within 25 days"
-  ],
-  "answer": 1,
-  "page": 20
- },
- {
-  "id": 163,
-  "q": "According to weight, what defines a heavy vehicle?",
-  "options": [
-   "More than 10 tons",
-   "4 to 10 tons",
-   "Less than 4 tons",
-   "1 ton"
-  ],
-  "answer": 0,
-  "page": 20
- },
- {
-  "id": 164,
-  "q": "According to weight, what defines a medium vehicle?",
-  "options": [
-   "10 tons",
-   "1 to 4 tons",
-   "4 to 10 tons",
-   "1 ton"
-  ],
-  "answer": 2,
-  "page": 20
- },
- {
-  "id": 165,
-  "q": "According to weight, what defines a light vehicle?",
-  "options": [
-   "10 tons",
-   "Less than 4 tons",
-   "Less than 1 ton",
-   "1 ton"
-  ],
-  "answer": 1,
-  "page": 20
- },
- {
-  "id": 166,
-  "q": "Who is responsible for the compensation to be paid to the heirs of a person who dies in a vehicle accident?",
-  "options": [
-   "The driver",
-   "The vehicle owner or manager",
-   "Both A and B",
-   "Neither"
-  ],
-  "answer": 1,
-  "page": 21
- },
- {
-  "id": 167,
-  "q": "Within how long must the transport office be notified if a vehicle owner's permanent address changes?",
-  "options": [
-   "1 year",
-   "1 month",
-   "5 months",
-   "2 years"
-  ],
-  "answer": 1,
-  "page": 21
- },
- {
-  "id": 168,
-  "q": "Which parts of a vehicle cannot be altered without approval from the authorized official?",
-  "options": [
-   "Engine",
-   "Chassis",
-   "Color",
+   "Driving without number plate",
+   "Driving under influence",
+   "Driving on the wrong side",
    "All of the above"
+  ],
+  "answer": 3,
+  "page": 20
+ },
+ {
+  "id": 137,
+  "q": "What type of vehicles can be driven with a category 'A' driving license?",
+  "options": [
+   "Car",
+   "Tractor",
+   "Motorcycle, scooter, moped and E Scooter",
+   "Auto-rickshaw"
+  ],
+  "answer": 2,
+  "page": 20
+ },
+ {
+  "id": 138,
+  "q": "What is a vehicle called that is authorized to provide transport services to foreign tourists?",
+  "options": [
+   "Public vehicle",
+   "Meter taxi",
+   "Tourist vehicle",
+   "Shared vehicle"
+  ],
+  "answer": 2,
+  "page": 20
+ },
+ {
+  "id": 139,
+  "q": "What type of vehicles can be driven with a class 'K' driving license?",
+  "options": [
+   "Motorcycle and scooter",
+   "Scooter and moped",
+   "Motorcycle, scooter, and moped",
+   "Motorcycle and moped"
+  ],
+  "answer": 1,
+  "page": 20
+ },
+ {
+  "id": 140,
+  "q": "After how many violations of the rules can a driving license be suspended?",
+  "options": [
+   "2 times",
+   "3 times",
+   "More than 4 times",
+   "More than 5 times"
   ],
   "answer": 3,
   "page": 21
  },
  {
-  "id": 169,
-  "q": "After a driver's license expires, within how many years can it be renewed by paying a fine?",
+  "id": 141,
+  "q": "After how many rule violations can a driving license be suspended?",
   "options": [
-   "5 years",
-   "3 years",
-   "2 years",
-   "7 years"
+   "More than 3 times",
+   "More than 4 times",
+   "More than 5 times",
+   "More than 1 time"
   ],
-  "answer": 0,
+  "answer": 2,
   "page": 21
  },
  {
-  "id": 170,
-  "q": "After passing the trial (practical) exam, within how many days must the license fee be paid?",
+  "id": 142,
+  "q": "Which office issues a recommendation letter for a lost driving license?",
   "options": [
-   "Within 18 months",
-   "Within 5 years",
-   "Within 15 days",
-   "Within 90 days"
+   "Ward office",
+   "District administration office",
+   "Traffic police office",
+   "Transport Management Office"
   ],
-  "answer": 0,
+  "answer": 2,
   "page": 21
  },
  {
-  "id": 171,
-  "q": "What is the fee for a duplicate copy of a driver's license?",
+  "id": 143,
+  "q": "What is the application fee for a driving license?",
   "options": [
    "Rs. 200",
    "Rs. 500",
@@ -2052,1485 +1716,1832 @@ window.OFFICIAL_QUESTIONS = [
   "page": 21
  },
  {
-  "id": 172,
-  "q": "Under which conditions can a driver’s license be canceled?",
+  "id": 144,
+  "q": "What is the minimum age required to obtain a motorcycle driving license?",
   "options": [
-   "If disqualified under the Act",
-   "In case of the driver's death",
-   "If voluntarily requested for cancellation",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 21
- },
- {
-  "id": 173,
-  "q": "If a person is expelled from the written exam center for misconduct, how long are they barred from taking the exam again?",
-  "options": [
-   "1 year",
-   "2 months",
-   "3 months",
-   "None of the above"
-  ],
-  "answer": 2,
-  "page": 21
- },
- {
-  "id": 174,
-  "q": "What is the punishment for driving without a driver’s license?",
-  "options": [
-   "Fine of Rs. 500 to Rs. 2000",
-   "Fine of Rs. 200 to Rs. 800",
-   "1-month imprisonment",
-   "6-month imprisonment"
-  ],
-  "answer": 0,
-  "page": 21
- },
- {
-  "id": 175,
-  "q": "What is the term for roads longer than 250 kilometers?",
-  "options": [
-   "Long-distance road",
-   "Local road",
-   "Short road",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 21
- },
- {
-  "id": 176,
-  "q": "Which vehicles are not required to stop at a red light?",
-  "options": [
-   "Vehicles turning left",
-   "Vehicles turning right",
-   "Vehicles going straight",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 22
- },
- {
-  "id": 177,
-  "q": "What is the trial petition for a driver’s license?",
-  "options": [
-   "6 months",
-   "1 year",
-   "3 months",
-   "18 months"
-  ],
-  "answer": 1,
-  "page": 22
- },
- {
-  "id": 178,
-  "q": "What details must be submitted when applying for a driver’s license online?",
-  "options": [
-   "Date of birth",
-   "Mobile number",
-   "Citizenship number",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 22
- },
- {
-  "id": 179,
-  "q": "What is the maximum duration for issuing temporary road permits?",
-  "options": [
-   "14 days",
-   "7 days",
-   "5 days",
-   "One month"
-  ],
-  "answer": 1,
-  "page": 22
- },
- {
-  "id": 180,
-  "q": "Once granted, how long is a road permit valid for?",
-  "options": [
-   "4 months",
-   "6 months",
-   "3 months",
-   "1 year"
-  ],
-  "answer": 0,
-  "page": 22
- },
- {
-  "id": 181,
-  "q": "Within how many days must a road permit be renewed after it expires?",
-  "options": [
-   "4 days",
-   "6 days",
-   "15 days",
-   "1 year"
-  ],
-  "answer": 2,
-  "page": 22
- },
- {
-  "id": 182,
-  "q": "What additional fee is charged if a road permit is renewed within one month after expiration?",
-  "options": [
-   "50%",
-   "25%",
-   "100%",
-   "No extra charge"
-  ],
-  "answer": 2,
-  "page": 22
- },
- {
-  "id": 183,
-  "q": "Which citizens must long-distance public passenger vehicles reserve seats for?",
-  "options": [
-   "Members of Parliament",
-   "Women",
-   "Both (A) and (B)",
-   "Government employees"
-  ],
-  "answer": 2,
-  "page": 22
- },
- {
-  "id": 184,
-  "q": "What is the minimum percentage required to pass the written test for a driver's license?",
-  "options": [
-   "50%",
-   "80%",
-   "60%",
-   "70%"
-  ],
-  "answer": 2,
-  "page": 22
- },
- {
-  "id": 185,
-  "q": "Which documents must be shown to traffic police when requested?",
-  "options": [
-   "Bluebook and License",
-   "Citizenship",
-   "Identity Card",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 22
- },
- {
-  "id": 186,
-  "q": "Within how many days must a canceled driver's license be returned to the authorized officer?",
-  "options": [
-   "7 days",
-   "14 days",
-   "35 days",
-   "15 days"
-  ],
-  "answer": 0,
-  "page": 22
- },
- {
-  "id": 187,
-  "q": "What is the penalty for operating a vehicle with a tampered or altered number plate?",
-  "options": [
-   "3 months imprisonment",
-   "Fine ranging from 1,000 to 15,000",
-   "Confiscation of the vehicle",
-   "6 months imprisonment or a fine ranging from 5,000 to 15,000 along with confiscation of the vehicle"
-  ],
-  "answer": 3,
-  "page": 22
- },
- {
-  "id": 188,
-  "q": "What is the designated insurance amount for drivers and staff of passenger vehicles?",
-  "options": [
-   "Rs. 500,000",
-   "Rs. 200,000",
-   "Rs. 300,000",
-   "Rs. 600,000"
-  ],
-  "answer": 0,
-  "page": 23
- },
- {
-  "id": 189,
-  "q": "What distance defines a local road?",
-  "options": [
-   "Up to 150 kilometers",
-   "Up to 50 kilometers",
-   "Up to 25 kilometers",
-   "More than 250 kilometers"
-  ],
-  "answer": 2,
-  "page": 23
- },
- {
-  "id": 190,
-  "q": "What discount percentage is offered on fares for senior citizens on public vehicles?",
-  "options": [
-   "5%",
-   "50%",
-   "15%",
-   "20%"
-  ],
-  "answer": 1,
-  "page": 23
- },
- {
-  "id": 191,
-  "q": "Which statement is true regarding your driver’s license?",
-  "options": [
-   "Should not renew on time",
-   "Should not let others drive using it",
-   "Do not carry while driving",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 23
- },
- {
-  "id": 192,
-  "q": "After how many years of failure to renew is a vehicle registration considered for re-registration?",
-  "options": [
-   "3 years",
-   "15 years",
-   "7 years",
-   "5 years"
-  ],
-  "answer": 3,
-  "page": 23
- },
- {
-  "id": 193,
-  "q": "Who determines vehicle speed limits and passenger capacity?",
-  "options": [
-   "Department of Transport Management",
-   "District Administration Office",
-   "Traffic Police",
-   "Anyone authorized"
-  ],
-  "answer": 0,
-  "page": 23
- },
- {
-  "id": 194,
-  "q": "When must a vehicle registration certificate be renewed?",
-  "options": [
-   "Within 9 months after expiry",
-   "Within 6 months after expiry",
-   "Within 3 months after expiry",
-   "Within 1 month after expiry"
-  ],
-  "answer": 2,
-  "page": 23
- },
- {
-  "id": 195,
-  "q": "For which vehicles is helmet use not mandatory?",
-  "options": [
-   "Jeep/Van",
-   "Motorcycle",
-   "Scooter",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 24
- },
- {
-  "id": 196,
-  "q": "What is the maximum validity of a temporary vehicle registration certificate?",
-  "options": [
-   "4 months",
-   "6 months",
-   "14 months",
-   "5 years"
-  ],
-  "answer": 1,
-  "page": 24
- },
- {
-  "id": 197,
-  "q": "For how long can a foreign-registered vehicle be allowed to operate in Nepal?",
-  "options": [
-   "1 month",
-   "1 year",
-   "5 years",
-   "Not allowed"
-  ],
-  "answer": 0,
-  "page": 24
- },
- {
-  "id": 198,
-  "q": "What is the minimum age required to obtain a driver’s license for medium and light vehicles?",
-  "options": [
-   "25 years",
    "16 years",
+   "17 years",
    "18 years",
-   "21 years"
-  ],
-  "answer": 2,
-  "page": 24
- },
- {
-  "id": 199,
-  "q": "If a vehicle registration certificate is suspended, within how many days must it be returned to the authorized official after an order?",
-  "options": [
-   "Within 7 days",
-   "Within 15 days",
-   "Within 35 days",
-   "Within 21 days"
+   "20 years"
   ],
   "answer": 0,
-  "page": 24
+  "page": 21
  },
  {
-  "id": 200,
-  "q": "When adding a category to an existing driver’s license, which test is not required?",
+  "id": 145,
+  "q": "Which vehicles are required to have third-party insurance?",
   "options": [
-   "Written",
-   "Practical",
-   "Both",
-   "No test required"
-  ],
-  "answer": 0,
-  "page": 24
- },
- {
-  "id": 201,
-  "q": "What is the minimum percentage required to pass the practical test for a Category B (Car/Jeep/Delivery Van) driving license?",
-  "options": [
-   "50%",
-   "60%",
-   "70%",
-   "80%"
-  ],
-  "answer": 2,
-  "page": 24
- },
- {
-  "id": 202,
-  "q": "What happens if the indicator is not used while taking a U-turn during the practical test for Category B?",
-  "options": [
-   "10 marks are deducted",
-   "15 marks are deducted",
-   "Declared as failed",
-   "Nothing happens"
-  ],
-  "answer": 0,
-  "page": 24
- },
- {
-  "id": 203,
-  "q": "How many marks are awarded for correctly completing the figure- eight section without any mistakes during the practical test for Category B?",
-  "options": [
-   "10 marks",
-   "20 marks",
-   "15 marks",
-   "25 marks"
-  ],
-  "answer": 1,
-  "page": 24
- },
- {
-  "id": 204,
-  "q": "How many times can the engine stop during the practical test for Category B before the test is terminated?",
-  "options": [
-   "1 time",
-   "2 times",
-   "3 times",
-   "4 times"
-  ],
-  "answer": 0,
-  "page": 24
- },
- {
-  "id": 205,
-  "q": "How many marks are deducted if the driver starts driving without wearing a seatbelt in the Category B practical test?",
-  "options": [
-   "2 marks",
-   "4 marks",
-   "No marks deducted",
-   "Declared as disqualified"
-  ],
-  "answer": 1,
-  "page": 24
- },
- {
-  "id": 206,
-  "q": "What is the width of the garage track used in the garage parking test during the Category B practical test?",
-  "options": [
-   "2 meters",
-   "3 meters",
-   "4 meters",
-   "5 meters"
-  ],
-  "answer": 1,
-  "page": 25
- },
- {
-  "id": 207,
-  "q": "How many marks are deducted for not following traffic signals during the practical test for Category B?",
-  "options": [
-   "10 marks",
-   "15 marks",
-   "20 marks",
-   "No marks deducted"
-  ],
-  "answer": 1,
-  "page": 25
- },
- {
-  "id": 208,
-  "q": "If a person injured in a road traffic accident dies after how many days, is the death considered to be caused by that accident?",
-  "options": [
-   "10 days",
-   "15 days",
-   "21 days",
-   "25 days"
-  ],
-  "answer": 2,
-  "page": 25
- },
- {
-  "id": 209,
-  "q": "After passing the written test once, for how long is a candidate allowed to attempt the practical test?",
-  "options": [
-   "1 Month",
-   "2 Months",
-   "12 Months",
-   "18 Months"
-  ],
-  "answer": 3,
-  "page": 25
- },
- {
-  "id": 210,
-  "q": "After passing the written test once, how many attempts are allowed for the practical test at most?",
-  "options": [
-   "1 time",
-   "2 times",
-   "3 times",
-   "4 times"
-  ],
-  "answer": 2,
-  "page": 25
- },
- {
-  "id": 211,
-  "q": "According to the Motor Vehicle and Transport Management Act, 2049 B.S., what is meant by “public place”?",
-  "options": [
-   "Bridge",
-   "Road",
-   "Sidewalk",
+   "Commercial large and small vehicles",
+   "Private large and small vehicles",
+   "Motorcycles and scooters",
    "All of the above"
   ],
   "answer": 3,
-  "page": 25
+  "page": 21
  },
  {
-  "id": 212,
-  "q": "By when must the road tax be paid for a private vehicle?",
+  "id": 146,
+  "q": "After how long of obtaining a driving license must it be renewed?",
   "options": [
-   "End of Ashar (mid-July)",
-   "End of Chaitra (mid-April)",
-   "End of Asoj (mid-October)",
-   "Within 3 months after the expiry date"
+   "6 months",
+   "1 year",
+   "10 years",
+   "5 years"
   ],
   "answer": 3,
-  "page": 25
+  "page": 21
  },
  {
-  "id": 213,
-  "q": "What is the color of the number plate for tourist vehicles in the embossed number plate system?",
+  "id": 147,
+  "q": "Under which level of government do Transport Management Offices operate?",
   "options": [
-   "green",
-   "white",
-   "yellow",
-   "black"
+   "Federal government",
+   "Provincial government",
+   "Local government",
+   "None of the above"
   ],
-  "answer": 2,
-  "page": 25
+  "answer": 1,
+  "page": 21
  },
  {
-  "id": 214,
-  "q": "What type of vehicle is a tourist vehicle considered equivalent to?",
+  "id": 148,
+  "q": "What kind of vehicle does a green number plate indicate?",
   "options": [
-   "Public transport vehicle",
-   "Private vehicle",
-   "Government vehicle",
+   "Tourist vehicle",
+   "Public vehicle",
+   "Institutional vehicle",
    "Diplomatic vehicle"
   ],
   "answer": 0,
+  "page": 21
+ },
+ {
+  "id": 149,
+  "q": "Which of the following is included in the overall behavioral assessment during the practical exam?",
+  "options": [
+   "Basic vehicle check (brakes, tires, mirrors)",
+   "Wearing the helmet strap properly",
+   "Not driving recklessly",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 21
+ },
+ {
+  "id": 150,
+  "q": "If the vehicle registration certificate is not renewed within how many years of expiry, it is automatically canceled?",
+  "options": [
+   "3 years",
+   "5 years",
+   "7 years",
+   "10 years"
+  ],
+  "answer": 1,
+  "page": 21
+ },
+ {
+  "id": 151,
+  "q": "What is the punishment for driving an unregistered vehicle under the Motor Vehicles and Transport Management Act, 2049?",
+  "options": [
+   "Fine from Rs. 500 to 1,000",
+   "Fine from Rs. 1,000 to 5,000",
+   "One-month imprisonment",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 21
+ },
+ {
+  "id": 152,
+  "q": "In the event of failing the written examination or not participating within the examination time limit, after how much time is there a provision to be allowed to give the written examination again?",
+  "options": [
+   "After 15 days",
+   "After 1 month 15 days",
+   "After forty-five days",
+   "After 3 months"
+  ],
+  "answer": 3,
+  "page": 22
+ },
+ {
+  "id": 153,
+  "q": "Where the tax for a scooter/motorcycle should be paid?",
+  "options": [
+   "Inland Revenue Office",
+   "Customs Office",
+   "Transport Management Office and Transport Service Office",
+   "Excise Duty Office"
+  ],
+  "answer": 2,
+  "page": 22
+ },
+ {
+  "id": 154,
+  "q": "Which of the following is considered a public vehicle?",
+  "options": [
+   "Passenger bus",
+   "Diplomatic vehicle",
+   "Private vehicle",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 22
+ },
+ {
+  "id": 155,
+  "q": "Which of the following details is not mentioned in the driving license?",
+  "options": [
+   "Date of birth",
+   "Citizenship number",
+   "Educational qualification",
+   "Permanent address"
+  ],
+  "answer": 2,
+  "page": 22
+ },
+ {
+  "id": 156,
+  "q": "What is the penalty, if a vehicle without a pollution check sticker is driven on restricted roads?",
+  "options": [
+   "Imprisonment",
+   "Vehicle seizure",
+   "Future driving ban",
+   "Fine"
+  ],
+  "answer": 3,
+  "page": 22
+ },
+ {
+  "id": 157,
+  "q": "According to the Act, what is the minimum age to obtain a driving license for category ‘B’ and category ‘C’ vehicles?",
+  "options": [
+   "16 years",
+   "18 years",
+   "21 years",
+   "25 years"
+  ],
+  "answer": 1,
+  "page": 22
+ },
+ {
+  "id": 158,
+  "q": "After passing the written test for a driving license, how many times can one take the practical test?",
+  "options": [
+   "1 time",
+   "2 times",
+   "3 times",
+   "4 times"
+  ],
+  "answer": 2,
+  "page": 22
+ },
+ {
+  "id": 159,
+  "q": "What documents are required to obtain a driving license?",
+  "options": [
+   "Citizenship certificate",
+   "Medical fitness certificate",
+   "Both of the above",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 22
+ },
+ {
+  "id": 160,
+  "q": "Which of the following is not shown on an embossed number plate?",
+  "options": [
+   "Province name",
+   "Vehicle lot number",
+   "Government vehicle identification",
+   "Vehicle tax details"
+  ],
+  "answer": 3,
+  "page": 22
+ },
+ {
+  "id": 161,
+  "q": "Which of the following is not a heavy vehicle?",
+  "options": [
+   "Bus and Truck",
+   "Loader and Crane",
+   "Fire truck and Tanker",
+   "Pickup and Van"
+  ],
+  "answer": 3,
+  "page": 22
+ },
+ {
+  "id": 162,
+  "q": "What is the validity period of a pollution sticker for public vehicles?",
+  "options": [
+   "3 months",
+   "5 months",
+   "6 months",
+   "7 months"
+  ],
+  "answer": 2,
+  "page": 23
+ },
+ {
+  "id": 163,
+  "q": "To obtain a driving license, which of the following types of examinations must be given?",
+  "options": [
+   "Written examination",
+   "Practical examination",
+   "Both A and B",
+   "Neither of them."
+  ],
+  "answer": 2,
+  "page": 23
+ },
+ {
+  "id": 164,
+  "q": "What is the Bluebook (vehicle registration certificate)?",
+  "options": [
+   "Document listing complete vehicle details",
+   "Permit to drive a vehicle",
+   "Document listing vehicle’s permitted routes",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 23
+ },
+ {
+  "id": 165,
+  "q": "What is the validity period of a driving license?",
+  "options": [
+   "1 year",
+   "2 years",
+   "5 years",
+   "10 years"
+  ],
+  "answer": 3,
+  "page": 23
+ },
+ {
+  "id": 166,
+  "q": "After how long will an expired driving license be automatically canceled if not renewed?",
+  "options": [
+   "1 year",
+   "3 years",
+   "5 years",
+   "10 years"
+  ],
+  "answer": 2,
+  "page": 23
+ },
+ {
+  "id": 167,
+  "q": "Who sets the fare for inter-province public transport vehicles?",
+  "options": [
+   "Vehicle Fitness Test Center (VFTC)",
+   "Traffic Police",
+   "District Administration Office",
+   "Department of Transport Management"
+  ],
+  "answer": 3,
+  "page": 23
+ },
+ {
+  "id": 168,
+  "q": "What documents must a driver carry at all times?",
+  "options": [
+   "Vehicle registration certificate",
+   "Driving license",
+   "Both A and B",
+   "Neither A nor B"
+  ],
+  "answer": 2,
+  "page": 23
+ },
+ {
+  "id": 169,
+  "q": "By when must private vehicle owners pay the vehicle tax?",
+  "options": [
+   "Within 3 months after the legally set deadline",
+   "End of Chaitra (mid-April)",
+   "End of Ashoj (mid-October)",
+   "End of Mangsir (mid-December)"
+  ],
+  "answer": 0,
+  "page": 23
+ },
+ {
+  "id": 170,
+  "q": "Who is designated as the chairperson of the driving license examination committee?",
+  "options": [
+   "Traffic Chief",
+   "Chief of Department of Transport Management",
+   "Chief of Transport Management Office",
+   "Head of Driving Training Center"
+  ],
+  "answer": 2,
+  "page": 23
+ },
+ {
+  "id": 171,
+  "q": "Where should one go to install an embossed number plate on their vehicle?",
+  "options": [
+   "Traffic Police Office",
+   "Concerned Transport Management Office",
+   "Ministry of Physical Infrastructure and Transport",
+   "District Administration Office"
+  ],
+  "answer": 1,
+  "page": 23
+ },
+ {
+  "id": 172,
+  "q": "Who does the work of inspection of vehicles running inter- province or within a province?",
+  "options": [
+   "Vehicle Testing Office",
+   "Transport Management Office",
+   "Traffic Police",
+   "Both A and B"
+  ],
+  "answer": 3,
+  "page": 24
+ },
+ {
+  "id": 173,
+  "q": "What is the revenue fee for obtaining a motorcycle driving license?",
+  "options": [
+   "Rs. 700",
+   "Rs. 1,000",
+   "Rs. 1,500",
+   "Rs. 2,000"
+  ],
+  "answer": 2,
+  "page": 24
+ },
+ {
+  "id": 174,
+  "q": "What is the format of the embossed number plate installed at the rear of a private motorcycle?",
+  "options": [
+   "Letters on a white plate",
+   "Black letters and numbers on a white plate",
+   "Black letters and numbers on a yellow plate",
+   "Letters on a yellow plate"
+  ],
+  "answer": 1,
+  "page": 24
+ },
+ {
+  "id": 175,
+  "q": "What type of vehicle is represented by a blue number plate?",
+  "options": [
+   "Diplomatic vehicle",
+   "Government vehicle",
+   "Private vehicle",
+   "Institutional vehicle"
+  ],
+  "answer": 0,
+  "page": 24
+ },
+ {
+  "id": 176,
+  "q": "What is third-party insurance?",
+  "options": [
+   "Insurance for passengers",
+   "Insurance for pedestrians",
+   "Insurance for the driver",
+   "Insurance for the co-driver"
+  ],
+  "answer": 1,
+  "page": 24
+ },
+ {
+  "id": 177,
+  "q": "According to the Vehicle and Transport Management Act, 2049 and Rules, 2054, what kind of vehicle transfer of ownership cannot be done??",
+  "options": [
+   "Damaged due to an accident",
+   "Condition where both engine and chassis are broken and useless",
+   "Vehicle regarding whose ownership right a lawsuit is filed and the final settlement of the lawsuit has not been reached",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 24
+ },
+ {
+  "id": 178,
+  "q": "From whom must approval be taken to change basic vehicle parts?",
+  "options": [
+   "Head of Transport Management Office",
+   "Traffic Police",
+   "Chief District Officer",
+   "None of the above"
+  ],
+  "answer": 3,
+  "page": 24
+ },
+ {
+  "id": 179,
+  "q": "If a vehicle owner's permanent address changes, within how much time must they inform the Transport Management Office?",
+  "options": [
+   "1 year",
+   "1 month",
+   "5 months",
+   "2 years"
+  ],
+  "answer": 1,
+  "page": 24
+ },
+ {
+  "id": 180,
+  "q": "What alterations to a vehicle require prior approval from the authorized officer?",
+  "options": [
+   "Engine and structure",
+   "Chassis",
+   "Color and seat number",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 24
+ },
+ {
+  "id": 181,
+  "q": "What is the consequence of driving without a driver’s license?",
+  "options": [
+   "Fine from Rs. 500 to Rs. 2,000",
+   "Fine from Rs. 200 to Rs. 800",
+   "One-month imprisonment",
+   "Six-month imprisonment"
+  ],
+  "answer": 0,
   "page": 25
+ },
+ {
+  "id": 182,
+  "q": "A person unable to distinguish which color is ineligible for a driving license?",
+  "options": [
+   "Red",
+   "Green",
+   "Yellow",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 25
+ },
+ {
+  "id": 183,
+  "q": "What should one not do without having a driving license?",
+  "options": [
+   "Drive a vehicle in road",
+   "Sit in a vehicle",
+   "Purchase a vehicle",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 25
+ },
+ {
+  "id": 184,
+  "q": "What information must be included while applying online for a driving license?",
+  "options": [
+   "Date of birth",
+   "Mobile number",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 25
+ },
+ {
+  "id": 185,
+  "q": "Which citizens are guaranteed reserved seats in long- distance passenger vehicles?",
+  "options": [
+   "Senior citizens",
+   "Women",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 25
+ },
+ {
+  "id": 186,
+  "q": "Where is the pollution check of electric vehicles done?",
+  "options": [
+   "Traffic Headquarters",
+   "Department of Transport Management",
+   "Ministry of Physical Infrastructure and Transport",
+   "Nowhere"
+  ],
+  "answer": 3,
+  "page": 25
+ },
+ {
+  "id": 187,
+  "q": "Can a vehicle registered for one purpose be used for another purpose?",
+  "options": [
+   "Yes, if needed",
+   "No, it is not legally permitted",
+   "Yes, by paying higher tax",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 25
+ },
+ {
+  "id": 188,
+  "q": "Under what circumstances can a duplicate driving license be obtained?",
+  "options": [
+   "If lost",
+   "If torn",
+   "If unreadable",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 25
+ },
+ {
+  "id": 189,
+  "q": "Who is responsible for ensuring a disciplined license examination?",
+  "options": [
+   "Transport Management Office",
+   "The examinee",
+   "Traffic Police",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 25
+ },
+ {
+  "id": 190,
+  "q": "What is the maximum period for renewal after a driving license expires?",
+  "options": [
+   "1 year",
+   "2 years",
+   "3 years",
+   "5 years"
+  ],
+  "answer": 3,
+  "page": 25
+ },
+ {
+  "id": 191,
+  "q": "Which documents must be presented when requested by the traffic police?",
+  "options": [
+   "Bluebook and License",
+   "Citizenship Certificate",
+   "Identification Card",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 25
+ },
+ {
+  "id": 192,
+  "q": "Which of the following is correct regarding your driving license?",
+  "options": [
+   "It should not be renewed on time",
+   "It should not be used by someone else",
+   "It should not be carried while driving",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 26
+ },
+ {
+  "id": 193,
+  "q": "Under which of the following conditions can traffic police take action?",
+  "options": [
+   "Illegible number plate",
+   "Driving without paying vehicle tax",
+   "Driving without carrying a driver’s license",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 26
+ },
+ {
+  "id": 194,
+  "q": "Under which Act are the provisions regarding driving licenses made?",
+  "options": [
+   "Motor Vehicle and Transport Management Act, 2049 B.S.",
+   "Driver’s License Act",
+   "Transport Management Act",
+   "Traffic Act"
+  ],
+  "answer": 0,
+  "page": 26
+ },
+ {
+  "id": 195,
+  "q": "What is a \"skid mark\"?",
+  "options": [
+   "Mark from emergency braking",
+   "Yellow road marking",
+   "White road marking",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 26
+ },
+ {
+  "id": 196,
+  "q": "What is the term for transferring a vehicle from one Transport Management Office to another?",
+  "options": [
+   "Regionalization",
+   "Transfer Registration",
+   "Re-registration",
+   "Registration from another zone"
+  ],
+  "answer": 1,
+  "page": 26
+ },
+ {
+  "id": 197,
+  "q": "Who is responsible for adhering to the Public Transport Code of Conduct, 2067?",
+  "options": [
+   "Driver",
+   "Conductor",
+   "Passenger",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 26
+ },
+ {
+  "id": 198,
+  "q": "What is the fee to obtain a duplicate driving license?",
+  "options": [
+   "Rs. 100",
+   "Rs. 200",
+   "Rs. 500",
+   "Rs. 1,000"
+  ],
+  "answer": 2,
+  "page": 26
+ },
+ {
+  "id": 199,
+  "q": "Where is the driving license issued by the Transport Management Office valid?",
+  "options": [
+   "Only within the concerned province",
+   "Only within the local level",
+   "Throughout Nepal",
+   "In any country in the world"
+  ],
+  "answer": 2,
+  "page": 26
+ },
+ {
+  "id": 200,
+  "q": "According to the Driving License Examination Guidelines, 2077 B.S., how many questions are asked in the written exam?",
+  "options": [
+   "15 questions",
+   "20 questions",
+   "25 questions",
+   "30 questions"
+  ],
+  "answer": 2,
+  "page": 26
+ },
+ {
+  "id": 201,
+  "q": "Under which level of government does the Vehicle Fitness Testing Center (VFTC) operate?",
+  "options": [
+   "Federal Government",
+   "Provincial Government",
+   "Local Government",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 26
+ },
+ {
+  "id": 202,
+  "q": "On which side of the road is driving done in Nepal?",
+  "options": [
+   "Right side",
+   "Left side",
+   "Either side",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 27
+ },
+ {
+  "id": 203,
+  "q": "What qualifications are required to obtain a driving license?",
+  "options": [
+   "Not color blind",
+   "Minimum required age",
+   "Not suffering from epilepsy",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 27
+ },
+ {
+  "id": 204,
+  "q": "What should be done if a driving license is lost?",
+  "options": [
+   "Notify the Transport Management Office and apply for a duplicate",
+   "Contact the Department of Transport Management",
+   "Get a duplicate from the Traffic Police Office",
+   "Get a duplicate from the District Administration Office"
+  ],
+  "answer": 0,
+  "page": 27
+ },
+ {
+  "id": 205,
+  "q": "Who has the authority to determine vehicle speed limits on the roads?",
+  "options": [
+   "Department of Transport Management",
+   "Traffic Police",
+   "District Administration Office",
+   "Road Department"
+  ],
+  "answer": 0,
+  "page": 27
+ },
+ {
+  "id": 206,
+  "q": "What is the punishment for operating a vehicle with a number plate different from the one on the registration certificate?",
+  "options": [
+   "Imprisonment up to 6 months",
+   "Imprisonment up to 3 months or fine up to Rs. 5,000",
+   "Vehicle seizure",
+   "Imprisonment up to 6 months or fine up to Rs. 15,000 and vehicle seizure"
+  ],
+  "answer": 3,
+  "page": 27
+ },
+ {
+  "id": 207,
+  "q": "What documents are required for a foreign national with a residential visa to obtain a Nepali driving license?",
+  "options": [
+   "Letter from employing organization",
+   "Copy of passport",
+   "Copy of visa",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 27
+ },
+ {
+  "id": 208,
+  "q": "What information is included in a vehicle registration certificate (Bluebook)?",
+  "options": [
+   "Name and surname of the vehicle owner",
+   "Address of the vehicle owner",
+   "Vehicle registration number",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 27
+ },
+ {
+  "id": 209,
+  "q": "According to the Motor Vehicle and Transport Management Act, what is meant by \"public place\"?",
+  "options": [
+   "Bridge",
+   "Road",
+   "Footpath",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 27
+ },
+ {
+  "id": 210,
+  "q": "According to the Driving License Examination Guidelines, 2077 B.S., what type of vehicle should be used in the practical exam for motorcycle, scooter, or moped?",
+  "options": [
+   "Unregistered vehicle",
+   "Vehicle with an updated registration certificate(Bluebook)",
+   "Vehicle with engine capacity above 250 cc",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 27
+ },
+ {
+  "id": 211,
+  "q": "For how long can a driving license be suspended?",
+  "options": [
+   "6 months",
+   "9 months",
+   "1 year",
+   "2 years"
+  ],
+  "answer": 0,
+  "page": 28
+ },
+ {
+  "id": 212,
+  "q": "What is the insurance called that compensates in case a pedestrian dies after being hit by a vehicle?",
+  "options": [
+   "First-party",
+   "Second-party",
+   "Third-party",
+   "Fourth-party"
+  ],
+  "answer": 2,
+  "page": 28
+ },
+ {
+  "id": 213,
+  "q": "Who has the authority to suspend a vehicle’s registration?",
+  "options": [
+   "Traffic Office",
+   "District Court",
+   "Transport Management Office",
+   "Police Office"
+  ],
+  "answer": 2,
+  "page": 28
+ },
+ {
+  "id": 214,
+  "q": "In the practical exam for motorcycles, scooters, and mopeds, under what conditions can a candidate be declared failed while completing the figure-eight course?",
+  "options": [
+   "If the marked line is touched more than once",
+   "If the vehicle’s tire goes outside the marked line",
+   "If the foot touches the ground more than once",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 28
  },
  {
   "id": 215,
-  "q": "What is the seat capacity for a minibus?",
+  "q": "According to the Driving License Examination Operating Guidelines, 2077 B.S., how many marks must be obtained to pass the written exam for motorcycles and scooters?",
   "options": [
-   "Including driver, 15 to 25",
-   "Including driver, 12 to 20",
-   "Including driver, 10 to 22",
-   "Including driver, 24"
+   "50 marks",
+   "80 marks",
+   "70 marks",
+   "60 marks"
   ],
-  "answer": 0,
-  "page": 25
+  "answer": 3,
+  "page": 28
  },
  {
   "id": 216,
-  "q": "At what age is a person no longer issued a driving license for medium or large public transport vehicles?",
+  "q": "According to the Driving License Examination Operating Guidelines, 2077 B.S., how many marks must be obtained to pass the practical exam for motorcycles, scooters, and cars?",
   "options": [
-   "55 years",
-   "50 years",
-   "60 years",
-   "45 years"
+   "50 marks",
+   "30 marks",
+   "80 marks",
+   "70 marks"
   ],
-  "answer": 2,
-  "page": 25
+  "answer": 3,
+  "page": 28
  },
  {
   "id": 217,
-  "q": "Where is the RFID sticker with safety features placed on a four- wheeler?",
+  "q": "In the practical exam for motorcycles and scooters, how many marks are deducted for touching the marked line once during the figure-eight section?",
   "options": [
-   "Number plate",
-   "Looking glass",
-   "Windshield glass",
-   "View mirror"
+   "10 marks",
+   "15 marks",
+   "5 marks",
+   "20 marks"
   ],
   "answer": 2,
-  "page": 25
+  "page": 28
  },
  {
   "id": 218,
-  "q": "According to the Motor Vehicle and Transport Management Act, who is defined as a “driver”?",
+  "q": "According to the Motor Vehicle and Transport Management Act, 2049 B.S., what type of test must be passed to validate a foreign-issued driver’s license in Nepal?",
   "options": [
-   "A person traveling in the vehicle",
-   "A person who has obtained a driving license",
-   "A person working in a transport company",
-   "A person working in a union or organization"
+   "Written",
+   "Oral",
+   "Practical",
+   "No test is required"
   ],
-  "answer": 1,
-  "page": 25
+  "answer": 3,
+  "page": 28
  },
  {
   "id": 219,
-  "q": "What is meant by substance abuse (La.Pa.Se.)?",
+  "q": "What happens if a candidate touches the marked line during a U-turn in the motorcycle, scooter, and moped practical exam?",
   "options": [
-   "Consumption of alcohol",
-   "Consumption of narcotics/illicit drugs",
-   "Driving carelessly",
-   "None of the above"
+   "10 marks are deducted",
+   "15 marks are deducted",
+   "20 marks are deducted",
+   "Candidate is declared failed"
   ],
-  "answer": 1,
-  "page": 26
+  "answer": 3,
+  "page": 28
  },
  {
   "id": 220,
-  "q": "In the garage parking test for Category B, under what condition is the candidate declared failed?",
+  "q": "Under what conditions can a candidate be declared failed while crossing the uphill (ramp) section in the practical exam for motorcycles, scooters, and mopeds?",
   "options": [
-   "If the vehicle moves slightly forward while reversing once",
-   "If the marked line is touched",
-   "Both (A) and (B)",
-   "None of the above"
+   "If the vehicle is stopped beyond the marked line or moved forward without stopping at the marked line",
+   "If the vehicle is stopped beyond the marked line or moved forward without stopping while descending after crossing the ramp",
+   "If the engine stalls more than once",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 26
+  "answer": 3,
+  "page": 29
  },
  {
   "id": 221,
-  "q": "Whose responsibility is it to ensure the vehicle is in proper condition before driving?",
+  "q": "From where does smoke exit a vehicle?",
   "options": [
-   "traffic police",
-   "mechanical engineer",
-   "driver",
-   "transport management office"
+   "Silencer",
+   "Engine",
+   "Gear",
+   "Axle"
   ],
-  "answer": 2,
-  "page": 27
+  "answer": 0,
+  "page": 30
  },
  {
   "id": 222,
-  "q": "What should be done to stop a vehicle suddenly?",
+  "q": "Which device is used to detect the speed of a moving vehicle on the road?",
   "options": [
-   "Apply brakes safely",
-   "Blow the horn",
-   "Turn on side lights",
-   "None of the above"
+   "Radar gun/LIDAR gun",
+   "Race gun",
+   "Thermal gun",
+   "Axle"
   ],
   "answer": 0,
-  "page": 27
+  "page": 30
  },
  {
   "id": 223,
-  "q": "From where can water enter the engine of a vehicle?",
+  "q": "In a petrol-run motorcycle, which wheel does the foot brake operate?",
   "options": [
-   "from the tire",
-   "from the pipe for checking engine oil (dipstick tube)",
-   "from the air cleaner",
-   "All of the above"
+   "Front wheel",
+   "Rear wheel",
+   "All wheels",
+   "No foot brake"
   ],
-  "answer": 2,
-  "page": 27
+  "answer": 1,
+  "page": 30
  },
  {
   "id": 224,
-  "q": "What is the function of a speedometer?",
+  "q": "What is the fuel used in a vehicle’s brake called?",
   "options": [
-   "Measures vehicle speed",
-   "Measures engine temperature",
-   "Measures fuel level",
-   "All of the above"
+   "Engine oil",
+   "Brake oil",
+   "Gear oil",
+   "2T oil"
   ],
-  "answer": 0,
-  "page": 27
+  "answer": 1,
+  "page": 30
  },
  {
   "id": 225,
-  "q": "What happens if an air filter is damaged?",
+  "q": "Which of the following vehicles has only one headlight?",
   "options": [
-   "Oil leaks during gear change",
-   "Fuel consumption increases when the accelerator is pressed",
-   "Brakes fail when the foot brake is pressed",
-   "Steering fails when horn is used"
+   "Truck",
+   "Motorcycle",
+   "Both",
+   "Neither"
   ],
   "answer": 1,
-  "page": 27
+  "page": 30
  },
  {
   "id": 226,
-  "q": "What is the function of a spark plug?",
-  "options": [
-   "Ignites the air-fuel mixture in the engine",
-   "Supplies water to the engine",
-   "Supplies oil to the engine",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 27
- },
- {
-  "id": 227,
-  "q": "What does a four-wheel-drive (4WD) vehicle mean?",
-  "options": [
-   "Brakes on all four wheels",
-   "Engine power to all four wheels",
-   "Used for short distances",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 27
- },
- {
-  "id": 228,
-  "q": "Which power source makes a horn work?",
-  "options": [
-   "Electricity",
-   "Solar power",
-   "Fuel",
-   "None of above"
-  ],
-  "answer": 0,
-  "page": 27
- },
- {
-  "id": 229,
-  "q": "What lubricates the parts of an engine?",
-  "options": [
-   "Distilled water",
-   "Acid",
-   "Engine oil",
-   "Mineral water"
-  ],
-  "answer": 2,
-  "page": 27
- },
- {
-  "id": 230,
-  "q": "What is the name of the device in the carburetor that increases air and fuel supply?",
-  "options": [
-   "Spark plug",
-   "Clutch",
-   "Battery",
-   "Throttle"
-  ],
-  "answer": 3,
-  "page": 27
- },
- {
-  "id": 231,
-  "q": "What is the function of the master cylinder?",
-  "options": [
-   "Helps the vehicle run",
-   "Helps in climbing uphill",
-   "Helps in reversing",
-   "Helps in stopping the vehicle"
-  ],
-  "answer": 3,
-  "page": 27
- },
- {
-  "id": 232,
-  "q": "In which engine is a carburetor used?",
-  "options": [
-   "Petrol engine",
-   "Diesel engine",
-   "Electric engine",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 28
- },
- {
-  "id": 233,
-  "q": "Which two devices mainly increase the speed of a vehicle?",
-  "options": [
-   "Brakes and accelerator",
-   "Accelerator and steering",
-   "Gear and accelerator",
-   "Fan belt and accelerator"
-  ],
-  "answer": 2,
-  "page": 28
- },
- {
-  "id": 234,
-  "q": "What is required to start a diesel engine?",
-  "options": [
-   "Diesel and air",
-   "Spark plug",
-   "Petrol and air",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 28
- },
- {
-  "id": 235,
-  "q": "What risk occurs if the water level in a vehicle’s radiator is insufficient when refilling it?",
-  "options": [
-   "Higher fuel consumption",
-   "Brake failure",
-   "Engine overheating and damage",
-   "Battery won't charge"
-  ],
-  "answer": 2,
-  "page": 28
- },
- {
-  "id": 236,
-  "q": "Which gear should a vehicle be in when starting the engine?",
-  "options": [
-   "1st gear",
-   "2nd gear",
-   "3rd gear",
-   "Neutral"
-  ],
-  "answer": 3,
-  "page": 28
- },
- {
-  "id": 237,
-  "q": "What should be done if black smoke is emitted while driving?",
-  "options": [
-   "Block the silencer pipe",
-   "Remove and throw the silencer",
-   "Take the vehicle to a workshop",
-   "Ignore it"
-  ],
-  "answer": 2,
-  "page": 28
- },
- {
-  "id": 238,
-  "q": "What is the name of the device that measures battery power?",
+  "q": "What is the name of the instrument used to measure battery density?",
   "options": [
    "Lactometer",
    "Speedometer",
    "Hydrometer",
-   "Ammeter"
+   "Nanometer"
+  ],
+  "answer": 2,
+  "page": 30
+ },
+ {
+  "id": 227,
+  "q": "When is the parking light turned on?",
+  "options": [
+   "While driving at speed",
+   "During U-turn",
+   "When parking",
+   "While turning right"
+  ],
+  "answer": 2,
+  "page": 30
+ },
+ {
+  "id": 228,
+  "q": "Which wheel of a vehicle generally needs more air pressure?",
+  "options": [
+   "Front",
+   "Rear",
+   "All",
+   "Right or left side"
+  ],
+  "answer": 1,
+  "page": 30
+ },
+ {
+  "id": 229,
+  "q": "What things should be kept in mind when riding a motorcycle/scooter in bad weather?",
+  "options": [
+   "Increase speed",
+   "Ride the vehicle with control, taking caution in the use of brakes or gear",
+   "There is no rule",
+   "Overtake"
+  ],
+  "answer": 1,
+  "page": 30
+ },
+ {
+  "id": 230,
+  "q": "What is the function of a speedometer?",
+  "options": [
+   "Measures speed",
+   "Measures temperature",
+   "Measures fuel",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 30
+ },
+ {
+  "id": 231,
+  "q": "In which gear should a motorcycle be started?",
+  "options": [
+   "Gear One",
+   "Gear Two",
+   "Neutral",
+   "Any gear"
+  ],
+  "answer": 2,
+  "page": 31
+ },
+ {
+  "id": 232,
+  "q": "What types of brakes are found in vehicles?",
+  "options": [
+   "Hand brake",
+   "Foot brake",
+   "Both A and B",
+   "Light brake"
+  ],
+  "answer": 2,
+  "page": 31
+ },
+ {
+  "id": 233,
+  "q": "What is most important for two-wheelers?",
+  "options": [
+   "Grease",
+   "Mobil oil",
+   "Fuel",
+   "All of the above"
   ],
   "answer": 3,
-  "page": 28
+  "page": 31
+ },
+ {
+  "id": 234,
+  "q": "Which of the following controls the speed of a motorcycle?",
+  "options": [
+   "Gear",
+   "Clutch and brake",
+   "Accelerator",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 31
+ },
+ {
+  "id": 235,
+  "q": "What is the average maintenance/servicing period of a motorcycle/scooter?",
+  "options": [
+   "500km - 1000km/ 1 month",
+   "1000km - 4000km/ 2 months-4 months",
+   "5000km - 10000km/ 1 year",
+   "Whenever one feels like it"
+  ],
+  "answer": 1,
+  "page": 31
+ },
+ {
+  "id": 236,
+  "q": "What are the two main devices that increase vehicle speed?",
+  "options": [
+   "Brake and accelerator",
+   "Accelerator and handle",
+   "Gear and accelerator",
+   "Fan belt and accelerator"
+  ],
+  "answer": 2,
+  "page": 31
+ },
+ {
+  "id": 237,
+  "q": "What is the typical voltage of a motorcycle battery?",
+  "options": [
+   "18 volts",
+   "12 volts",
+   "15 volts",
+   "All of above"
+  ],
+  "answer": 1,
+  "page": 31
+ },
+ {
+  "id": 238,
+  "q": "What is not found in a tubeless tire?",
+  "options": [
+   "Air",
+   "Tube",
+   "Rubber",
+   "Air valve"
+  ],
+  "answer": 1,
+  "page": 31
  },
  {
   "id": 239,
-  "q": "What should be done while reversing a vehicle?",
+  "q": "What powers the horn?",
   "options": [
-   "Stop the vehicle",
-   "Engage reverse gear",
-   "Reverse slowly while checking mirrors",
-   "All of the above"
+   "Electricity",
+   "Fuel",
+   "Both A and B",
+   "Neither"
   ],
-  "answer": 3,
-  "page": 28
+  "answer": 0,
+  "page": 31
  },
  {
   "id": 240,
-  "q": "What is the main function of the clutch?",
+  "q": "What is the function of brakes?",
   "options": [
-   "Increases speed",
-   "Reduces speed",
-   "Disconnects engine from gear to change gear",
-   "Stops the vehicle"
+   "To stop the vehicle",
+   "To increase speed",
+   "To reverse the vehicle",
+   "To turn the vehicle"
   ],
-  "answer": 2,
-  "page": 28
+  "answer": 0,
+  "page": 31
  },
  {
   "id": 241,
-  "q": "What does the fuel gauge in a vehicle indicate?",
+  "q": "What is the function of a dynamo?",
   "options": [
-   "Amount of water",
-   "Amount of fuel",
-   "Amount of engine oil",
-   "All of the above"
+   "Supplies current to the engine",
+   "Charges the battery",
+   "Cools radiator water",
+   "None of the above"
   ],
   "answer": 1,
-  "page": 28
+  "page": 31
  },
  {
   "id": 242,
-  "q": "What is the main function of the gearbox?",
+  "q": "What is the device that increases fuel flow in a carburetor called?",
   "options": [
-   "Only runs the vehicle fast",
-   "Only runs the vehicle slowly",
-   "Runs the vehicle at required speed",
-   "Helps vehicle move through pits"
+   "Spark plug",
+   "Brake",
+   "Choke",
+   "None of the above"
   ],
   "answer": 2,
-  "page": 28
+  "page": 31
  },
  {
   "id": 243,
-  "q": "What is the function of the brake?",
+  "q": "What makes engine parts lubricated?",
   "options": [
-   "Stops the vehicle",
-   "Increases speed",
-   "Reverses the vehicle",
-   "Turns the vehicle"
+   "Petrol",
+   "Diesel",
+   "Mobil oil",
+   "Water"
   ],
-  "answer": 0,
-  "page": 28
+  "answer": 2,
+  "page": 31
  },
  {
   "id": 244,
-  "q": "What does an S.I. (Spark Ignition) engine mean?",
+  "q": "Where does the accelerator function in a vehicle?",
   "options": [
-   "Engine powered by diesel",
-   "Engine powered by petrol",
-   "Engine powered by electricity",
-   "None of the above"
+   "On the chassis",
+   "On the steering",
+   "On the brakes",
+   "On the engine"
   ],
-  "answer": 1,
-  "page": 28
+  "answer": 3,
+  "page": 32
  },
  {
   "id": 245,
-  "q": "What should be done to protect vehicle tires?",
+  "q": "In which gear does a vehicle have the highest pulling power?",
   "options": [
-   "Drive in top gear",
-   "Drive with low air pressure",
-   "Maintain correct air pressure",
-   "None of the above"
+   "First",
+   "Second",
+   "Third",
+   "Fourth"
   ],
-  "answer": 2,
-  "page": 29
+  "answer": 0,
+  "page": 32
  },
  {
   "id": 246,
-  "q": "What happens if the engine overheats?",
+  "q": "What is the water used in batteries called?",
   "options": [
-   "Engine runs faster",
-   "Electric shock risk",
-   "The engine may seize",
-   "Nothing happens"
+   "Mineral water",
+   "Drinking water",
+   "Distilled water",
+   "All of the above"
   ],
   "answer": 2,
-  "page": 29
+  "page": 32
  },
  {
   "id": 247,
-  "q": "What is the function of a carburetor?",
+  "q": "What does a spark plug do in an engine?",
   "options": [
-   "Cools the engine",
    "Heats the engine",
-   "Only helps increase or decrease engine speed",
-   "Mixes air and fuel in the required proportion"
+   "Produces a spark",
+   "Strengthens the engine",
+   "Reduces fuel consumption"
   ],
-  "answer": 3,
-  "page": 29
+  "answer": 1,
+  "page": 32
  },
  {
   "id": 248,
-  "q": "In which engine is a fuel injector used?",
+  "q": "What does a speedometer do?",
   "options": [
-   "Diesel",
-   "Petrol",
-   "Electric",
-   "Both (a) and (b)"
+   "Measures fuel level",
+   "Measures engine temperature",
+   "Measures vehicle weight",
+   "Measures vehicle speed"
   ],
   "answer": 3,
-  "page": 29
+  "page": 32
  },
  {
   "id": 249,
-  "q": "What is the container that holds brake fluid called?",
+  "q": "What is the clutch used for?",
   "options": [
-   "Master cylinder",
-   "Oil cylinder",
-   "Secondary cylinder",
-   "Brake fluid reservoir"
+   "To apply brakes",
+   "To change gear",
+   "To stop the vehicle",
+   "To increase fuel"
   ],
-  "answer": 3,
-  "page": 29
+  "answer": 2,
+  "page": 32
  },
  {
   "id": 250,
-  "q": "What should be done if gear oil starts dripping from the differential?",
+  "q": "Which of the following is a function of a workshop?",
   "options": [
-   "Keep adding oil from time to time",
-   "Repair the leak",
-   "Drive until noise starts",
-   "Drive until it gets hot"
+   "Repairing damaged vehicles",
+   "Vehicle finishing",
+   "Building vehicle bodies",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 29
+  "answer": 3,
+  "page": 32
  },
  {
   "id": 251,
-  "q": "What does tire tread depth measure?",
+  "q": "What is the function of a dipstick?",
   "options": [
-   "Tire diameter",
-   "Tire width",
-   "Depth of tire grooves",
+   "Checks engine oil level",
+   "Checks water level",
+   "Adjusts oil level",
    "None of the above"
   ],
-  "answer": 2,
-  "page": 29,
-  "note": "The booklet prints C twice; the fourth option is displayed as D for navigation."
+  "answer": 0,
+  "page": 32
  },
  {
   "id": 252,
-  "q": "When does the reverse light of a vehicle turn on?",
+  "q": "What is the main source of electricity in a vehicle?",
   "options": [
-   "When braking",
-   "When applying the handbrake",
-   "When pressing the accelerator",
-   "When the vehicle is moved backward"
+   "Accelerator",
+   "Fuel",
+   "Battery",
+   "Engine"
   ],
-  "answer": 3,
-  "page": 29
+  "answer": 2,
+  "page": 32
  },
  {
   "id": 253,
-  "q": "What generates power in an electric vehicle?",
+  "q": "Which of the following cannot power a vehicle?",
   "options": [
-   "Engine",
-   "Motor",
-   "Generator",
-   "Diesel"
+   "Diesel",
+   "Petrol",
+   "Distilled water",
+   "CNG"
   ],
-  "answer": 1,
-  "page": 29
+  "answer": 2,
+  "page": 32
  },
  {
   "id": 254,
-  "q": "If the foot brake of a vehicle suddenly becomes less effective, what should be checked?",
+  "q": "Generally, which wheel of a motorcycle has the handbrake?",
   "options": [
-   "Wheel pressure",
+   "Front",
+   "Rear",
+   "Both",
+   "Neither"
+  ],
+  "answer": 0,
+  "page": 32
+ },
+ {
+  "id": 255,
+  "q": "What does the fuel meter indicate?",
+  "options": [
+   "Fuel level",
+   "Water level",
+   "Mobil oil level",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 33
+ },
+ {
+  "id": 256,
+  "q": "What does the oil pressure gauge indicate?",
+  "options": [
+   "Fuel status",
+   "Mobil oil status",
+   "Water status",
+   "None of the above"
+  ],
+  "answer": 1,
+  "page": 33
+ },
+ {
+  "id": 257,
+  "q": "Which gear is used to reverse a petrol motorcycle?",
+  "options": [
+   "Reverse gear",
+   "First gear",
+   "Second gear",
+   "Neutral"
+  ],
+  "answer": 3,
+  "page": 33
+ },
+ {
+  "id": 258,
+  "q": "How can engine life be extended?",
+  "options": [
+   "Keep vehicle unused",
+   "Keep fuel filled",
+   "Drive at high speeds",
+   "Regular servicing"
+  ],
+  "answer": 3,
+  "page": 33
+ },
+ {
+  "id": 259,
+  "q": "What does \"CC\" in vehicles refer to?",
+  "options": [
+   "Engine cylinder capacity",
+   "Brake capacity",
+   "Gearbox capacity",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 33
+ },
+ {
+  "id": 260,
+  "q": "What is the function of the “Engine Kill Switch”?",
+  "options": [
+   "To turn on the light",
+   "To shut off the engine immediately",
+   "To turn the tire",
+   "To heat the engine"
+  ],
+  "answer": 1,
+  "page": 33
+ },
+ {
+  "id": 261,
+  "q": "If the engine block of a petrol motorcycle breaks, what should you do?",
+  "options": [
+   "Replace it independently",
+   "Replace it with prior approval from Transport Office",
+   "Use an old engine block",
+   "Go to the market immediately and replace it"
+  ],
+  "answer": 1,
+  "page": 33
+ },
+ {
+  "id": 262,
+  "q": "If a petrol motorcycle/scooter emits black smoke on starting, what should you do?",
+  "options": [
+   "Block the silencer pipe",
+   "Remove the silencer pipe",
+   "Take it to a workshop for repair",
+   "Add fuel"
+  ],
+  "answer": 2,
+  "page": 33
+ },
+ {
+  "id": 263,
+  "q": "Where does an electric vehicle generate power from?",
+  "options": [
+   "Engine",
+   "Generator",
+   "Motor",
+   "Petrol"
+  ],
+  "answer": 2,
+  "page": 33
+ },
+ {
+  "id": 264,
+  "q": "What should a driver do if a vehicle has mechanical issues?",
+  "options": [
+   "Repair it",
+   "Report to the nearest police office",
+   "Inform the owner or manager",
+   "Contact Transport Management Office"
+  ],
+  "answer": 0,
+  "page": 33
+ },
+ {
+  "id": 265,
+  "q": "Why is engine oil used in vehicles?",
+  "options": [
+   "To reduce fuel consumption",
+   "To ease engine operation",
+   "To reduce smoke emission",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 33
+ },
+ {
+  "id": 266,
+  "q": "What must be done to check the quantity and quality of engine oil?",
+  "options": [
+   "Keep the vehicle stable and in a cold condition",
+   "Take out the dipstick (Dipstick)",
+   "Clean it, reinsert, and check the oil level",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 34
+ },
+ {
+  "id": 267,
+  "q": "How do you check if the vehicle’s battery is charged and the connections are proper?",
+  "options": [
+   "Turn the ignition (Key Start) to test",
+   "Check the headlight or lights",
+   "Use a multimeter to measure battery voltage",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 34
+ },
+ {
+  "id": 268,
+  "q": "Why is there no gear in a scooter?",
+  "options": [
+   "Because it is a small vehicle",
+   "Because it has Automatic transmission",
+   "Because it has Manul Transmission",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 34
+ },
+ {
+  "id": 269,
+  "q": "What is the color of smoke emitted from a well- conditioned vehicle?",
+  "options": [
+   "Black",
+   "Red",
+   "Light Blue",
+   "Dark Green"
+  ],
+  "answer": 2,
+  "page": 34
+ },
+ {
+  "id": 270,
+  "q": "What should be done if gear oil starts leaking drop by drop from the gearbox?",
+  "options": [
+   "Keep driving while adding oil occasionally",
+   "Repair it",
+   "Continue driving until it makes noise",
+   "Continue driving until it heats up"
+  ],
+  "answer": 1,
+  "page": 34
+ },
+ {
+  "id": 271,
+  "q": "What kind of mobil should be used in vehicles operated in very cold regions?",
+  "options": [
+   "One that doesn’t freeze in cold",
+   "Thick oil",
+   "Any type of oil",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 34
+ },
+ {
+  "id": 272,
+  "q": "How is the volume of a fuel engine measured?",
+  "options": [
+   "Cubic centimeters (cc)",
+   "Cubic meters",
+   "Centimeters",
+   "Square meters"
+  ],
+  "answer": 0,
+  "page": 34
+ },
+ {
+  "id": 273,
+  "q": "When does the reverse light of a vehicle turn on?",
+  "options": [
+   "While braking",
+   "While pressing the clutch",
+   "While changing gears",
+   "While reversing the vehicle"
+  ],
+  "answer": 3,
+  "page": 34
+ },
+ {
+  "id": 274,
+  "q": "Which part does not function properly if a motorcycle’s wheel is submerged in water?",
+  "options": [
+   "Light",
+   "Clutch",
+   "Foot brake",
+   "Hand brake"
+  ],
+  "answer": 2,
+  "page": 34
+ },
+ {
+  "id": 275,
+  "q": "What engine is referred to as a compression ignition engine?",
+  "options": [
+   "Electric",
+   "Motor",
+   "Diesel",
+   "All of the above"
+  ],
+  "answer": 2,
+  "page": 35
+ },
+ {
+  "id": 276,
+  "q": "What pulls fuel from the fuel tank to supply it to the carburetor?",
+  "options": [
+   "A.C. pump",
+   "Choke",
+   "Compressor",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 35
+ },
+ {
+  "id": 277,
+  "q": "In a vehicle, what does \"cc\" represent?",
+  "options": [
+   "Cylinder capacity",
+   "Brake capacity",
+   "Gearbox capacity",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 35
+ },
+ {
+  "id": 278,
+  "q": "If a vehicle’s tire wears on only one side, what is likely the issue?",
+  "options": [
+   "Poor tire quality",
+   "Driving at high speed",
+   "Wheel misalignment",
+   "All of the above"
+  ],
+  "answer": 2,
+  "page": 35
+ },
+ {
+  "id": 279,
+  "q": "How do you increase the speed of a motorcycle?",
+  "options": [
+   "accilarate the accelerator",
+   "Add more fuel",
+   "Hold the clutch",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 35
+ },
+ {
+  "id": 280,
+  "q": "How is the battery charged in a vehicle with a fuel engine?",
+  "options": [
+   "From the engine",
+   "From the fuel",
+   "From the vehicle’s dynamo",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 35
+ },
+ {
+  "id": 281,
+  "q": "What should you check if the foot brake suddenly becomes weak?",
+  "options": [
+   "Brake pads of the wheels",
    "Brake oil level",
    "Master cylinder",
    "All of the above"
   ],
   "answer": 3,
-  "page": 29
- },
- {
-  "id": 255,
-  "q": "What should be done if the engine does not start in cold weather?",
-  "options": [
-   "Turn on A/C",
-   "Add water to engine oil",
-   "Add more fuel",
-   "Use choke to start"
-  ],
-  "answer": 3,
-  "page": 29
- },
- {
-  "id": 256,
-  "q": "How is a vehicle's battery charged?",
-  "options": [
-   "By the vehicle's engine oil",
-   "By the vehicle’s radiator",
-   "By the vehicle's dynamo",
-   "None of the above"
-  ],
-  "answer": 2,
-  "page": 29
- },
- {
-  "id": 257,
-  "q": "What is the function of a dipstick?",
-  "options": [
-   "To check engine oil level",
-   "To check the water level",
-   "To adjust the oil level",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 29
- },
- {
-  "id": 258,
-  "q": "What happens if engine oil is not changed on time?",
-  "options": [
-   "Tire size decreases",
-   "Battery backup reduces",
-   "Friction in the engine increases, causing damage",
-   "None of the above"
-  ],
-  "answer": 2,
-  "page": 30
- },
- {
-  "id": 259,
-  "q": "What is the function of the accelerator?",
-  "options": [
-   "To cool the engine",
-   "To stop fuel supply",
-   "To regulate fuel supply based on speed",
-   "To measure smoke"
-  ],
-  "answer": 2,
-  "page": 30
- },
- {
-  "id": 260,
-  "q": "How many differentials are there in a four-wheel-drive vehicle?",
-  "options": [
-   "One",
-   "Two",
-   "Three",
-   "Four"
-  ],
-  "answer": 1,
-  "page": 30
- },
- {
-  "id": 261,
-  "q": "What is the primary function of an axle in a vehicle?",
-  "options": [
-   "To bear the load and rotate the wheels",
-   "To bear the load only",
-   "To run the engine",
-   "To engage four-wheel drive"
-  ],
-  "answer": 0,
-  "page": 30
- },
- {
-  "id": 262,
-  "q": "What is a wiper?",
-  "options": [
-   "A speed booster",
-   "A braking device",
-   "A towel to clean the car",
-   "A device to clean the windshield"
-  ],
-  "answer": 3,
-  "page": 30
- },
- {
-  "id": 263,
-  "q": "What is the device called that produces electricity in a running engine?",
-  "options": [
-   "Storage battery",
-   "Charging dynamo",
-   "Dry cell",
-   "Torchlight"
-  ],
-  "answer": 1,
-  "page": 30
- },
- {
-  "id": 264,
-  "q": "What is another name for a petrol engine?",
-  "options": [
-   "Diesel engine",
-   "Hydraulic engine",
-   "Gasoline engine",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 30
- },
- {
-  "id": 265,
-  "q": "In which condition is it dangerous to apply the handbrake?",
-  "options": [
-   "Uphill",
-   "Downhill",
-   "At high speed",
-   "On curves"
-  ],
-  "answer": 2,
-  "page": 30
- },
- {
-  "id": 266,
-  "q": "Where does the steering system operate?",
-  "options": [
-   "Front wheels",
-   "Rear wheels",
-   "Gear system",
-   "Engine"
-  ],
-  "answer": 0,
-  "page": 30
- },
- {
-  "id": 267,
-  "q": "If a vehicle stops pulling, what should the driver check first?",
-  "options": [
-   "Steering system",
-   "Clutch plate slippage",
-   "Hand and foot brake",
-   "Gear and accelerator"
-  ],
-  "answer": 1,
-  "page": 30
- },
- {
-  "id": 268,
-  "q": "If the red light on the oil pressure meter on the dashboard lights up, what should be done?",
-  "options": [
-   "Apply brakes",
-   "Sound the horn",
-   "Turn off the engine",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 31
- },
- {
-  "id": 269,
-  "q": "What types of engines are used in four-wheeled vehicles in Nepal?",
-  "options": [
-   "Petrol",
-   "Diesel",
-   "Electric",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 31
- },
- {
-  "id": 270,
-  "q": "What is the function of a vehicle differential?",
-  "options": [
-   "Distributes different torques to each wheel",
-   "Helps to turn the vehicle",
-   "Assists in vehicle control",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 31
- },
- {
-  "id": 271,
-  "q": "When should the choke lever be turned off?",
-  "options": [
-   "After turning off the engine",
-   "At any time",
-   "After starting the engine",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 31
- },
- {
-  "id": 272,
-  "q": "What should be done if the water level in a lead-acid battery is low?",
-  "options": [
-   "Add tap water",
-   "Add distilled water",
-   "Add mineral water",
-   "Add petro"
-  ],
-  "answer": 1,
-  "page": 31
- },
- {
-  "id": 273,
-  "q": "What types of brakes are used in four-wheeled vehicles?",
-  "options": [
-   "Hand brake with water",
-   "Foot brake with air",
-   "Both (A) and (B)",
-   "None of the above"
-  ],
-  "answer": 2,
-  "page": 31
- },
- {
-  "id": 274,
-  "q": "Which of the following measures vehicle speed?",
-  "options": [
-   "Hydrometer",
-   "Thermal meter",
-   "Hectometer",
-   "Speedometer"
-  ],
-  "answer": 3,
-  "page": 31
- },
- {
-  "id": 275,
-  "q": "Which device prevents the battery from overcharging?",
-  "options": [
-   "Carburetor",
-   "Cut-out",
-   "Air cooler",
-   "None of the above"
-  ],
-  "answer": 1,
-  "page": 31
- },
- {
-  "id": 276,
-  "q": "What is the ignition switch related to?",
-  "options": [
-   "Engine and clutch",
-   "Engine and gearbox",
-   "Engine and battery",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 31
- },
- {
-  "id": 277,
-  "q": "If a vehicle's tire wears on one side only, what is likely the issue?",
-  "options": [
-   "Poor tire quality",
-   "Driving at high speed",
-   "Wheel alignment issue",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 31
- },
- {
-  "id": 278,
-  "q": "If the right front wheel of a moving vehicle gets punctured, which direction will it turn?",
-  "options": [
-   "Will not turn",
-   "To the right",
-   "To the left",
-   "Will stop immediately"
-  ],
-  "answer": 1,
-  "page": 32
- },
- {
-  "id": 279,
-  "q": "What oil is used in the steering box?",
-  "options": [
-   "Brake oil",
-   "Mobil oil",
-   "Steering oil",
-   "Grease"
-  ],
-  "answer": 2,
-  "page": 32
- },
- {
-  "id": 280,
-  "q": "What is the main source of electricity in an engine?",
-  "options": [
-   "Petrol",
-   "Battery",
-   "Mobil oil",
-   "Diesel"
-  ],
-  "answer": 1,
-  "page": 32
- },
- {
-  "id": 281,
-  "q": "What type of engine oil should be used in vehicles operating in very cold regions?",
-  "options": [
-   "Thick",
-   "Thin",
-   "Non-freezing type",
-   "Any type"
-  ],
-  "answer": 2,
-  "page": 32
+  "page": 35
  },
  {
   "id": 282,
-  "q": "What is the engine capacity of four-wheeled vehicles used in driver training centers?",
+  "q": "Which of the following vehicles does not emit smoke?",
   "options": [
-   "796 CC",
-   "790 CC",
-   "794 CC",
-   "795 CC"
+   "LPG vehicle",
+   "CNG vehicle",
+   "Petrol vehicle",
+   "Electric vehicle"
   ],
-  "answer": 0,
-  "page": 32
+  "answer": 3,
+  "page": 35
  },
  {
   "id": 283,
-  "q": "What fuel does an electric vehicle run on?",
+  "q": "Why is gear shifting necessary?",
   "options": [
-   "Petrol",
-   "Diesel",
-   "Electricity",
-   "All of the above"
+   "Only to decrease speed",
+   "Only to increase speed",
+   "To blow the horn",
+   "To increase and decrease speed"
   ],
-  "answer": 2,
-  "page": 32
+  "answer": 3,
+  "page": 35
  },
  {
   "id": 284,
-  "q": "What is the use of jumper cables in a vehicle?",
+  "q": "Where do brakes work?",
   "options": [
-   "To tow a broken vehicle",
-   "To start a vehicle with a dead battery",
-   "To lift the vehicle",
-   "All of the above"
+   "In the engine",
+   "In the steering",
+   "In the wheels",
+   "In the gearbox"
   ],
-  "answer": 1,
-  "page": 32
+  "answer": 2,
+  "page": 36
  },
  {
   "id": 285,
-  "q": "What is a screw jack used for?",
+  "q": "What are possible causes for a running engine to stop suddenly?",
   "options": [
-   "To lift a vehicle",
-   "To move the vehicle",
-   "To start a vehicle with a dead battery",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 32
- },
- {
-  "id": 286,
-  "q": "Why do electric vehicles (EVs) not have a clutch?",
-  "options": [
-   "Because there is no gearbox",
-   "Because there is no fuel tank",
-   "None of the above",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 32
- },
- {
-  "id": 287,
-  "q": "If the lights suddenly go off during night travel, what should be checked first?",
-  "options": [
-   "Fuse",
-   "Wiring",
-   "Both (A) and (B)",
-   "Steering and brake fluid"
-  ],
-  "answer": 0,
-  "page": 33
- },
- {
-  "id": 288,
-  "q": "What is compressed in a diesel engine?",
-  "options": [
-   "Diesel",
-   "Air",
-   "Petrol",
-   "Mobil oil"
-  ],
-  "answer": 1,
-  "page": 33
- },
- {
-  "id": 289,
-  "q": "Which of the following lubricates vehicle components?",
-  "options": [
-   "Grease",
-   "Engine oil",
-   "Steering oil",
+   "Lack of fuel flow in the engine",
+   "No firing",
+   "A broken engine part",
    "All of the above"
   ],
   "answer": 3,
-  "page": 33
+  "page": 36
+ },
+ {
+  "id": 286,
+  "q": "What is the main work of a motor controller (Controller)?",
+  "options": [
+   "To apply brakes",
+   "To charge the battery",
+   "To control the speed and torque of the motor",
+   "To turn on the headlight"
+  ],
+  "answer": 1,
+  "page": 36
+ },
+ {
+  "id": 287,
+  "q": "What is inside the piston?",
+  "options": [
+   "Inside the battery",
+   "Inside the cylinder",
+   "Inside the wheel",
+   "Inside the dynamo"
+  ],
+  "answer": 1,
+  "page": 36
+ },
+ {
+  "id": 288,
+  "q": "What should you do if a motorcycle’s accelerator gets stuck?",
+  "options": [
+   "Press the clutch and gradually brake while shifting down gears",
+   "Immediately apply the front brake",
+   "Immediately apply the rear brake",
+   "Apply both brakes at once"
+  ],
+  "answer": 0,
+  "page": 36
+ },
+ {
+  "id": 289,
+  "q": "How is the front brake of a two-wheeler controlled?",
+  "options": [
+   "With the right hand",
+   "With the left hand",
+   "With the right foot",
+   "With the left foot"
+  ],
+  "answer": 0,
+  "page": 36
  },
  {
   "id": 290,
-  "q": "What is compressed in a petrol engine?",
+  "q": "What kind of brake system does a motorcycle have?",
   "options": [
-   "Diesel",
-   "Air",
-   "Mixture of petrol and air",
-   "Mobil oil"
+   "Mechanical",
+   "Air brake",
+   "Mixed",
+   "None of the above"
   ],
-  "answer": 2,
-  "page": 33
+  "answer": 0,
+  "page": 36
  },
  {
   "id": 291,
-  "q": "When is the brake not used?",
+  "q": "How can a vehicle’s battery be protected?",
   "options": [
-   "While increasing vehicle speed",
-   "While turning the vehicle",
-   "While reversing the vehicle",
-   "While stopping the vehicle"
+   "Protect from oil and grease",
+   "Avoid pressing self-start frequently",
+   "Avoid unnecessary use of horn",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 33
+  "answer": 3,
+  "page": 36
  },
  {
   "id": 292,
-  "q": "What should be done before driving a vehicle?",
+  "q": "What type of electricity does a dynamo produce?",
   "options": [
-   "Inspect the condition of the vehicle",
-   "Inform the traffic police",
-   "Inform the mechanical engineer",
-   "All of the above"
+   "AC",
+   "DC",
+   "Both A and B",
+   "Non of the above"
   ],
-  "answer": 0,
-  "page": 33
+  "answer": 1,
+  "page": 36
  },
  {
   "id": 293,
-  "q": "What drives the fan in a vehicle?",
+  "q": "Where is the brake light located on a motorcycle or scooter?",
   "options": [
-   "Accelerator",
-   "Clutch",
-   "Fan belt",
-   "All of the above"
+   "Front",
+   "Rear",
+   "Right",
+   "Left"
   ],
-  "answer": 2,
-  "page": 33
+  "answer": 1,
+  "page": 36
  },
  {
   "id": 294,
-  "q": "How is the fuel level checked in a vehicle?",
+  "q": "When is a jumper cable used?",
   "options": [
-   "By checking the fuel gauge",
-   "By checking the speedometer",
-   "By checking the thermometer",
+   "To start a vehicle with a dead battery",
+   "To tow a vehicle",
+   "To lift a vehicle",
    "All of the above"
   ],
   "answer": 0,
-  "page": 33
+  "page": 37
  },
  {
   "id": 295,
-  "q": "What is mainly found inside a battery?",
+  "q": "What happens if you twist the accelerator too many times while starting the engine?",
+  "options": [
+   "Starts quickly",
+   "Fuel overflow may occur",
+   "Petrol will stop",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 37
+ },
+ {
+  "id": 296,
+  "q": "What is present in the acid inside the battery?",
   "options": [
    "Electrolyte",
    "Mobil oil",
@@ -3538,251 +3549,323 @@ window.OFFICIAL_QUESTIONS = [
    "Grease oil"
   ],
   "answer": 0,
-  "page": 33
- },
- {
-  "id": 296,
-  "q": "In which gear is engine power highest?",
-  "options": [
-   "Neutral",
-   "1st gear",
-   "2nd gear",
-   "All gears"
-  ],
-  "answer": 1,
-  "page": 34
+  "page": 37
  },
  {
   "id": 297,
-  "q": "What happens if carbon accumulates on the spark plug?",
+  "q": "What is Regenerative braking?",
   "options": [
-   "Hard to start",
-   "Vehicle pickup increases",
-   "No effect on driving",
-   "All of the above"
+   "The brake produces heat",
+   "Returning energy back to the battery when braking",
+   "Not applying brakes",
+   "Stopping the tire"
   ],
-  "answer": 0,
-  "page": 34
+  "answer": 1,
+  "page": 37
  },
  {
   "id": 298,
-  "q": "Who must approve changes to vehicle color, seats, or structure?",
+  "q": "When is the warning (Hazard) light turned on?",
   "options": [
-   "Traffic police",
-   "Vehicle importer",
-   "Relevant Transport Management Office",
-   "No one"
+   "In emergencies",
+   "At any time",
+   "When in a hurry",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 34
+  "answer": 0,
+  "page": 37
  },
  {
   "id": 299,
-  "q": "Which of the following is a braking system used in vehicles?",
+  "q": "Who is the emergency light intended to alert?",
   "options": [
-   "Mechanical braking",
-   "ABS",
-   "EBD",
+   "Pedestrians",
+   "Vehicle drivers",
+   "Police",
    "All of the above"
   ],
   "answer": 3,
-  "page": 34
+  "page": 37
  },
  {
   "id": 300,
-  "q": "What component delivers engine oil to various parts of the vehicle?",
+  "q": "If a dynamo produces excessive electricity, what controls it?",
   "options": [
-   "Choke",
-   "Oil pump",
-   "Carburetor",
-   "All of the above"
+   "Voltage regulator",
+   "Piston",
+   "Headlight",
+   "Accelerator"
   ],
-  "answer": 1,
-  "page": 34
+  "answer": 0,
+  "page": 37
  },
  {
   "id": 301,
-  "q": "What is meant by pollution caused by vehicles?",
+  "q": "Among the following, which type of vehicle does not require a pollution check?",
   "options": [
-   "Waste from industries",
-   "Waste from hospitals",
-   "Smoke emitted from vehicles",
-   "Waste from residential areas"
+   "Diesel-powered vehicle",
+   "Petrol-powered vehicle",
+   "Electric vehicle",
+   "All of the above"
   ],
   "answer": 2,
-  "page": 35
+  "page": 38
  },
  {
   "id": 302,
-  "q": "Which part of a vehicle affects pollution?",
+  "q": "Which of the following is the regulatory body for vehicle pollution?",
   "options": [
-   "clutch",
-   "Gearbox",
-   "Body",
-   "Engine condition"
+   "Transport Management Office",
+   "Traffic Police",
+   "Vehicle Fitness Test Center (VFTC)",
+   "All of the above"
   ],
   "answer": 3,
-  "page": 35
+  "page": 38
  },
  {
   "id": 303,
-  "q": "What is the maximum permissible smoke density for diesel engine vehicles?",
+  "q": "Between two-stroke and four-stroke engine vehicles, which causes more pollution?",
   "options": [
-   "65%",
-   "70%",
-   "75%",
-   "80%"
+   "Two-stroke",
+   "Four-stroke",
+   "Both (A) and (B)",
+   "None of them"
   ],
   "answer": 0,
-  "page": 35
+  "page": 38
  },
  {
   "id": 304,
-  "q": "Which of the following engines causes the least pollution?",
+  "q": "What types of pollution are caused by vehicles?",
+  "options": [
+   "Noise pollution",
+   "Air pollution",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 38
+ },
+ {
+  "id": 305,
+  "q": "Which engine causes the least amount of pollution?",
   "options": [
    "Diesel engine",
    "Petrol engine",
    "Electric engine",
-   "Coal engine"
+   "Both B and C"
   ],
   "answer": 2,
-  "page": 35
- },
- {
-  "id": 305,
-  "q": "What kind of pollution is caused by horns?",
-  "options": [
-   "Air pollution",
-   "Soil pollution",
-   "Water pollution",
-   "Noise pollution"
-  ],
-  "answer": 3,
-  "page": 35
+  "page": 38
  },
  {
   "id": 306,
-  "q": "Which of the following vehicles causes the most environmental pollution?",
+  "q": "Which part of a vehicle affects the amount of pollution it produces?",
   "options": [
-   "Two-stroke engine vehicles",
-   "Four-stroke engine vehicles",
-   "Electric vehicles",
-   "None of the above"
+   "Brakes",
+   "Gearbox",
+   "Fuel",
+   "Engine condition"
   ],
-  "answer": 0,
-  "page": 35
+  "answer": 3,
+  "page": 38
  },
  {
   "id": 307,
-  "q": "To make cities pollution-free, which of the following vehicles is most appropriate?",
+  "q": "What pollution standard is currently implemented in Nepal?",
   "options": [
-   "Electric",
-   "Diesel",
-   "Petrol",
-   "Gas"
+   "Nepal Vehicle Emission Standard 2056 B.S.",
+   "Nepal Vehicle Emission Guidelines, 2069 B.S.",
+   "Vehicle Emission Standard 2072 B.S.",
+   ") Nepal Vehicle Emission Standard, 2082 B.S."
   ],
-  "answer": 0,
-  "page": 35
+  "answer": 3,
+  "page": 38
  },
  {
   "id": 308,
-  "q": "Which authority conducts pollution testing of electric vehicles?",
+  "q": "What color smoke is emitted from a poorly maintained motorcycle?",
   "options": [
-   "Department of Transport Management",
-   "Electricity Authority",
-   "Transport Management Office",
-   "Pollution testing is not required for electric vehicles"
+   "Blue",
+   "Black",
+   "White",
+   "Green"
   ],
-  "answer": 3,
-  "page": 35
+  "answer": 1,
+  "page": 38
  },
  {
   "id": 309,
-  "q": "According to Nepal’s Vehicle Emission Standard 2082 B.S., what Euro standard is followed?",
+  "q": "What is the function of a catalytic converter?",
   "options": [
-   "Euro-2",
-   "Euro-3",
-   "Euro-5",
-   "Euro-6"
+   "Filters oil",
+   "Processes smoke",
+   "Increases engine capacity",
+   "All of the above"
   ],
-  "answer": 3,
-  "page": 35
+  "answer": 1,
+  "page": 38
  },
  {
   "id": 310,
-  "q": "Which fuel among the following produces the least pollution?",
+  "q": "What is the function of a fuse (Fuse)?",
   "options": [
-   "Petrol",
-   "Diesel",
-   "CNG (Compressed Natural Gas)",
-   "Coal"
+   "To increase speed",
+   "To provide protection from excess current",
+   "To apply brakes",
+   "To turn on the headlight"
   ],
-  "answer": 2,
-  "page": 35
+  "answer": 0,
+  "page": 38
  },
  {
   "id": 311,
-  "q": "From when was the current pollution standard implemented in Nepal?",
+  "q": "Which parts do not affect vehicle pollution?",
   "options": [
-   "2054 B.S.",
-   "2069 B.S.",
-   "2082 B.S.",
-   "2056 B.S."
+   "Tires",
+   "Gear",
+   "Brakes",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 35
+  "answer": 3,
+  "page": 39
  },
  {
   "id": 312,
-  "q": "What color must school-purpose electric vehicles be?",
+  "q": "What color is the vehicle pollution test pass sticker?",
   "options": [
-   "Red",
-   "Yellow",
+   "Blue",
    "White",
-   "Blue"
+   "Yellow",
+   "Green"
   ],
-  "answer": 1,
-  "page": 36
+  "answer": 3,
+  "page": 39
  },
  {
   "id": 313,
-  "q": "Who certifies a vehicle's pollution test?",
+  "q": "What type of pollution is caused by vehicle smoke?",
   "options": [
-   "Vehicle Testing Office",
-   "Transport Management Office",
-   "Traffic Police Office",
-   "Both (A) and (B)"
+   "Water pollution",
+   "Noise pollution",
+   "Air pollution",
+   "All of the above"
   ],
-  "answer": 3,
-  "page": 36
+  "answer": 2,
+  "page": 39
  },
  {
   "id": 314,
-  "q": "For which vehicles is the Emission Standard 2082 not applicable?",
+  "q": "Among the following, the smoke emitted from which vehicle has a higher amount of carbon particles?",
   "options": [
-   "Private vehicles",
-   "Large buses",
-   "Large vehicles like bulldozers and loaders",
-   "Applicable to all"
+   "Diesel-powered",
+   "Petrol-powered",
+   "LPG",
+   "CNG"
   ],
-  "answer": 2,
-  "page": 36
+  "answer": 0,
+  "page": 39
  },
  {
   "id": 315,
-  "q": "What happens if a vehicle without a pollution sticker enters a restricted zone?",
+  "q": "What diseases are caused by air pollution?",
   "options": [
-   "Fine",
-   "Vehicle seizure",
-   "Jail",
-   "Both (A) and (B)"
+   "Respiratory diseases",
+   "Skin diseases",
+   "Lungs related cancer",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 36
+  "answer": 3,
+  "page": 39
  },
  {
   "id": 316,
-  "q": "Which of the following is a green vehicle?",
+  "q": "What problem can occur when wiring is bad?",
+  "options": [
+   "Speed increases",
+   "Short circuit",
+   "Good brake",
+   "No effect"
+  ],
+  "answer": 1,
+  "page": 39
+ },
+ {
+  "id": 317,
+  "q": "Which is an environmentally friendly vehicle?",
+  "options": [
+   "Bicycle",
+   "Electric scooter",
+   "Electric bus",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 39
+ },
+ {
+  "id": 318,
+  "q": "What does the \"Polluters Pay System\" mean?",
+  "options": [
+   "Additional tax for polluters",
+   "Tax on the public",
+   "Additional tax on vehicle manufacturers",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 39
+ },
+ {
+  "id": 319,
+  "q": "How can you ensure your vehicle does not cause pollution?",
+  "options": [
+   "Regular servicing",
+   "Regularly check tire pressure",
+   "Only drive when the fuel tank is full",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 39
+ },
+ {
+  "id": 320,
+  "q": "How does your vehicle create noise pollution?",
+  "options": [
+   "By excessive lighting",
+   "By overusing the horn",
+   "Driving at high speeds",
+   "Driving in crowded areas"
+  ],
+  "answer": 1,
+  "page": 39
+ },
+ {
+  "id": 321,
+  "q": "In the case of two-wheeled vehicles, what Euro level of vehicle emission standards has Nepal currently adopted?",
+  "options": [
+   "EURO-2",
+   "EURO-3",
+   "EURO-5",
+   "EURO-6"
+  ],
+  "answer": 3,
+  "page": 39
+ },
+ {
+  "id": 322,
+  "q": "Where can you take your vehicle for pollution testing?",
+  "options": [
+   "Vehicle Testing Center",
+   "Transport Management Office",
+   "Transport Service Office",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 39
+ },
+ {
+  "id": 323,
+  "q": "Which of the following is considered a green vehicle?",
   "options": [
    "Electric vehicle",
    "Petrol vehicle",
@@ -3790,71 +3873,71 @@ window.OFFICIAL_QUESTIONS = [
    "All of the above"
   ],
   "answer": 0,
-  "page": 36
+  "page": 40
  },
  {
-  "id": 317,
-  "q": "Which machine is used to check diesel vehicle emissions?",
+  "id": 324,
+  "q": "In which locations has the vehicle emission standard been implemented?",
   "options": [
-   "Smoke meter (automatic exhaust gas analyzer)",
-   "Fire meter",
+   "Kathmandu Valley",
+   "Bagmati Province",
+   "Lumbini Province",
+   "All over Nepal"
+  ],
+  "answer": 3,
+  "page": 40
+ },
+ {
+  "id": 325,
+  "q": "What machine is used to test pollution from petrol vehicles?",
+  "options": [
+   "Smoke meter",
+   "Exhaust gas analyzer",
    "Pollution meter",
    "Diesel meter"
   ],
-  "answer": 0,
-  "page": 36
+  "answer": 1,
+  "page": 40
  },
  {
-  "id": 318,
-  "q": "Which of the following practices helps save fuel and reduce pollution?",
+  "id": 326,
+  "q": "What should be done to prevent environmental pollution?",
   "options": [
-   "Frequent braking in petrol vehicles",
-   "High-speed driving",
-   "Use of constant speed",
-   "Ignoring traffic signals"
-  ],
-  "answer": 2,
-  "page": 36
- },
- {
-  "id": 319,
-  "q": "What is the function of a catalytic converter?",
-  "options": [
-   "To filter oil",
-   "To purify exhaust smoke",
-   "To increase speed",
+   "Plant trees",
+   "Use electric vehicles",
+   "Avoid vehicles that make excessive noise",
    "All of the above"
   ],
-  "answer": 1,
-  "page": 36
+  "answer": 3,
+  "page": 40
  },
  {
-  "id": 320,
-  "q": "What is generally tested during a vehicle pollution inspection?",
+  "id": 327,
+  "q": "What are the sources of noise pollution in urban areas?",
   "options": [
-   "Brakes",
-   "Body",
-   "Smoke",
-   "Fuel"
+   "Vehicle noise",
+   "Unnecessary honking",
+   "Factories",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 36
+  "answer": 3,
+  "page": 40
  },
  {
-  "id": 321,
-  "q": "What parameters are measured during petrol vehicle emissions testing in Nepal?",
+  "id": 328,
+  "q": "What are the health effects of noise pollution?",
   "options": [
-   "CO and HC",
-   "NOx",
-   "Sox",
-   "CO and PM"
+   "Increases high blood pressure",
+   "Causes hearing loss",
+   "Causes insomnia",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 36
+  "answer": 3,
+  "page": 40
  },
  {
-  "id": 322,
-  "q": "In what unit is noise pollution measured?",
+  "id": 329,
+  "q": "What is the unit for measuring noise pollution?",
   "options": [
    "PSI",
    "Decibel",
@@ -3862,287 +3945,23 @@ window.OFFICIAL_QUESTIONS = [
    "Pascal"
   ],
   "answer": 1,
-  "page": 36
- },
- {
-  "id": 323,
-  "q": "When was the horn-prohibited zone implemented in Kathmandu Valley?",
-  "options": [
-   "1st Baisakh 2074",
-   "1st Baisakh 2075",
-   "1st Baisakh 2076",
-   "1st Baisakh 2077"
-  ],
-  "answer": 0,
-  "page": 36
- },
- {
-  "id": 324,
-  "q": "What color sticker is attached to clean Tempos?",
-  "options": [
-   "Blue",
-   "Red",
-   "Green",
-   "None"
-  ],
-  "answer": 2,
-  "page": 37
- },
- {
-  "id": 325,
-  "q": "Dust from brake pads made of asbestos can cause which disease?",
-  "options": [
-   "Cancer",
-   "Pneumonia",
-   "Cholera",
-   "Diabetes"
-  ],
-  "answer": 0,
-  "page": 37
- },
- {
-  "id": 326,
-  "q": "Which type of fuel-powered vehicle causes the most pollution?",
-  "options": [
-   "Electric",
-   "Diesel",
-   "Petrol",
-   "Gas"
-  ],
-  "answer": 1,
-  "page": 37
- },
- {
-  "id": 327,
-  "q": "Which vehicles require a pollution test certificate?",
-  "options": [
-   "Private vehicles",
-   "Public vehicles",
-   "Government vehicles",
-   "All of the above"
-  ],
-  "answer": 1,
-  "page": 37
- },
- {
-  "id": 328,
-  "q": "According to Emission Standard 2082, where should motorcycle emissions be tested?",
-  "options": [
-   "Transport Management Office",
-   "Garage",
-   "Workshop",
-   "None of the above"
-  ],
-  "answer": 3,
-  "page": 37
- },
- {
-  "id": 329,
-  "q": "What is the color of the pollution sticker?",
-  "options": [
-   "Green",
-   "Blue",
-   "Yellow",
-   "Red"
-  ],
-  "answer": 0,
-  "page": 37
+  "page": 40
  },
  {
   "id": 330,
-  "q": "How is the emission from diesel engines tested?",
+  "q": "How can vehicle pollution be reduced?",
   "options": [
-   "At full throttle",
-   "At medium throttle",
-   "At normal throttle",
-   "None of the above"
+   "Regular servicing",
+   "Maintaining engine in good condition",
+   "Reduce vehicle usage",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 37
+  "answer": 3,
+  "page": 40
  },
  {
   "id": 331,
-  "q": "Why is ABS used?",
-  "options": [
-   "To increase battery life due to low visibility",
-   "To increase mileage due to empty roads",
-   "To make it easier to control vehicle direction when speeding",
-   "To reduce the size of the tire"
-  ],
-  "answer": 2,
-  "page": 38
- },
- {
-  "id": 332,
-  "q": "What does the red traffic light indicate?",
-  "options": [
-   "Caution signal",
-   "Signal to stop the vehicle",
-   "Safety signal",
-   "None of the above"
-  ],
-  "answer": 1,
-  "page": 38
- },
- {
-  "id": 333,
-  "q": "In which of the following conditions should a horn be used?",
-  "options": [
-   "Feeling the risk of an accident",
-   "Use the horn while not honking",
-   "In crowded places",
-   "All of the above"
-  ],
-  "answer": 0,
-  "page": 38
- },
- {
-  "id": 334,
-  "q": "When should a vehicle be stopped?",
-  "options": [
-   "When traffic light signals to stop at intersections",
-   "When pedestrians are crossing on a zebra crossing",
-   "When the traffic police signal to stop",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 38
- },
- {
-  "id": 335,
-  "q": "Which is the most unsafe vehicle in terms of accidents?",
-  "options": [
-   "Motorcycle",
-   "Car",
-   "Bus",
-   "Dozer"
-  ],
-  "answer": 0,
-  "page": 38
- },
- {
-  "id": 336,
-  "q": "Where should vehicle speed be reduced?",
-  "options": [
-   "School zones",
-   "Densely populated areas",
-   "Intersections",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 38
- },
- {
-  "id": 337,
-  "q": "What happens if a vehicle is driven at high speed?",
-  "options": [
-   "Driving skill increases",
-   "It helps other vehicles",
-   "Chances of an accident increase",
-   "The vehicle becomes old"
-  ],
-  "answer": 2,
-  "page": 38
- },
- {
-  "id": 338,
-  "q": "What is a zebra crossing made for?",
-  "options": [
-   "For vehicles to cross the road",
-   "For animals to cross the road",
-   "For pedestrians to cross the road",
-   "To stop vehicles"
-  ],
-  "answer": 2,
-  "page": 38
- },
- {
-  "id": 339,
-  "q": "What precautions should be taken while driving near schools or hospitals?",
-  "options": [
-   "Do not honk",
-   "Do not drive at high speed",
-   "Do not overtake",
-   "All of the above"
-  ],
-  "answer": 3,
-  "page": 38
- },
- {
-  "id": 340,
-  "q": "What does THC mean in a drug (La.Pa.Se.) test?",
-  "options": [
-   "Tetrahydrocannabinols",
-   "Technical Hydro Camera",
-   "Tetra Hyper Cannabinols",
-   "Tetra Hyper Camera"
-  ],
-  "answer": 0,
-  "page": 39
- },
- {
-  "id": 341,
-  "q": "What risk occurs in an electric vehicle if there is insulation failure?",
-  "options": [
-   "Speed increases",
-   "Electric current leakage causing electric shock or short circuit",
-   "Tire wear increases",
-   "Brakes become stronger"
-  ],
-  "answer": 1,
-  "page": 39
- },
- {
-  "id": 342,
-  "q": "What should a driver do when a pedestrian is about to cross the road?",
-  "options": [
-   "Give a hand signal",
-   "Stop the vehicle",
-   "Turn the vehicle around",
-   "Increase speed"
-  ],
-  "answer": 1,
-  "page": 39
- },
- {
-  "id": 343,
-  "q": "Why should seat belts be used while driving?",
-  "options": [
-   "To look good",
-   "To relax",
-   "To minimize injury during an accident",
-   "All of the above"
-  ],
-  "answer": 2,
-  "page": 39
- },
- {
-  "id": 344,
-  "q": "What is thermal runaway in an electric vehicle?",
-  "options": [
-   "The vehicle runs very fast",
-   "The battery overheats excessively and undergoes an uncontrolled reaction",
-   "Brake failure",
-   "Tire burst"
-  ],
-  "answer": 1,
-  "page": 39
- },
- {
-  "id": 345,
-  "q": "What should be done before turning left?",
-  "options": [
-   "Apply the brake and stop",
-   "Turn on the right indicator",
-   "Turn on the left indicator",
-   "Honk heavily"
-  ],
-  "answer": 2,
-  "page": 39
- },
- {
-  "id": 346,
-  "q": "From a safety perspective, what time is considered dangerous for travel?",
+  "q": "From a safety perspective, when is it considered not good to travel?",
   "options": [
    "During heavy rainfall",
    "During heavy snowfall",
@@ -4150,707 +3969,887 @@ window.OFFICIAL_QUESTIONS = [
    "All of the above"
   ],
   "answer": 3,
-  "page": 39
+  "page": 41
  },
  {
-  "id": 347,
-  "q": "Which device is used by police to detect the speed of moving vehicles?",
+  "id": 332,
+  "q": "What should be done upon witnessing an accident?",
   "options": [
-   "Radar gun",
-   "Automatic Number Plate Recombination",
-   "Both a and b",
-   "None of the above"
-  ],
-  "answer": 0,
-  "page": 39
- },
- {
-  "id": 348,
-  "q": "Which mistakes by drivers can lead to accidents?",
-  "options": [
-   "Driving under the influence of alcohol",
-   "Driving without checking the vehicle's condition",
-   "Driving at high speed",
+   "Take the injured to a hospital",
+   "Inform the victim’s family",
+   "Notify the nearest police",
    "All of the above"
   ],
   "answer": 3,
-  "page": 39
+  "page": 41
  },
  {
-  "id": 349,
-  "q": "On roads without footpaths, from which side should pedestrians walk?",
+  "id": 333,
+  "q": "On a one-way road, if you suddenly change lanes, which vehicle are you likely to collide with?",
   "options": [
-   "Left side of the road",
-   "Right side",
-   "Both sides",
-   "Middle of the road"
+   "One coming from the front",
+   "One coming from the right",
+   "One coming from the left",
+   "One coming from behind"
+  ],
+  "answer": 3,
+  "page": 41
+ },
+ {
+  "id": 334,
+  "q": "What happens when a vehicle is driven at high speed?",
+  "options": [
+   "Driving skills improve",
+   "Destination is reached faster",
+   "Risk of accident increases",
+   "The vehicle doesn’t age"
+  ],
+  "answer": 2,
+  "page": 41
+ },
+ {
+  "id": 335,
+  "q": "What is the main cause of nighttime accidents?",
+  "options": [
+   "Due to low visibility",
+   "Due to more vehicles on the road",
+   "Because passengers consume alcohol",
+   "None of the above"
+  ],
+  "answer": 0,
+  "page": 41
+ },
+ {
+  "id": 336,
+  "q": "What are the causes of road accidents?",
+  "options": [
+   "Driver's negligence",
+   "Road conditions",
+   "Mechanical failure",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 41
+ },
+ {
+  "id": 337,
+  "q": "What is meant by road markings?",
+  "options": [
+   "Traffic signals",
+   "Lane lines",
+   "Zebra crossings",
+   "Both B and C"
+  ],
+  "answer": 3,
+  "page": 41
+ },
+ {
+  "id": 338,
+  "q": "What does third-party insurance cover in the event of an accident?",
+  "options": [
+   "Death of third-party",
+   "Disability of third-party",
+   "Property damage of third-party",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 41
+ },
+ {
+  "id": 339,
+  "q": "How much compensation is provided as funeral expenses to the family of a deceased person in an road accident?",
+  "options": [
+   "Up to Rs. 25,000",
+   "Up to Rs. 50,000",
+   "Up to Rs. 75,000",
+   "Up to Rs. 100,000"
   ],
   "answer": 1,
-  "page": 39
+  "page": 41
  },
  {
-  "id": 350,
-  "q": "Who is responsible for making the road safe?",
+  "id": 340,
+  "q": "Why is a helmet necessary?",
   "options": [
-   "Vehicle drivers",
+   "To evade the traffic's eyes",
+   "Head protection in case of an accident",
+   "Nothing happens",
+   "All of the above"
+  ],
+  "answer": 1,
+  "page": 42
+ },
+ {
+  "id": 341,
+  "q": "Who is responsible for ensuring compensation to the victims of a road accident?",
+  "options": [
+   "Department of Transport Management",
+   "Chief District Officer",
+   "Traffic Police",
+   "Transport Office"
+  ],
+  "answer": 1,
+  "page": 42
+ },
+ {
+  "id": 342,
+  "q": "Which is the most unsafe vehicle in terms of accidents?",
+  "options": [
+   "Jeep",
+   "Truck",
+   "Bus",
+   "Motorcycle/Scooter"
+  ],
+  "answer": 3,
+  "page": 42
+ },
+ {
+  "id": 343,
+  "q": "What should be done first for an injured person in an accident?",
+  "options": [
+   "Record a video",
+   "Give first aid",
+   "Run away",
+   "Do nothing"
+  ],
+  "answer": 1,
+  "page": 42
+ },
+ {
+  "id": 344,
+  "q": "When walking on a road without a footpath, which edge of the road should pedestrians walk from?",
+  "options": [
+   "From the footpath",
+   "From the left",
+   "From the right",
+   "None of them"
+  ],
+  "answer": 2,
+  "page": 42
+ },
+ {
+  "id": 345,
+  "q": "What should be considered when changing lanes on a one- way road?",
+  "options": [
+   "Use indicators",
+   "Use mirrors",
+   "Estimate the distance of the vehicle ahead",
+   "All of the above"
+  ],
+  "answer": 3,
+  "page": 42
+ },
+ {
+  "id": 346,
+  "q": "Road designated for the operation of public vehicles:",
+  "options": [
+   "Service Track",
+   "Main Track",
+   "Exclusive Bus Lane",
+   "All of the above"
+  ],
+  "answer": 0,
+  "page": 42
+ },
+ {
+  "id": 347,
+  "q": "Who is responsible for ensuring road safety and reducing accidents?",
+  "options": [
+   "Vehicle driver",
    "Pedestrians",
    "Traffic police",
    "All of the above"
   ],
   "answer": 3,
-  "page": 40
+  "page": 42
  },
  {
-  "id": 351,
-  "q": "From which side should overtaking be done?",
+  "id": 348,
+  "q": "What is the immediate medical service at the accident site called?",
   "options": [
-   "From the left side",
-   "From the right side",
-   "From both sides",
-   "From no side at all"
+   "First aid",
+   "Preliminary treatment",
+   "Home remedy",
+   "Local treatment"
   ],
-  "answer": 1,
-  "page": 40
+  "answer": 0,
+  "page": 42
  },
  {
-  "id": 352,
-  "q": "Which type of injured person in an accident should be given artificial oxygen?",
+  "id": 349,
+  "q": "What is the first aid kit kept with the driver called?",
   "options": [
-   "Minor injury",
-   "Bleeding",
-   "Unconscious",
-   "Conscious"
+   "First aid box",
+   "Primary box",
+   "Health care box",
+   "Secondary box"
   ],
-  "answer": 2,
-  "page": 40
+  "answer": 0,
+  "page": 42
  },
  {
-  "id": 353,
-  "q": "Why is first aid given to those injured in a vehicle accident?",
+  "id": 350,
+  "q": "Why is first aid given?",
   "options": [
    "To prevent future accidents",
    "To prevent other diseases",
-   "To stop the condition from worsening",
+   "To prevent worsening of the injured person’s condition",
    "All of the above"
   ],
   "answer": 2,
-  "page": 40
+  "page": 42
+ },
+ {
+  "id": 351,
+  "q": "How should you signal to overtake the vehicle in front?",
+  "options": [
+   "Flash headlights",
+   "Blow horn",
+   "Both A and B",
+   "None of the above"
+  ],
+  "answer": 2,
+  "page": 43
+ },
+ {
+  "id": 352,
+  "q": "For how long should artificial oxygen be given to an injured person who has become unconscious in an accident?",
+  "options": [
+   "For up to 2 hours",
+   "For up to 3 hours",
+   "Until consciousness returns",
+   "As long as needed"
+  ],
+  "answer": 2,
+  "page": 43
+ },
+ {
+  "id": 353,
+  "q": "If the injured person vomits, how should they be positioned?",
+  "options": [
+   "Lying flat on back",
+   "Face down",
+   "Any position is fine",
+   "to turn the a lateral position"
+  ],
+  "answer": 3,
+  "page": 43
  },
  {
   "id": 354,
-  "q": "What happens if you don't follow lane discipline?",
+  "q": "What should be considered while driving?",
   "options": [
-   "Chances of accidents increase",
-   "Fines will be imposed",
-   "Awareness classes must be taken",
+   "Mechanical condition of vehicle",
+   "Road condition",
+   "Traffic on the road",
    "All of the above"
   ],
   "answer": 3,
-  "page": 40
+  "page": 43
  },
  {
   "id": 355,
-  "q": "How should a vehicle be driven on a speed breaker to ensure safety?",
+  "q": "What causes road accidents?",
   "options": [
-   "Drive slowly",
-   "Drive at high speed",
-   "Apply brakes suddenly near the speed breaker",
-   "Drive without considering the speed"
+   "Lack of awareness of traffic rules among vehicle drivers, pedestrians, and road users",
+   "Driving in haste or racing",
+   "Sudden mechanical failure",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 40
+  "answer": 3,
+  "page": 43
  },
  {
   "id": 356,
-  "q": "Why must rescuers take special precautions after an electric vehicle (EV) accident?",
+  "q": "Who holds the main responsibility for safe driving?",
   "options": [
-   "The fuel tank may explode",
-   "There is a risk of electric shock from high voltage",
-   "The clutch may suddenly operate",
-   "The carburetor may break"
+   "Passenger",
+   "Road",
+   "Driver",
+   "Traffic lights"
   ],
-  "answer": 1,
-  "page": 40
+  "answer": 2,
+  "page": 43
  },
  {
   "id": 357,
-  "q": "Which light should be used when parking a vehicle at night?",
+  "q": "What is considered negligence that causes accidents?",
   "options": [
-   "Headlight",
-   "Side light",
-   "Parking light",
-   "None of the above"
+   "Alcohol consumption while driving",
+   "Over speeding",
+   "Sudden lane changing",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 40
+  "answer": 3,
+  "page": 43
  },
  {
   "id": 358,
-  "q": "What does an unbroken straight white line indicate?",
+  "q": "What are unforeseen events that can cause accidents?",
   "options": [
-   "U-turn prohibited",
-   "Turning prohibited",
-   "Overtaking prohibited",
+   "Brake failure",
+   "Landslides",
+   "Driver losing consciousness",
    "All of the above"
   ],
   "answer": 3,
-  "page": 40
+  "page": 43
  },
  {
   "id": 359,
-  "q": "In which gear should a vehicle be driven on steep uphill roads?",
+  "q": "What is the duty of bystanders at the accident site when police arrive?",
   "options": [
-   "First gear",
-   "Second gear",
-   "Third gear",
-   "Fourth gear"
+   "Direct the police on what to do",
+   "Demand compensation from the police",
+   "Block the way of police",
+   "Assist the police"
   ],
-  "answer": 0,
-  "page": 41
+  "answer": 3,
+  "page": 43
  },
  {
   "id": 360,
-  "q": "When should the looking (rearview) mirror be used?",
+  "q": "What should you do if an ambulance comes behind your vehicle while driving?",
   "options": [
-   "When overtaking",
-   "When reversing",
-   "When turning",
-   "All of the above"
+   "Ignore it",
+   "Give way",
+   "Speed up",
+   "Do nothing"
   ],
-  "answer": 3,
-  "page": 41
+  "answer": 1,
+  "page": 44
  },
  {
   "id": 361,
-  "q": "What should not be done when a vehicle behind is trying to overtake?",
+  "q": "On what kind of road is there the lowest access and highest speed?",
   "options": [
-   "Slow down and give way",
-   "Increase speed",
-   "Honk",
-   "Both (B) and (C)"
+   "Freeway",
+   "Highway",
+   "Collector Street",
+   "Arterial Road"
   ],
-  "answer": 3,
-  "page": 41
+  "answer": 1,
+  "page": 44
  },
  {
   "id": 362,
-  "q": "What should be the driver’s condition while driving?",
+  "q": "What should you do if strong wind suddenly occurs while riding a motorcycle?",
   "options": [
-   "Poor vision",
-   "Not under the influence of drugs",
-   "Feeling dizzy",
-   "Not slept all night"
+   "Pull over to a safe place",
+   "Increase speed",
+   "Leave the bike in the middle of the road",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 41
+  "answer": 0,
+  "page": 44
  },
  {
   "id": 363,
-  "q": "If the vehicle is mechanically unfit, to whom should the driver first report?",
+  "q": "What happens when overtaking from the left side?",
   "options": [
-   "Traffic police",
-   "Nearest police office",
-   "Vehicle owner or manager",
-   "District administration office"
+   "You reach faster",
+   "Risk of accident increases",
+   "Nothing much happens",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 41
+  "answer": 1,
+  "page": 44
  },
  {
   "id": 364,
-  "q": "Where should you not park a vehicle?",
+  "q": "What would you do if you accidentally hit a pedestrian while driving?",
   "options": [
-   "Busy roads",
-   "Narrow roads",
-   "Non-parking zones",
+   "Run away",
+   "Leave without checking the condition",
+   "Assess the condition and arrange for treatment",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 41
+  "answer": 2,
+  "page": 44
  },
  {
   "id": 365,
-  "q": "What should a driver do when entering a main road from a side road?",
+  "q": "What do you do if you’re caught in a traffic jam?",
   "options": [
-   "Enter at high speed",
-   "Stop the vehicle in the middle of the main road",
-   "Signal and look right/left, then enter at a safe speed",
-   "Enter without giving any signal"
+   "Wait patiently",
+   "Honk to pressure others",
+   "Drive into the opposite lane",
+   "Drive on the sidewalk"
   ],
-  "answer": 2,
-  "page": 41
+  "answer": 0,
+  "page": 44
  },
  {
   "id": 366,
-  "q": "What should be done before reversing a vehicle?",
+  "q": "To whom are traffic signals intended for?",
   "options": [
-   "Rev the engine",
-   "Check rearview mirror for vehicles/pedestrians",
-   "Stop and get out to check behind",
-   "Honk"
+   "Drivers",
+   "Pedestrians",
+   "Both A and B",
+   "None of the above"
   ],
-  "answer": 1,
-  "page": 41
+  "answer": 2,
+  "page": 44
  },
  {
   "id": 367,
-  "q": "What should you check before starting your vehicle?",
+  "q": "How should a vehicle be driven over a speed breaker to avoid accidents?",
   "options": [
-   "Fuel level",
-   "Gear",
-   "Brakes and indicator lights",
+   "At high speed",
+   "Slowly while balancing clutch and accelerator",
+   "Press the accelerator hard",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 41
+  "answer": 1,
+  "page": 44
  },
  {
   "id": 368,
-  "q": "When is it appropriate to use the handbrake?",
+  "q": "What are the mediums for paying traffic fines?",
   "options": [
-   "While starting the vehicle",
-   "When the vehicle is stopped and parked",
-   "When about to stop",
-   "When stopping quickly"
+   "Mobile Wallets",
+   "Connect IPS",
+   "Rastriya Banijya Bank and Global IME Bank",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 41
+  "answer": 3,
+  "page": 44
  },
  {
   "id": 369,
-  "q": "What are the causes of road accidents?",
+  "q": "What should be done if involved in a road accident?",
   "options": [
-   "Human error",
-   "Mechanical failure",
-   "Poor road conditions",
+   "Take initiative for rescue",
+   "Check documents",
+   "Cry and panic",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 0,
+  "page": 44
  },
  {
   "id": 370,
-  "q": "While suddenly changing lanes on a one-way road, which vehicle is more likely to crash into you?",
+  "q": "What should be done first if the battery short-circuits and a fire starts?",
   "options": [
-   "Vehicle coming from the front",
-   "Vehicle coming from the right",
-   "Vehicle coming from the left",
-   "Vehicle from behind"
+   "Increase speed",
+   "Switch off the engine",
+   "Run away",
+   "Pour water on the fire"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 1,
+  "page": 45
  },
  {
   "id": 371,
-  "q": "What should be done when reversing a vehicle?",
+  "q": "What would you do first if your motorcycle falls on the road?",
   "options": [
-   "Put the vehicle in reverse gear",
-   "Check side mirrors",
-   "Gently press the accelerator",
-   "All of the above"
+   "Call nearby traffic police",
+   "Pick up the motorcycle",
+   "Sit and wait",
+   "Call the police"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 1,
+  "page": 45
  },
  {
   "id": 372,
-  "q": "What condition must a vehicle driver be in?",
+  "q": "What should you do if someone is driving recklessly?",
   "options": [
-   "Good eyesight",
-   "Not tired",
-   "Not under the influence of alcohol",
-   "All of the above"
+   "Inform the traffic police",
+   "Stop and interrogate",
+   "Ignore",
+   "Record a video"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 0,
+  "page": 45
  },
  {
   "id": 373,
-  "q": "How should a vehicle be driven in a hurry?",
+  "q": "What causes a vehicle’s tires to skid?",
   "options": [
-   "Keep honking repeatedly",
-   "Drive with brake lights and hand gestures",
-   "Use emergency lights and drive at a safe speed",
-   "Try to reach quickly, no matter what"
+   "Slippery surface",
+   "Sandy or dusty road",
+   "Steep downhill",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 42
+  "answer": 3,
+  "page": 45
  },
  {
   "id": 374,
-  "q": "How should a vehicle be driven on a turn?",
+  "q": "What would you do if you get a flat tire in the middle of the road?",
   "options": [
-   "In low gear",
-   "Reduce speed",
-   "Honk 2–3 times before the turn",
-   "All of the above"
+   "Stop and check there",
+   "Pull over and check",
+   "Block traffic",
+   "Keep driving"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 1,
+  "page": 45
  },
  {
   "id": 375,
-  "q": "Who is responsible for ensuring compensation for the victim of a traffic accident?",
+  "q": "What is the punishment for allowing someone without a driving license to drive, resulting in a fatal accident?",
   "options": [
-   "Vehicle owner",
-   "Chief District Officer",
-   "Traffic police",
-   "Transportation Management Office"
+   "Life imprisonment",
+   "Rs. 50,000 fine",
+   "Up to 2 years imprisonment",
+   "Rs. 100,000 fine"
   ],
-  "answer": 1,
-  "page": 42
+  "answer": 2,
+  "page": 45
  },
  {
   "id": 376,
-  "q": "What happens if you drive under the influence of alcohol?",
+  "q": "What action by passengers after the vehicle stops increases the risk of accidents?",
   "options": [
-   "You may cause an accident",
-   "You may be fined",
-   "Both (A) and (B)",
-   "You will have fun"
+   "Getting off in a hurry",
+   "Walking on the left side of the road",
+   "Staying seated in the vehicle",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 42
+  "answer": 0,
+  "page": 45
  },
  {
   "id": 377,
-  "q": "Which track should public vehicles use?",
+  "q": "What happens when driving aggressively?",
   "options": [
-   "Service track",
-   "Fast track",
-   "None of the above",
-   "Whichever direction you prefer"
+   "Reach quickly",
+   "Beat others",
+   "Can cause accidents",
+   "All of the above"
   ],
-  "answer": 0,
-  "page": 42
+  "answer": 2,
+  "page": 45
  },
  {
   "id": 378,
-  "q": "What should be done first for a person injured in an accident? Question Answer",
+  "q": "What might it mean if a vehicle is driving with its hazard lights on?",
   "options": [
-   "Make a video",
-   "Provide first aid",
-   "Inform the police",
-   "Both (B) and (C)"
+   "Traffic jam",
+   "Emergency or accident",
+   "Reached destination",
+   "Out of fuel"
   ],
-  "answer": 3,
-  "page": 42
+  "answer": 1,
+  "page": 45
  },
  {
   "id": 379,
-  "q": "Can you feed injured persons immediately after an accident?",
+  "q": "Who pays compensation if a vehicle without third-party insurance causes damage or death?",
   "options": [
-   "Yes",
-   "No",
-   "Depending on the injured person’s wish",
-   "After consulting with people present at the scene"
+   "The third-party victim",
+   "Government of Nepal",
+   "Vehicle owner or manager",
+   "Insurance company"
   ],
-  "answer": 1,
-  "page": 43
+  "answer": 2,
+  "page": 45
  },
  {
   "id": 380,
-  "q": "What risks exist when driving in the rain?",
+  "q": "Under what situation should you drive with headlights on even during daytime?",
   "options": [
-   "Tires may skid",
-   "Brakes may not work properly",
-   "Pedestrians may get splashed",
-   "All of the above"
+   "In dense fog",
+   "During wind",
+   "While intoxicated",
+   "When tired"
   ],
-  "answer": 3,
-  "page": 43
+  "answer": 0,
+  "page": 45
  },
  {
   "id": 381,
-  "q": "What should not be done at a zebra crossing?",
+  "q": "What causes motorcycles to fall more often?",
   "options": [
-   "Drive the vehicle at high speed",
-   "Blow the horn",
-   "Drive the vehicle at high speed near it",
+   "Applying front brake at high speed",
+   "Turning right",
+   "Using both brakes",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 43
+  "answer": 0,
+  "page": 46
  },
  {
   "id": 382,
-  "q": "What should be done while turning a vehicle to the right?",
+  "q": "When does the entire weight of a vehicle fall on the front wheels?",
   "options": [
-   "Turn on the left indicator and turn",
-   "Turn on the headlight and turn",
-   "Turn on the right indicator and turn",
-   "None of the above"
+   "When suddenly braking at high speed",
+   "Driving in high gear",
+   "When roads are bad",
+   "All of the above"
   ],
-  "answer": 2,
-  "page": 43
+  "answer": 0,
+  "page": 46
  },
  {
   "id": 383,
-  "q": "What should be done when stopping a vehicle on an uphill road?",
+  "q": "Should you give food or drink to an accident victim immediately?",
   "options": [
-   "Put the vehicle against a curb or block",
-   "Keep the vehicle in first gear",
-   "Engage the handbrake",
+   "Yes, give food",
+   "Let them drink water",
+   "Do not give food or drink",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 43
+  "answer": 2,
+  "page": 46
  },
  {
   "id": 384,
-  "q": "In case of heavy fog or mist, which light should be turned on when visibility is low?",
+  "q": "In densely populated areas, what is the speed limit in km/h?",
   "options": [
-   "Headlight",
-   "Brake light",
-   "Fog light",
-   "Side light"
+   "50 km/h",
+   "40 km/h",
+   "55 km/h",
+   "60 km/h"
   ],
-  "answer": 2,
-  "page": 43
+  "answer": 1,
+  "page": 46
  },
  {
   "id": 385,
-  "q": "What should you do when approaching a T-junction?",
+  "q": "What should be done when parking at night to avoid accidents?",
   "options": [
-   "Let vehicles from the left and right pass",
-   "Stop the vehicle",
-   "Slow down and proceed only when the road is clear",
+   "Stay stopped",
+   "Turn on parking lights",
+   "Honk repeatedly",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 43
+  "answer": 1,
+  "page": 46
  },
  {
   "id": 386,
-  "q": "Why is Mobil (engine oil) used in vehicles?",
+  "q": "When is the chance of an accident higher on a one-way street?",
   "options": [
-   "To save fuel",
-   "To help operate the engine smoothly",
-   "To drive at high speed",
+   "When suddenly changing lanes",
+   "Turning on headlights",
+   "Honking",
    "All of the above"
   ],
-  "answer": 3,
-  "page": 44
+  "answer": 0,
+  "page": 46
  },
  {
   "id": 387,
-  "q": "What does black smoke from a vehicle indicate?",
+  "q": "What equipment must a driver necessarily keep in the vehicle?",
   "options": [
-   "The silencer pipe is damaged",
-   "The vehicle does not have a silencer",
-   "The engine is faulty",
-   "There is no fuel"
+   "Sports equipment",
+   "First aid box",
+   "Radio",
+   "Bag"
   ],
-  "answer": 2,
-  "page": 44
+  "answer": 1,
+  "page": 46
  },
  {
   "id": 388,
-  "q": "In what situation is it dangerous to drive with the clutch pressed?",
+  "q": "What is the maximum designated speed for a scooter?",
   "options": [
-   "While driving downhill",
-   "At high speed",
-   "On a curve",
-   "All of the above"
+   "30 km/h",
+   "40 km/h",
+   "50 km/h",
+   "Not specified"
   ],
-  "answer": 0,
-  "page": 44
+  "answer": 1,
+  "page": 46
  },
  {
   "id": 389,
-  "q": "When should a high-beam headlight be switched to low beam?",
+  "q": "What happens when riding a motorcycle in a zigzag manner on the road?",
   "options": [
-   "When no other vehicle is seen on the road",
-   "When a vehicle is approaching from the opposite direction",
-   "When the road ahead is not clearly visible",
-   "None of the above"
+   "Increases the risk of accident",
+   "Improves skill",
+   "Reach destination faster",
+   "All of the above"
   ],
-  "answer": 1,
-  "page": 44
+  "answer": 0,
+  "page": 46
  },
  {
   "id": 390,
-  "q": "What happens when a vehicle is driven in a zigzag manner on the road?",
+  "q": "Where should pedestrians walk if there’s no footpath?",
   "options": [
-   "The chance of an accident increases",
-   "Driving skill improves",
-   "You reach faster",
+   "In the middle of the road",
+   "On the left edge of the road",
+   "On the right edge of the road",
    "All of the above"
   ],
-  "answer": 0,
-  "page": 44
+  "answer": 2,
+  "page": 46
  },
  {
   "id": 391,
-  "q": "What should be done when a vehicle reaches a zebra crossing and the green light is on?",
+  "q": "What should you do when the green light is on at a zebra crossing?",
   "options": [
-   "Move straight ahead",
+   "Move forward immediately",
    "Stop the vehicle",
-   "Be in a ready position to move forward",
+   "Be ready to move the vehicle",
    "All of the above"
   ],
   "answer": 0,
-  "page": 45
+  "page": 47
  },
  {
   "id": 392,
-  "q": "What should be done when a vehicle reaches a zebra crossing and the yellow light is on?",
+  "q": "What should you do when the yellow light is on at a zebra crossing?",
   "options": [
-   "Move straight ahead",
+   "Move forward immediately",
    "Stop the vehicle",
-   "Be in a ready position to move forward",
+   "Be ready to move the vehicle",
    "All of the above"
   ],
   "answer": 1,
-  "page": 45
+  "page": 47
  },
  {
   "id": 393,
   "q": "What does a stop line indicate?",
   "options": [
-   "A place where stopping a vehicle is prohibited",
-   "A place where a vehicle must stop, or come to a complete stop before proceeding",
-   "A place where overtaking is permitted",
-   "A place where parking is allowed"
+   "Stop the vehicle completely",
+   "Slow down",
+   "Turn the vehicle",
+   "Drive fast"
   ],
-  "answer": 1,
-  "page": 45
+  "answer": 0,
+  "page": 47
  },
  {
   "id": 394,
-  "q": "What should be done when a vehicle reaches a zebra crossing and the red light is on?",
+  "q": "What should you do when the red light is on at a zebra crossing?",
   "options": [
-   "Move straight ahead",
+   "Move forward immediately",
    "Stop the vehicle",
-   "Be in a ready position to move forward",
+   "Be ready to move the vehicle",
    "All of the above"
   ],
   "answer": 1,
-  "page": 45
+  "page": 47
  },
  {
   "id": 395,
-  "q": "What does it indicate when the red light on the back of a vehicle is on?",
+  "q": "What does a red light on the back of a vehicle indicate?",
   "options": [
-   "The Gear is being changed",
-   "Turn signal is on",
-   "Brakes are being applied",
-   "Speed is being increased"
+   "Gear has been changed",
+   "Indicator is on",
+   "Brake is applied",
+   "Speed is increasing"
   ],
   "answer": 2,
-  "page": 45
+  "page": 47
  },
  {
   "id": 396,
   "q": "What does a triangular traffic sign indicate?",
   "options": [
-   "Informational",
+   "Informative",
    "Cautionary",
-   "Prohibitory",
+   "Restrictive",
    "All of the above"
   ],
   "answer": 1,
-  "page": 45
+  "page": 47
  },
  {
   "id": 397,
-  "q": "What does a rectangular or square-shaped traffic sign not indicate?",
+  "q": "What does a rectangular or square-shaped traffic sign indicate?",
   "options": [
-   "Informational",
+   "Informative",
    "Cautionary",
-   "Prohibitory",
-   "Both (B) and (C)"
+   "Restrictive",
+   "Both B and C"
   ],
   "answer": 0,
-  "page": 45
+  "page": 47
  },
  {
   "id": 398,
   "q": "What does a circular traffic sign indicate?",
   "options": [
-   "Informational",
+   "Informative",
    "Cautionary",
-   "Prohibitory",
+   "Restrictive",
    "All of the above"
   ],
   "answer": 2,
-  "page": 46
+  "page": 47
  },
  {
   "id": 399,
-  "q": "Why are road markings made?",
+  "q": "Why are road markings done?",
   "options": [
-   "To make driving easier",
-   "To improve the road",
-   "For issuing fines",
+   "To facilitate traffic movement",
+   "To beautify roads",
+   "To impose fines",
    "All of the above"
   ],
   "answer": 0,
-  "page": 46
+  "page": 47
  },
  {
   "id": 400,
-  "q": "Which of the following colors is not used for road markings?",
+  "q": "Which color is not used for road markings?",
   "options": [
    "White",
    "Yellow",
-   "Blue",
+   "Red",
    "Black"
   ],
   "answer": 2,
-  "page": 46
+  "page": 47
  },
  {
   "id": 401,
-  "q": "Which color is not used for zebra crossing markings?",
+  "q": "What color is used to mark zebra crossings?",
   "options": [
    "Yellow",
    "Black",
    "White",
-   "None of the above"
+   "Both B and C"
   ],
-  "answer": 0,
-  "page": 46
+  "answer": 3,
+  "page": 47
  },
  {
   "id": 402,
-  "q": "What does a continuous white line in the middle of the road indicate?",
+  "q": "What does a continuous white line in the center of the road indicate?",
   "options": [
-   "The line must not be crossed",
-   "The line can be crossed",
-   "Both of the above",
+   "Cannot be crossed",
+   "Can be crossed",
+   "Both",
    "None of the above"
   ],
   "answer": 0,
-  "page": 46
+  "page": 48
  },
  {
   "id": 403,
-  "q": "How many colored lights are there in a traffic light?",
+  "q": "How many types of colored lights are there in a traffic signal?",
   "options": [
-   "2 types",
-   "3 types",
-   "4 types",
-   "5 types"
+   "2",
+   "3",
+   "4",
+   "5"
   ],
   "answer": 1,
-  "page": 46
+  "page": 48
  },
  {
   "id": 404,
-  "q": "Who are traffic signals meant for?",
+  "q": "Whom are traffic signals intended for?",
   "options": [
-   "For vehicle drivers",
-   "For pedestrians",
-   "For both pedestrians and vehicle drivers",
+   "Vehicle drivers",
+   "Pedestrians",
+   "Both A and B",
    "None of the above"
   ],
   "answer": 2,
-  "page": 46
+  "page": 48
  },
  {
   "id": 405,
-  "q": "Which of the following is not a color used in traffic lights?",
+  "q": "Which of the following is not a color of a traffic signal?",
   "options": [
    "Yellow",
    "Red",
@@ -4858,79 +4857,79 @@ window.OFFICIAL_QUESTIONS = [
    "Black"
   ],
   "answer": 3,
-  "page": 46
+  "page": 48
  },
  {
   "id": 406,
-  "q": "What is an automatic traffic signal?",
+  "q": "What is meant by an automatic traffic signal?",
   "options": [
-   "A sign placed on the roadside",
-   "An automated electric light installed on the road",
-   "A signal given by a traffic police officer",
+   "Signs kept on the roadside",
+   "Electric lights placed on roads",
+   "Signals given by traffic police",
    "None of the above"
   ],
   "answer": 1,
-  "page": 46
+  "page": 48
  },
  {
   "id": 407,
   "q": "Whose responsibility is it to follow traffic signs?",
   "options": [
-   "Vehicle drivers",
+   "Drivers",
    "Pedestrians",
-   "All vehicles",
-   "All of the above"
+   "Both A and B",
+   "None of the above"
   ],
-  "answer": 3,
-  "page": 46
+  "answer": 2,
+  "page": 48
  },
  {
   "id": 408,
-  "q": "What is a traffic signal?",
+  "q": "edge, signalOn which part of the road are lane separating markings drawn?",
   "options": [
-   "A signal given by the driver",
-   "A signal given by the police",
-   "A sign placed to enforce traffic rules",
-   "All of the above"
+   "On the right edge",
+   "On the left edge",
+   "In the middle of the road",
+   "It can be drawn anywhere"
   ],
   "answer": 2,
-  "page": 46
+  "page": 48
  },
  {
   "id": 409,
   "q": "How many types of international traffic signs are there?",
   "options": [
-   "Two types",
-   "Three types",
-   "Four types",
+   "Two",
+   "Three",
+   "Four",
    "Not fixed"
   ],
   "answer": 1,
-  "page": 47
+  "page": 48
  },
  {
   "id": 410,
-  "q": "Where is the lane division line marked on the road?",
+  "q": "What is a traffic sign/signal?",
   "options": [
-   "On the right edge",
-   "On the left edge",
-   "In the middle of the road",
-   "Anywhere"
+   "Signals given by the vehicle driver",
+   "Signals given by pedestrians",
+   "Signs/signals given or placed to obey road rules",
+   "All of the above"
   ],
   "answer": 2,
-  "page": 47
+  "page": 48
  },
  {
   "id": 411,
-  "q": "What color are the boards used for direction signs on highways?",
+  "q": "In which locations are traffic signs/signals placed on the road?",
   "options": [
-   "Green",
-   "Red",
-   "Yellow",
-   "Black"
+   "At four-way intersections (crossroads)",
+   "At two-way junctions (forks in the road)",
+   "At turns (bends/curves)",
+   "In all of the above locations"
   ],
-  "answer": 0,
-  "page": 47
+  "answer": 3,
+  "page": 48
  },
  {
   "id": 412,
@@ -4942,19 +4941,19 @@ window.OFFICIAL_QUESTIONS = [
    "All of the above"
   ],
   "answer": 0,
-  "page": 47
+  "page": 49
  },
  {
   "id": 413,
   "q": "Why are traffic signs placed on roads?",
   "options": [
-   "To provide information to travelers",
-   "To provide information to drivers",
+   "To inform passengers",
+   "To inform drivers",
    "To prevent accidents",
    "All of the above"
   ],
   "answer": 3,
-  "page": 47
+  "page": 49
  },
  {
   "id": 414,
@@ -4962,23 +4961,23 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "So drivers can see the road at night",
    "To control traffic",
-   "For turning vehicles",
-   "For parking vehicles"
+   "To turn vehicles",
+   "To park vehicles"
   ],
   "answer": 1,
-  "page": 47
+  "page": 49
  },
  {
   "id": 415,
-  "q": "Where are traffic signals placed on the road?",
+  "q": "What color are the boards placed to indicate direction?",
   "options": [
-   "At intersections (chowk)",
-   "At T-junctions",
-   "At turns",
-   "All of the above"
+   "Green",
+   "Red",
+   "Red",
+   "Black"
   ],
   "answer": 3,
-  "page": 47
+  "page": 49
  },
  {
   "id": 416,
@@ -4990,7 +4989,7 @@ window.OFFICIAL_QUESTIONS = [
    "Hospital"
   ],
   "answer": 2,
-  "page": 47
+  "page": 49
  },
  {
   "id": 417,
@@ -4998,11 +4997,11 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "One-way road",
    "Two-way road",
-   "East direction",
-   "West direction"
+   "Eastward",
+   "Westward"
   ],
   "answer": 0,
-  "page": 47
+  "page": 49
  },
  {
   "id": 418,
@@ -5014,7 +5013,7 @@ window.OFFICIAL_QUESTIONS = [
    "Parking area"
   ],
   "answer": 1,
-  "page": 47
+  "page": 49
  },
  {
   "id": 419,
@@ -5026,7 +5025,7 @@ window.OFFICIAL_QUESTIONS = [
    "First aid"
   ],
   "answer": 3,
-  "page": 48
+  "page": 49
  },
  {
   "id": 420,
@@ -5038,7 +5037,7 @@ window.OFFICIAL_QUESTIONS = [
    "Right turn"
   ],
   "answer": 2,
-  "page": 48
+  "page": 49
  },
  {
   "id": 421,
@@ -5050,7 +5049,7 @@ window.OFFICIAL_QUESTIONS = [
    "Police"
   ],
   "answer": 0,
-  "page": 48
+  "page": 49
  },
  {
   "id": 422,
@@ -5059,10 +5058,10 @@ window.OFFICIAL_QUESTIONS = [
    "Telephone service",
    "Truck service",
    "T-junction",
-   "Road ends"
+   "End of road"
   ],
   "answer": 3,
-  "page": 48
+  "page": 49
  },
  {
   "id": 423,
@@ -5074,31 +5073,31 @@ window.OFFICIAL_QUESTIONS = [
    "Damaged road"
   ],
   "answer": 0,
-  "page": 48
+  "page": 50
  },
  {
   "id": 424,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Parking space",
+   "Vehicle parking area",
    "Hospital",
    "Machine",
    "Petrol pump"
   ],
   "answer": 3,
-  "page": 48
+  "page": 50
  },
  {
   "id": 425,
   "q": "What does this traffic sign indicate?",
   "options": [
    "Rest area",
-   "Refreshment center",
-   "Lodging place",
+   "Refresh center",
+   "Accommodation",
    "Hospital"
   ],
   "answer": 2,
-  "page": 48
+  "page": 50
  },
  {
   "id": 426,
@@ -5107,10 +5106,10 @@ window.OFFICIAL_QUESTIONS = [
    "Rest area",
    "Hospital",
    "Residential area",
-   "Lodging place"
+   "Lodging area"
   ],
   "answer": 1,
-  "page": 48
+  "page": 50
  },
  {
   "id": 427,
@@ -5118,23 +5117,23 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "House",
    "Temple",
-   "Refreshments",
+   "Hot Tea and brevarae",
    "School"
   ],
   "answer": 2,
-  "page": 49
+  "page": 50
  },
  {
   "id": 428,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Pedestrian and bicycle path",
+   "Pedestrian and cycle path",
    "School",
    "Children",
    "Crowded area"
   ],
   "answer": 0,
-  "page": 49
+  "page": 50
  },
  {
   "id": 429,
@@ -5142,11 +5141,11 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "Bicycle repair",
    "Bicycle path",
-   "Bicycles prohibited",
-   "Cyclists"
+   "No bicycles allowed",
+   "Cyclist"
   ],
   "answer": 1,
-  "page": 49
+  "page": 50
  },
  {
   "id": 430,
@@ -5155,10 +5154,10 @@ window.OFFICIAL_QUESTIONS = [
    "No parking",
    "Bus stop",
    "Bus parking",
-   "Parking lot"
+   "Parking area"
   ],
   "answer": 1,
-  "page": 49
+  "page": 50
  },
  {
   "id": 431,
@@ -5166,11 +5165,11 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "Forest area",
    "Temple",
-   "Picnic spot",
+   "Picnic area",
    "School"
   ],
   "answer": 2,
-  "page": 49
+  "page": 50
  },
  {
   "id": 432,
@@ -5182,31 +5181,31 @@ window.OFFICIAL_QUESTIONS = [
    "School"
   ],
   "answer": 0,
-  "page": 49
+  "page": 50
  },
  {
   "id": 433,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Slippery place",
+   "Slippery area",
    "Overtaking zone",
-   "For emergencies only",
+   "Only when absolutely necessary",
    "Forest area"
   ],
   "answer": 2,
-  "page": 49
+  "page": 51
  },
  {
   "id": 434,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Road edge lines",
-   "Dirt road",
+   "Roadside markings",
+   "Unpaved road",
    "Road",
    "Parking"
   ],
   "answer": 0,
-  "page": 49
+  "page": 51
  },
  {
   "id": 435,
@@ -5214,11 +5213,11 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "Blacktopped road",
    "Overtaking zone",
-   "Road center lines",
-   "Stop point"
+   "Median markings",
+   "Stop area"
   ],
   "answer": 2,
-  "page": 50
+  "page": 51
  },
  {
   "id": 436,
@@ -5230,7 +5229,7 @@ window.OFFICIAL_QUESTIONS = [
    "No stopping"
   ],
   "answer": 3,
-  "page": 50
+  "page": 51
  },
  {
   "id": 437,
@@ -5242,7 +5241,7 @@ window.OFFICIAL_QUESTIONS = [
    "No public access"
   ],
   "answer": 1,
-  "page": 50
+  "page": 51
  },
  {
   "id": 438,
@@ -5251,10 +5250,10 @@ window.OFFICIAL_QUESTIONS = [
    "No entry",
    "No right turn",
    "Parking area",
-   "Stop point"
+   "Stopping area"
   ],
   "answer": 0,
-  "page": 50
+  "page": 51
  },
  {
   "id": 439,
@@ -5266,7 +5265,7 @@ window.OFFICIAL_QUESTIONS = [
    "No right turn"
   ],
   "answer": 3,
-  "page": 50
+  "page": 51
  },
  {
   "id": 440,
@@ -5278,7 +5277,7 @@ window.OFFICIAL_QUESTIONS = [
    "Right turn"
   ],
   "answer": 1,
-  "page": 50
+  "page": 51
  },
  {
   "id": 441,
@@ -5290,7 +5289,7 @@ window.OFFICIAL_QUESTIONS = [
    "Overtaking zone"
   ],
   "answer": 2,
-  "page": 50
+  "page": 51
  },
  {
   "id": 442,
@@ -5302,7 +5301,7 @@ window.OFFICIAL_QUESTIONS = [
    "Destination"
   ],
   "answer": 1,
-  "page": 50
+  "page": 51
  },
  {
   "id": 443,
@@ -5314,7 +5313,7 @@ window.OFFICIAL_QUESTIONS = [
    "School"
   ],
   "answer": 2,
-  "page": 51
+  "page": 52
  },
  {
   "id": 444,
@@ -5326,7 +5325,7 @@ window.OFFICIAL_QUESTIONS = [
    "Two-way road"
   ],
   "answer": 0,
-  "page": 51
+  "page": 52
  },
  {
   "id": 445,
@@ -5338,7 +5337,7 @@ window.OFFICIAL_QUESTIONS = [
    "No horn"
   ],
   "answer": 3,
-  "page": 51
+  "page": 52
  },
  {
   "id": 446,
@@ -5350,7 +5349,7 @@ window.OFFICIAL_QUESTIONS = [
    "Go straight only"
   ],
   "answer": 1,
-  "page": 51
+  "page": 52
  },
  {
   "id": 447,
@@ -5362,7 +5361,7 @@ window.OFFICIAL_QUESTIONS = [
    "End of speed limit"
   ],
   "answer": 3,
-  "page": 51
+  "page": 52
  },
  {
   "id": 448,
@@ -5370,11 +5369,11 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "No straight ahead",
    "Go straight only",
-   "Stopping point",
-   "Turn left ahead"
+   "Stopping area",
+   "Go ahead then turn left"
   ],
   "answer": 1,
-  "page": 51
+  "page": 52
  },
  {
   "id": 449,
@@ -5382,32 +5381,32 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "Go straight only",
    "Go in any direction",
-   "Turn left ahead",
+   "Go ahead then turn left",
    "End of speed limit"
   ],
   "answer": 2,
-  "page": 51
+  "page": 52
  },
  {
   "id": 450,
   "q": "What does this traffic sign indicate?",
   "options": [
    "Go in any direction",
-   "Go straight, left or right",
+   "Turn left, right or go straight",
    "Turn left",
    "Turn right"
   ],
   "answer": 0,
-  "page": 51
+  "page": 52
  },
  {
   "id": 451,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Turn right",
-   "Small roundabout — give way to right",
-   "Take a round turn",
-   "Right curve"
+   "Right Turn",
+   "Small Roundabout – Give Way To Vehicles From The Right",
+   "Turn Around",
+   "Sharp Right Curve"
   ],
   "answer": 1,
   "page": 52
@@ -5416,10 +5415,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 452,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle weight limit",
-   "Axle weight limit",
-   "Vehicle length limit",
-   "Vehicle width limit"
+   "Vehicle Weight Limit",
+   "Axle Weight Limit",
+   "Vehicle Length Limit",
+   "Vehicle Width Limit"
   ],
   "answer": 0,
   "page": 52
@@ -5428,82 +5427,82 @@ window.OFFICIAL_QUESTIONS = [
   "id": 453,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Turn right",
-   "Go straight",
-   "Turn left",
-   "Turn around"
+   "Right Turn",
+   "Straight Ahead",
+   "Left Turn",
+   "Left Curve"
   ],
   "answer": 2,
-  "page": 52
+  "page": 53
  },
  {
   "id": 454,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Left curve",
-   "Keep left of your vehicle",
-   "Turn left",
-   "Turn right"
+   "Left Curve",
+   "Narrow Left Shoulder",
+   "Keep Left of your vehicle",
+   "Right Turn"
   ],
-  "answer": 1,
-  "page": 52
+  "answer": 2,
+  "page": 53
  },
  {
   "id": 455,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "One-way traffic",
-   "Two-way traffic",
-   "Proceed straight",
-   "Go ahead"
+   "One-Way Traffic",
+   "Two-Way Traffic",
+   "Go Straight Ahead",
+   "Proceed Ahead"
   ],
   "answer": 0,
-  "page": 52
+  "page": 53
  },
  {
   "id": 456,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Stop, look, and give way",
+   "One-Way Road",
    "Stop",
-   "Stop and go",
+   "Stop And Give Way",
    "Go"
   ],
   "answer": 2,
-  "page": 52
+  "page": 53
  },
  {
   "id": 457,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "No trucks",
-   "No vehicles",
-   "No parking",
-   "Overtaking zone"
+   "Truck Prohibited",
+   "Vehicle Prohibited",
+   "No Parking",
+   "Overtaking Allowed"
   ],
   "answer": 0,
-  "page": 52
+  "page": 53
  },
  {
   "id": 458,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle height limit",
-   "Vehicle length limit",
-   "Vehicle width limit",
-   "Proceed only 10 meters ahead"
+   "Vehicle Height Limit",
+   "Vehicle Length Limit",
+   "Vehicle Width Limit",
+   "Proceed For 10 Meters Only"
   ],
   "answer": 1,
-  "page": 52
+  "page": 53
  },
  {
   "id": 459,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle width limit",
-   "Must be exactly 4.4 meters wide",
-   "Axle weight limit",
-   "Vehicle height limit"
+   "Vehicle Width Limit",
+   "Must Be Exactly 4.4 Meters Wide",
+   "Axle Weight Limit",
+   "Vehicle Height Limit"
   ],
   "answer": 3,
   "page": 53
@@ -5512,10 +5511,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 460,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle width limit",
-   "Axle weight limit",
-   "Vehicle height limit",
-   "Vehicle length limit"
+   "Vehicle Width Limit",
+   "Axle Weight Limit",
+   "Vehicle Height Limit",
+   "Vehicle Length Limit"
   ],
   "answer": 1,
   "page": 53
@@ -5524,10 +5523,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 461,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Animal-drawn carts prohibited",
-   "All vehicles prohibited",
-   "Vehicle weight limit",
-   "Only carts allowed"
+   "Bullock Cart Prohibited",
+   "Vehicle Prohibited",
+   "Vehicle Weight Limit",
+   "Entry For Carts Only"
   ],
   "answer": 0,
   "page": 53
@@ -5537,67 +5536,67 @@ window.OFFICIAL_QUESTIONS = [
   "q": "What does this traffic sign indicate?",
   "options": [
    "Circle",
-   "Go in a roundabout",
+   "Enter The Roundabout",
    "Destination",
-   "Temporary \"Go\" sign"
+   "Temporary Go Sign"
   ],
   "answer": 3,
-  "page": 53
+  "page": 54
  },
  {
   "id": 463,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Y-junction",
-   "T-junction",
-   "Road ends",
-   "Turn to T"
+   "Y-Junction",
+   "T-Junction",
+   "Road Ends",
+   "Turn To T"
   ],
   "answer": 1,
-  "page": 53
+  "page": 54
  },
  {
   "id": 464,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Falling rocks",
-   "Roadwork ahead",
+   "Rockfall Area",
+   "Roadwork Ahead",
    "Danger",
-   "Safe area"
+   "Safe Area"
   ],
   "answer": 2,
-  "page": 53
+  "page": 54
  },
  {
   "id": 465,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Two-way straight ahead",
-   "Two-way road",
-   "Vehicles may come from front",
-   "One-way road"
+   "Straight Two-Way Road Ahead",
+   "Two-Way Road",
+   "Oncoming Traffic Possible",
+   "One-Way Road"
   ],
   "answer": 0,
-  "page": 53
+  "page": 54
  },
  {
   "id": 466,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Two-way straight road ahead",
-   "Vehicles may come from front",
-   "Two-way road ahead",
-   "One-way road"
+   "Straight Two-Way Road Ahead",
+   "Oncoming Traffic Possible",
+   "Two-Way Road Ahead",
+   "One-Way Road"
   ],
   "answer": 2,
-  "page": 53
+  "page": 54
  },
  {
   "id": 467,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Turn left",
-   "Turn right",
+   "Left Turn",
+   "Right Turn",
    "Curve",
    "Roundabout"
   ],
@@ -5608,9 +5607,9 @@ window.OFFICIAL_QUESTIONS = [
   "id": 468,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Right turn",
-   "Sharp right turn",
-   "Left turn",
+   "Right Turn",
+   "Sharp Right Turn",
+   "Left Turn",
    "Curve"
   ],
   "answer": 1,
@@ -5620,10 +5619,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 469,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Narrow bridge",
-   "Narrow road",
-   "One-way road",
-   "Two-way road"
+   "Narrow Bridge",
+   "Narrow Road",
+   "One-Way Road",
+   "Two-Way Road"
   ],
   "answer": 0,
   "page": 54
@@ -5632,10 +5631,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 470,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Slippery road",
-   "Hill climb",
-   "Steep incline",
-   "Raised road"
+   "Slippery Road",
+   "Mountain Slope",
+   "Steep Uphill",
+   "Elevated Road"
   ],
   "answer": 2,
   "page": 54
@@ -5644,58 +5643,58 @@ window.OFFICIAL_QUESTIONS = [
   "id": 471,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Dangerous sunken road",
-   "Dangerous elevated road",
-   "Downhill road",
-   "Go straight ahead"
+   "Dangerous Dip Road",
+   "Dangerous Raised Road",
+   "Downhill Road",
+   "Go Straight Ahead"
   ],
   "answer": 0,
-  "page": 54
+  "page": 55
  },
  {
   "id": 472,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Narrow bridge",
-   "Road narrowing from both sides",
-   "Narrow road",
-   "One-way road"
+   "Narrow Bridge",
+   "Road Narrowing From Both Sides",
+   "Narrow Road",
+   "One-Way Road"
   ],
   "answer": 1,
-  "page": 54
+  "page": 55
  },
  {
   "id": 473,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Landslide area",
-   "Steep uphill",
+   "Landslide Area",
+   "Steep Uphill",
    "Riverbank",
-   "Dangerous cliff"
+   "Dangerous Cliff"
   ],
   "answer": 0,
-  "page": 54
+  "page": 55
  },
  {
   "id": 474,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Road narrowing from the left",
-   "Overtaking lane",
-   "Road narrowing from the right",
-   "Go ahead"
+   "Road Narrowing From The Left",
+   "Overtaking Zone",
+   "Road Narrowing From The Right",
+   "Way Ahead"
   ],
   "answer": 2,
-  "page": 54
+  "page": 55
  },
  {
   "id": 475,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "S-junction",
-   "Overtaking lane",
-   "Turn",
-   "Double bend, first to the left"
+   "S-Junction",
+   "Overtaking Zone",
+   "Curve",
+   "Double Bend, First To The Left"
   ],
   "answer": 3,
   "page": 55
@@ -5704,10 +5703,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 476,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Y-junction",
-   "T-junction",
-   "Branch road",
-   "Go ahead"
+   "Y-Junction",
+   "T-Junction",
+   "Branch Road",
+   "Way Ahead"
   ],
   "answer": 0,
   "page": 55
@@ -5716,10 +5715,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 477,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Left turn",
-   "Vehicle may come from the left",
-   "Left curve",
-   "Right vehicle"
+   "Left Turn",
+   "Vehicles May Come From The Left",
+   "Left Curve",
+   "Right-Side Traffic"
   ],
   "answer": 1,
   "page": 55
@@ -5728,10 +5727,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 478,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle may come from the right",
-   "Overtaking lane",
-   "Parking area",
-   "Go ahead"
+   "Vehicles May Come From The Right",
+   "Overtaking Zone",
+   "Parking Area",
+   "Way Ahead"
   ],
   "answer": 0,
   "page": 55
@@ -5740,58 +5739,58 @@ window.OFFICIAL_QUESTIONS = [
   "id": 479,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Dirt road",
-   "Police post",
-   "Crossroad",
+   "Dirt Road",
+   "Police Post",
+   "Intersection",
    "Roundabout"
   ],
   "answer": 3,
-  "page": 55
+  "page": 56
  },
  {
   "id": 480,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Vehicle width limit",
-   "Height limit ahead",
-   "Axle weight limit",
-   "Vehicle length limit"
+   "Vehicle Width Limit",
+   "Height Limit Ahead",
+   "Vehicle Axle Load Limit",
+   "Vehicle Length Limit"
   ],
   "answer": 1,
-  "page": 55
+  "page": 56
  },
  {
   "id": 481,
   "q": "What does this traffic sign indicate?",
   "options": [
    "Hospital",
-   "Roads in all directions",
-   "Branch road ahead of intersection",
-   "Main road ahead of intersection"
+   "Roads In All Directions",
+   "Branch Road Ahead Of Intersection",
+   "Main Road Ahead Of Intersection"
   ],
   "answer": 3,
-  "page": 55
+  "page": 56
  },
  {
   "id": 482,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Main road ahead of intersection",
-   "Branch road ahead of intersection (Junction)",
-   "Roads in all directions",
-   "Turn left or right"
+   "main road ahead of intersection",
+   "branch road ahead of intersection",
+   "roads in all directions",
+   "turn left or right"
   ],
   "answer": 1,
-  "page": 55
+  "page": 56
  },
  {
   "id": 483,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Steep descent",
-   "Steep ascent",
-   "Accident zone",
-   "Trucks only"
+   "Steep Downhill",
+   "Steep Uphill",
+   "Accident Zone",
+   "Trucks Only"
   ],
   "answer": 0,
   "page": 56
@@ -5800,10 +5799,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 484,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "National park",
-   "Conservation area",
-   "Domestic animals",
-   "No animals allowed"
+   "National Park",
+   "Conservation Area",
+   "Domestic Animals",
+   "Animals Prohibited"
   ],
   "answer": 2,
   "page": 56
@@ -5813,9 +5812,9 @@ window.OFFICIAL_QUESTIONS = [
   "q": "What does this traffic sign indicate?",
   "options": [
    "Airport",
-   "Low-flying aircraft",
-   "Aircraft may approach ahead",
-   "High speed"
+   "Low-Flying Aircraft",
+   "Aircraft May Approach From The Front",
+   "High Speed"
   ],
   "answer": 1,
   "page": 56
@@ -5826,8 +5825,8 @@ window.OFFICIAL_QUESTIONS = [
   "options": [
    "Uphill",
    "Downhill",
-   "Raised road",
-   "Dip"
+   "Elevated Road",
+   "Pothole"
   ],
   "answer": 2,
   "page": 56
@@ -5836,57 +5835,57 @@ window.OFFICIAL_QUESTIONS = [
   "id": 487,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Left branch road",
-   "Turn left",
-   "Right branch road",
-   "Go ahead"
+   "Left Branch Road",
+   "Turn Left",
+   "Right Branch Road",
+   "Go Straight Ahead"
   ],
   "answer": 2,
-  "page": 56
+  "page": 57
  },
  {
   "id": 488,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Series of Y-junctions",
-   "Left turn",
-   "Right turn",
-   "Go straight ahead"
+   "Multiple Successive Junctions",
+   "Left Turn",
+   "Right Turn",
+   "Go Straight Ahead"
   ],
   "answer": 0,
-  "page": 56
+  "page": 57
  },
  {
   "id": 489,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Speed limit ends",
-   "Two-way road ends",
-   "One-way road",
-   "Two-way road"
+   "End Of Speed Limit",
+   "End Of Dual Carriageway",
+   "One-Way Road",
+   "Two-Way Road"
   ],
   "answer": 1,
-  "page": 56
+  "page": 57
  },
  {
   "id": 490,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Utility pole",
-   "Decorative light",
-   "Traffic light",
-   "Cat’s eye"
+   "Road Pole",
+   "Decorative Light",
+   "Traffic Light",
+   "Cat’s Eye"
   ],
   "answer": 2,
-  "page": 56
+  "page": 57
  },
  {
   "id": 491,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Wild animals",
-   "Dense forest",
-   "National park",
+   "Wild Animals",
+   "Dense Forest",
+   "National Park",
    "Tiger"
   ],
   "answer": 0,
@@ -5897,9 +5896,9 @@ window.OFFICIAL_QUESTIONS = [
   "q": "What does this traffic sign indicate?",
   "options": [
    "Children",
-   "Pedestrians ahead",
-   "Zebra crossing",
-   "School zone"
+   "Pedestrians Ahead On The Road",
+   "Zebra Crossing",
+   "School Zone"
   ],
   "answer": 1,
   "page": 57
@@ -5908,10 +5907,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 493,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "River bank",
-   "Steep descent",
-   "Steep ascent",
-   "Vehicle weight measurement"
+   "Riverbank",
+   "Steep Downhill",
+   "Steep Uphill",
+   "Vehicle Weight Measurement"
   ],
   "answer": 0,
   "page": 57
@@ -5920,10 +5919,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 494,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "River bank",
+   "Riverbank",
    "Railway",
-   "Unguarded railway crossing",
-   "Dangerous road"
+   "Railway Crossing Without A Gate Ahead",
+   "Dangerous Road"
   ],
   "answer": 2,
   "page": 57
@@ -5932,49 +5931,49 @@ window.OFFICIAL_QUESTIONS = [
   "id": 495,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Roadwork ahead",
-   "Street cleaning",
-   "Uphill road",
-   "Downhill road"
+   "Roadwork In Progress",
+   "Road Cleaning",
+   "Uphill Road",
+   "Downhill Road"
   ],
   "answer": 0,
-  "page": 57
+  "page": 58
  },
  {
   "id": 496,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "No entry",
-   "Speed bump",
-   "Check post",
-   "Weigh bridge"
+   "No Entry",
+   "Checkpoint For Fines",
+   "Check Post",
+   "Weighbridge"
   ],
   "answer": 2,
-  "page": 57
+  "page": 58
  },
  {
   "id": 497,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Pedestrians ahead",
-   "Children",
-   "Zebra crossing",
-   "School zone"
+   "Pedestrians Ahead On The Road",
+   "Children Might Be On The Road",
+   "Zebra Crossing",
+   "Uphill Road"
   ],
   "answer": 1,
-  "page": 57
+  "page": 58
  },
  {
   "id": 498,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "Sharp left turn",
-   "Left turn",
-   "Right turn",
-   "Downhill road"
+   "Sharp Left Turn",
+   "Left Turn",
+   "Right Turn",
+   "Downhill Road"
   ],
   "answer": 0,
-  "page": 57
+  "page": 58
  },
  {
   "id": 499,
@@ -5992,10 +5991,10 @@ window.OFFICIAL_QUESTIONS = [
   "id": 500,
   "q": "What does this traffic sign indicate?",
   "options": [
-   "T-junction (Left and Right turn)",
-   "Y-junction",
-   "Sharp turn",
-   "Sharp left turn"
+   "T-Junction (Left And Right Turns)",
+   "Y-Junction",
+   "Sharp Turn",
+   "Sharp Left Turn"
   ],
   "answer": 0,
   "page": 58
