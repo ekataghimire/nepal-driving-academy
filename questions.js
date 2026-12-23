@@ -4675,7 +4675,7 @@ window.OFFICIAL_QUESTIONS = [
    "The chance of an accident increases",
    "Driving skill improves",
    "You reach faster",
-   "All of the above Q.No. Question"
+   "All of the above"
   ],
   "answer": 0,
   "page": 44
@@ -4759,7 +4759,7 @@ window.OFFICIAL_QUESTIONS = [
    "Informational",
    "Cautionary",
    "Prohibitory",
-   "Both (B) and (C) Q.No. Question"
+   "Both (B) and (C)"
   ],
   "answer": 0,
   "page": 45
@@ -4891,7 +4891,7 @@ window.OFFICIAL_QUESTIONS = [
    "A signal given by the driver",
    "A signal given by the police",
    "A sign placed to enforce traffic rules",
-   "All of the above Q.No. Question"
+   "All of the above"
   ],
   "answer": 2,
   "page": 46
@@ -5011,7 +5011,7 @@ window.OFFICIAL_QUESTIONS = [
    "Shop",
    "Workshop",
    "House",
-   "Parking area Q.No. Question"
+   "Parking area"
   ],
   "answer": 1,
   "page": 47
@@ -5107,7 +5107,7 @@ window.OFFICIAL_QUESTIONS = [
    "Rest area",
    "Hospital",
    "Residential area",
-   "Lodging place Q.No. Question"
+   "Lodging place"
   ],
   "answer": 1,
   "page": 48
@@ -5203,7 +5203,7 @@ window.OFFICIAL_QUESTIONS = [
    "Road edge lines",
    "Dirt road",
    "Road",
-   "Parking Q.No. Question"
+   "Parking"
   ],
   "answer": 0,
   "page": 49
@@ -5299,7 +5299,7 @@ window.OFFICIAL_QUESTIONS = [
    "No parking",
    "Maximum speed limit",
    "Parking area",
-   "Destination Q.No. Question"
+   "Destination"
   ],
   "answer": 1,
   "page": 50
@@ -5395,7 +5395,7 @@ window.OFFICIAL_QUESTIONS = [
    "Go in any direction",
    "Go straight, left or right",
    "Turn left",
-   "Turn right Q.No. Question"
+   "Turn right"
   ],
   "answer": 0,
   "page": 51
@@ -5491,7 +5491,7 @@ window.OFFICIAL_QUESTIONS = [
    "Vehicle height limit",
    "Vehicle length limit",
    "Vehicle width limit",
-   "Proceed only 10 meters ahead Q.No. Question"
+   "Proceed only 10 meters ahead"
   ],
   "answer": 1,
   "page": 52
@@ -5587,7 +5587,7 @@ window.OFFICIAL_QUESTIONS = [
    "Two-way straight road ahead",
    "Vehicles may come from front",
    "Two-way road ahead",
-   "One-way road Q.No. Question"
+   "One-way road"
   ],
   "answer": 2,
   "page": 53
@@ -5683,7 +5683,7 @@ window.OFFICIAL_QUESTIONS = [
    "Road narrowing from the left",
    "Overtaking lane",
    "Road narrowing from the right",
-   "Go ahead Q.No. Question"
+   "Go ahead"
   ],
   "answer": 2,
   "page": 54
@@ -5779,7 +5779,7 @@ window.OFFICIAL_QUESTIONS = [
    "Main road ahead of intersection",
    "Branch road ahead of intersection (Junction)",
    "Roads in all directions",
-   "Turn left or right Q.No. Question"
+   "Turn left or right"
   ],
   "answer": 1,
   "page": 55
@@ -5875,7 +5875,7 @@ window.OFFICIAL_QUESTIONS = [
    "Utility pole",
    "Decorative light",
    "Traffic light",
-   "Cat’s eye Q.No. Question"
+   "Cat’s eye"
   ],
   "answer": 2,
   "page": 56
@@ -5971,7 +5971,7 @@ window.OFFICIAL_QUESTIONS = [
    "Sharp left turn",
    "Left turn",
    "Right turn",
-   "Downhill road Q.No. Question"
+   "Downhill road"
   ],
   "answer": 0,
   "page": 57
